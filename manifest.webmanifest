@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "scope": "./",
+  "start_url": "./index.html",
+  "name": "말랑던전",
+  "short_name": "말랑던전",
+  "lang": "ko",
+  "display": "standalone",
+  "background_color": "#FFF4E4",
+  "theme_color": "#FFF4E4",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -2810,7 +2810,8 @@ img.ghost { opacity: .22; filter: grayscale(1); }
 .kr-compare-option span{min-width:0}.kr-compare-option b{font-size:12px}.kr-compare-option small{font-size:11px}
 .kr-compare>.btn{padding:5px 12px;min-height:30px;margin:0;align-self:center}
 @media(max-height:460px){.kr-dt-box.kr-compare{max-height:96dvh;gap:3px;padding:7px 12px}.kr-compare .kr-compare-panel{padding:4px 7px}.kr-compare .kr-compare-panel .kr-img{width:48px}}
-</style></head>
+</style><link rel="manifest" href="./manifest.webmanifest">
+</head>
 <body>
   <div id="app">
     <!-- 타이틀 -->
@@ -34803,5 +34804,9 @@ window.render_game_to_text = () => JSON.stringify(window.__game.text());
 
 
 </script>
-</body>
+<script>
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(console.warn));
+}
+</script></body>
 </html>
