@@ -7,11 +7,11 @@
 (function(){['localStorage','sessionStorage'].forEach(function(n){var ok=true;try{window[n].getItem('x')}catch(e){ok=false}
 if(ok)return;var m={},f={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null}};
 Object.defineProperty(f,'length',{get:function(){return Object.keys(m).length}});
-try{Object.defineProperty(window,n,{value:f,configurable:true})}catch(e){}window.__NOSTORE=true;});})();</script>
+try{Object.defineProperty(window,n,{value:f,configurable:true})}catch(e){}if(n==='localStorage')window.__LOCAL_OFF99=window.__NOSTORE=true;});})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#FFF4E4" />
-  <title>말랑던전 v9.98.0 — 달빛 야시장</title>
+  <title>말랑던전 v9.99.5 — 디저트 친구들</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
@@ -3293,7 +3293,32 @@ img.ghost { opacity: .22; filter: grayscale(1); }
 #modal .mail-row .mail-ic{height:30px;width:30px}
 #modal .moonLetter95{background:linear-gradient(135deg,#f0e5ff,#fff7d7);border-color:#6b4282}
 #modal .moonLetter95 .mail-row-t b{color:#61347b}
-</style></head>
+</style><style id="aur997css">
+/* 15막 오로라 공명: 보드 위 큰 안내판 */
+.aur997 { position: absolute; left: 10px; right: 10px; z-index: 4; display: flex; align-items: center; gap: 10px; padding: 4px 10px 4px 8px;
+  background: rgba(255,255,255,.96); border: 2.5px solid #2A2350; border-radius: 16px; box-shadow: 0 3px 0 #2A2350; pointer-events: none; }
+.aur997[hidden] { display: none; }
+.aur997 canvas { width: 50px; height: 50px; flex: none; }
+.aur997 .a9t { flex: 1; min-width: 0; line-height: 1.2; }
+.aur997 .a9t small { display: block; font: 13px var(--font-body); font-weight: 700; color: #6B6386; }
+.aur997 .a9t b { font: 21px var(--font-display); font-weight: 400; }
+.aur997 .a9t em { white-space: nowrap; font: 15px var(--font-display); font-style: normal; color: #2A2350; }
+.aur997 .a9r { flex: none; width: 96px; text-align: right; font: 13px var(--font-display); color: #2A2350; line-height: 1.25; }
+.aur997 .a9turn b { font-size: 17px; }
+.aur997 .a9bar { height: 9px; margin: 4px 0 2px; border-radius: 9px; background: #E4E0F2; overflow: hidden; border: 1.5px solid #2A2350; }
+.aur997 .a9bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #8FE3FF, #7DF2C0, #B49CFF); transition: width .4s; }
+.aur997.full .a9bar i { animation: a9full .8s ease-in-out infinite alternate; }
+@keyframes a9full { to { filter: brightness(1.35); } }
+.aur997.flash { animation: a9flash 1.2s ease; }
+@keyframes a9flash { 0% { transform: scale(.9); } 20% { transform: scale(1.06); box-shadow: 0 0 0 6px rgba(180,156,255,.55), 0 3px 0 #2A2350; } 100% { transform: scale(1); } }
+.gim-card[data-gim="aurora"] .gi canvas { width: 40px; height: 40px; }
+.gim-card[data-gim="aurora"] p strong { display: inline; font-weight: 800; color: #5B3FB0; font-size: inherit; }
+.gim-card[data-gim="aurora"] p { line-height: 1.6; }
+#board-wrap { overflow: visible; }
+.gim-card[data-gim="aurora"] p .a9in { display: inline-block; width: 20px; height: 20px; vertical-align: -5px; margin: 0 1px; }
+@media (prefers-reduced-motion: reduce) { .aur997.flash, .aur997.full .a9bar i { animation: none; } }
+</style>
+</head>
 <body>
   <div id="app">
     <!-- 타이틀 -->
@@ -3743,6 +3768,48 @@ const CHARACTERS = [
     chain:{name:'가시장미 찌르기',need:4,power:2.35,target:'all'},active:'royal_briar_thorns',
     look:{body:'royal',variant:'briar',color:'#7D5F9E',dress:'#6B488D',hair:'#373044',crown:'#C16EAD',accent:'#E6B1D7'} },
 {"id": "nm_hwadeok", "name": "화덕이", "element": "fire", "rarity": 4, "hp": 485, "atk": 91, "title": "군고구마 장수", "desc": "화가 나면 얼굴이 달아올라요. 그날 구운 고구마가 제일 달대요.", "chain": {"name": "따끈따끈 군고구마", "need": 4, "target": "nearest", "power": 2.2}, "active": "nm_hwadeok", "look": {"body": "night86", "color": "#605568", "variant": "hwadeok"}}, {"id": "nm_bangul", "name": "방울이", "element": "water", "rarity": 4, "hp": 520, "atk": 84, "title": "금붕어 장수", "desc": "뜰채를 들고 금붕어를 따라다녀요. 사실 금붕어가 길을 더 잘 알아요.", "chain": {"name": "물방울 톡톡", "need": 5, "target": "random", "power": 0.9, "hits": 3}, "active": "nm_bangul", "look": {"body": "night86", "color": "#d69a67", "variant": "bangul"}}, {"id": "nm_ssuk", "name": "쑥쑥이", "element": "wood", "rarity": 4, "hp": 550, "atk": 79, "title": "달토끼 약초꾼", "desc": "잎 한 장만 맡아도 어느 산에서 자랐는지 알아요. 당근은 맛까지 봐야 한대요.", "chain": {"name": "약초 찧기", "need": 4, "target": "all", "power": 1.5}, "active": "nm_ssuk", "look": {"body": "night86", "color": "#fff4dc", "variant": "ssuk"}}, {"id": "nm_chorong", "name": "등비", "element": "light", "rarity": 4, "hp": 450, "atk": 93, "title": "등불 요정", "desc": "손님이 길을 잃으면 등불을 들고 집 앞까지 날아가 줘요.", "chain": {"name": "등불 반짝", "need": 4, "target": "nearest", "power": 2.3}, "active": "nm_chorong", "look": {"body": "night86", "color": "#ffe783", "variant": "chorong"}}, {"id": "nm_kkamang", "name": "까망이", "element": "dark", "rarity": 4, "hp": 490, "atk": 90, "title": "수습 저승사자", "desc": "갓이 눈을 가려서 오늘도 길을 잃었어요. 명부 뒤쪽엔 야시장 지도가 빼곡해요.", "chain": {"name": "명부에 적어둘 거야!", "need": 4, "target": "lowest", "power": 2.4}, "active": "nm_kkamang", "look": {"body": "night86", "color": "#464262", "variant": "kkamang"}}, {"id": "nm_bulgasal", "name": "불가살이", "element": "fire", "rarity": 5, "hp": 630, "atk": 119, "title": "쇠를 먹는 신수", "desc": "야시장 대장간의 단골손님. 숟가락까지 먹고 나서야 배가 불러요.", "chain": {"name": "와그작 와그작", "need": 4, "target": "nearest", "power": 2.8}, "active": "nm_bulgasal", "look": {"body": "night86", "color": "#ef6552", "variant": "bulgasal"}}, {"id": "nm_cheongha", "name": "청하", "element": "water", "rarity": 5, "hp": 650, "atk": 104, "title": "천년 이무기", "desc": "여의주에 친구들의 힘을 담아 두어요. 하늘로 떠날 날을 자꾸 미루고 있어요.", "chain": {"name": "구름 위의 용트림", "need": 4, "target": "all", "power": 1.9}, "active": "nm_cheongha", "look": {"body": "night86", "color": "#84d8f8", "variant": "cheongha"}}, {"id": "nm_sandeul", "name": "산들할배", "element": "wood", "rarity": 5, "hp": 675, "atk": 101, "title": "숲의 산신령", "desc": "산길을 손바닥처럼 알아요. 옆에서 길을 알려 주는 아기 호랑이 덕분이래요.", "chain": {"name": "호랑이야, 물어라!", "need": 4, "target": "nearest", "power": 2.7}, "active": "nm_sandeul", "look": {"body": "night86", "color": "#fff7de", "variant": "sandeul"}}, {"id": "nm_wolha", "name": "월하", "element": "light", "rarity": 5, "hp": 660, "atk": 115, "title": "달을 잃어버린 선녀", "desc": "달을 찾아 지상에 내려온 선녀. 달토끼가 졸면 월하도 하품을 해요.", "chain": {"name": "달토끼의 방아 찧기", "need": 4, "target": "all", "power": 2.3, "extra": "7체인 이상이면 다른 동료 게이지 +2"}, "active": "nm_wolha", "look": {"body": "night86", "color": "#b8a2ef", "variant": "wolha"}}, {"id": "nm_yeoubi", "name": "여우비", "element": "dark", "rarity": 5, "hp": 560, "atk": 135, "title": "달을 훔친 구미호", "desc": "매일 밤 야시장을 한 바퀴 돌아요. 누굴 지키는 거냐고 물으면 슬쩍 꼬리를 감춰요.", "chain": {"name": "여우불 따라오렴", "need": 4, "target": "farthest", "power": 3.2, "extra": "7체인 이상이면 여우불 1배씩 2발"}, "active": "nm_yeoubi", "look": {"body": "night86", "color": "#eed2e4", "variant": "yeoubi"}},
+  // ★ 디저트 시리즈 — 캐릭터 색 = 속성 색 · 강력한 장치(강화 타일·체인 2연타·추가 연결·흡혈·체인 성장)는 5성만
+  { id: 'd_tanghulu', name: '탕후링', element: 'fire', rarity: 4, hp: 490, atk: 88, dessert: true, title: '반짝반짝 딸기 탕후루',
+    desc: '설탕 옷을 입은 새빨간 딸기. 깨물면 바삭! 소리가 나서 다들 깜짝 놀라요.',
+    chain: { name: '설탕 코팅 톡', need: 5, power: 1.8, target: 'cross' }, active: 'd_tang_pop',
+    look: { body: 'round', color: '#FF7A6A', outline: '#602E28', deco: 'tanghulu', top: 'stick', topColor: '#FF5C5C', eyes: 'sparkle', mouth: 'smile', cheeks: true } },
+  { id: 'd_sodaring', name: '소다링', element: 'water', rarity: 4, hp: 520, atk: 80, dessert: true, title: '톡톡 튀는 소다 젤리',
+    desc: '말이 많고 톡톡 튀어요. 웃을 때마다 몸속에서 뽀글뽀글 기포가 올라와요.',
+    chain: { name: '톡톡 탄산', need: 5, power: 1.5, target: 'all' }, active: 'd_soda_spring',
+    look: { body: 'drop', color: '#6EC2F5', outline: '#29495D', deco: 'soda', top: 'cherry', topColor: '#FF5C6E', eyes: 'big', mouth: 'o', cheeks: true } },
+  { id: 'd_mincho', name: '민초냥', element: 'wood', rarity: 4, hp: 540, atk: 80, dessert: true, title: '호불호 민트초코 고양이',
+    desc: '"나 좋아해? 싫어해?"가 입버릇. 싫다는 친구에게도 꼭 한 입 권해요.',
+    chain: { name: '민트 냥냥 펀치', need: 5, power: 1.7, target: 'col3' }, active: 'd_mincho_bite',
+    look: { body: 'round', color: '#8EDDB4', outline: '#355344', deco: 'chips', ears: 'cat', earColor: '#8EDDB4', acc: 'bow', accColor: '#6B4430', eyes: 'happy', mouth: 'cat', cheeks: true } },
+  { id: 'd_madeleine', name: '마들랑', element: 'light', rarity: 4, hp: 530, atk: 82, dessert: true, title: '버터 향 조개 마들렌',
+    desc: '갓 구워져서 늘 따끈해요. 주변에 버터 향이 폴폴 퍼지면 마들랑이 온 거예요.',
+    chain: { name: '버터 반짝', need: 5, power: 1.4, target: 'all' }, active: 'd_madel_butter',
+    look: { body: 'shell', color: '#FFD86A', outline: '#605228', deco: 'ridges', top: 'halo', topColor: '#FFC93A', eyes: 'sparkle', mouth: 'cat', cheeks: true } },
+  { id: 'd_podorong', name: '포도롱', element: 'dark', rarity: 4, hp: 500, atk: 86, dessert: true, title: '새콤달콤 포도 젤리',
+    desc: '보랏빛 포도알이 송골송골. 새콤한 맛에 친구들 눈이 저절로 질끈 감겨요.',
+    chain: { name: '새콤 포도알', need: 5, power: 0.9, target: 'random', hits: 3 }, active: 'd_podo_poke',
+    look: { body: 'round', color: '#B49AEE', outline: '#443A5A', deco: 'grape', top: 'grapeleaf', topColor: '#7CCF6E', eyes: 'happy', mouth: 'cat', cheeks: true } },
+  { id: 'd_berry', name: '베리', element: 'fire', rarity: 5, hp: 630, atk: 116, dessert: true, title: '딸기 케이크 공주',
+    desc: '디저트 친구들을 이끄는 딸기 공주. 생일 촛불을 끄며 비는 소원은 꼭 이뤄진대요.',
+    chain: { name: '생크림 왈츠', need: 4, power: 2.2, target: 'all' }, active: 'd_berry_wish',
+    trait: { name: '디저트 세트', desc: '파티의 디저트 동료 1명마다 모든 동료의 체인 피해 +5%', dessertSet: 0.05 },
+    look: { body: 'cake', color: '#FF8A86', outline: '#603432', deco: 'berrycake', top: 'berrycrown', topColor: '#FFD45C', ears: 'wings', earColor: '#FFFFFF', acc: 'star', eyes: 'sparkle', mouth: 'smile', cheeks: true } },
+  { id: 'd_bubbling', name: '버블링', element: 'water', rarity: 5, hp: 650, atk: 116, dessert: true, title: '블루 소다 버블티',
+    desc: '빨대만 꽂으면 기운이 솟아요. 몸속 젤리 펄이 둥실둥실 떠다녀요.',
+    chain: { name: '펄 퐁퐁', need: 4, power: 0.8, target: 'random', hits: 4, drain: 0.08, drainMax: 0.06, extra: '준 피해의 8%만큼 HP 회복 (연결당 최대 6%)' }, active: 'd_bubble_straw',
+    look: { body: 'cup', color: '#7CC6F2', outline: '#2F4B5B', deco: 'pearls', decoColor: '#EAF7FF', top: 'crownstraw', topColor: '#FFE47B', strawColor: '#4FA3E6', gem: '#5CB8F2', ears: 'fin', earColor: '#BFE6FF', acc: 'star', eyes: 'big', mouth: 'tongue', cheeks: true } },
+  { id: 'd_matcharoll', name: '말차롤', element: 'wood', rarity: 5, hp: 610, atk: 120, dessert: true, title: '돌돌 말린 말차 롤 왕자',
+    desc: '느긋하게 굴러다니는 걸 좋아해요. 한번 구르기 시작하면 멈출 줄 몰라서 점점 세져요.',
+    chain: { name: '돌돌 굴러가기', need: 4, power: 2.6, target: 'col3', grow: 0.05, growMax: 0.3, extra: '기준보다 1체인 길어질 때마다 +5% (최대 +30%)' }, active: 'd_matcha_bomb',
+    look: { body: 'roll', color: '#8ED67E', outline: '#35512F', deco: 'swirl', decoColor: '#FFF8E8', top: 'crown', topColor: '#FFE47B', gem: '#4FA857', ears: 'wings', earColor: '#CBEAA2', acc: 'star', eyes: 'sleepy', mouth: 'smile', cheeks: true } },
+  { id: 'd_brulee', name: '브륄레', element: 'light', rarity: 5, hp: 600, atk: 118, dessert: true, title: '불꽃 토치 꼬마 셰프',
+    desc: '작은 토치로 설탕을 녹여 반짝이는 껍질을 만들어요. 숟가락으로 탁! 깨는 소리를 제일 좋아해요.',
+    chain: { name: '캐러멜 반짝', need: 4, power: 2.2, target: 'all' }, active: 'd_brulee_crack',
+    look: { body: 'square', color: '#FFE07A', outline: '#60552E', deco: 'brulee', top: 'chef', topColor: '#FFFFFF', ears: 'wings', earColor: '#FFF6D8', acc: 'star', eyes: 'sparkle', mouth: 'smile', cheeks: true } },
+  { id: 'd_taro', name: '타로', element: 'dark', rarity: 5, hp: 620, atk: 116, dessert: true, title: '한밤의 타로 라떼 바리스타',
+    desc: '보랏빛 타로 라떼를 내리는 밤의 바리스타. 우유 거품을 톡 터뜨리면 주변이 온통 보랏빛이 돼요.',
+    chain: { name: '타로 가루 흩뿌리기', need: 4, power: 2.2, target: 'all', cocoa: true, extra: '7체인 이상이면 HP가 가장 높은 적의 다음 공격 1회를 막아요' }, active: 'd_taro_foam',
+    look: { body: 'square', color: '#B49AEE', outline: '#443A5A', deco: 'taro', top: 'crownsteam', topColor: '#FFE47B', gem: '#9A6BE0', ears: 'bat', earColor: '#8E74D6', acc: 'star', eyes: 'sleepy', mouth: 'smile', cheeks: true } },
 ];
 
 // 플레이어(주인공) — 동료는 아니지만 같은 파츠 시스템으로 그림
@@ -4015,7 +4082,7 @@ const ACTIVE_SKILLS = {
   all_refresh:  { name: '두근두근 섞기', cost: 8,  effect: 'shuffle',     desc: '블록판을 새로 섞는다' },
   phoenix_miracle: { name:'불사조의 기적',cost:20,effect:'phoenixMiracle',power:3.5,turns:3,reviveRatio:.30,desc:'모든 적에게 3.5배 피해. 3턴 가호 중 전멸할 때 던전당 1회 HP 30%로 부활' },
   lava_inferno: { name:'용암 지옥',cost:22,effect:'lavaInferno',allPower:2.2,focusedPower:2.8,hits:4,burnTurns:2,burnPower:.9,desc:'전체 2.2배 + 최대 HP 적 2.8배×4. 2턴 화상(턴당 0.9배, 중첩 불가)' },
-  ocean_grace: { name:'대양의 가호',cost:22,effect:'oceanGrace',regenTurns:3,regenRatio:.25,shieldTurns:2,shieldRatio:.65,power:1.5,desc:'3턴 동안 턴마다 최대 HP 25% 회복 + 적 공격 2회 동안 피해 35% 감소 + 전체 1.5배 공격' },
+  ocean_grace: { name:'대양의 가호',cost:22,effect:'oceanGrace',regenTurns:3,regenRatio:.25,shieldTurns:2,shieldRatio:.65,power:1.5,desc:'3턴 동안 턴마다 최대 HP 25% 회복 + 2턴 동안 피해 35% 감소 + 전체 1.5배 공격' },
   tidal_vortex: { name:'해일의 소용돌이',cost:20,effect:'tidalVortex',power:10.5,splashPower:3.1,convertCount:0,healRatio:.08,desc:'HP가 가장 높은 적에게 10.5배 피해, 주변 적에게 3.1배 피해 + HP 8% 회복 + 일반 적 밀어내기' },
   world_tree: { name:'세계수의 축복',cost:20,effect:'worldTree',healRatio:.20,convertCount:5,nearCount:3,chainBoost:.5,actions:2,desc:'HP 20% 회복 + 풀 블록 5개(주변 우선 3개). 다음 2번의 연결 안에 풀 체인 1회 피해 +50%' },
   meteor_barrage: { name:'별똥별 대폭격',cost:23,effect:'meteorBarrage',allPower:.8,power:2.1,hits:7,desc:'전체 0.8배 타격 후 별똥별 7발 × 2.1배. 적 1명 남으면 집중 공격' },
@@ -4068,6 +4135,17 @@ const ACTIVE_SKILLS = {
   royal_thumb_garden:{name:'봄의 정원',cost:20,effect:'royalThumb',desc:'어떤 색과도 이어지는 무지개 꽃을 최대 3개 피워요. 꽃을 지날 때마다 HP를 6% 회복해요.'},
   royal_rapunzel_sun:{name:'황금빛 머리카락',cost:21,effect:'royalRapunzel',desc:'모든 적을 4배로 공격하고 일반 적을 최대 2칸 당겨요. 같은 가로·세로 줄에 4배 추가 피해를 줘요.'},
   royal_snowprince_mirror:{name:'사과한입 먹어볼래?',cost:22,effect:'royalSnowPrince',desc:'HP가 가장 높은 적에게 6배 피해를 줘요. 3턴간 매턴 적 최대 HP의 3%만큼 독 피해를 줘요. (턴당 공격력 5배 한도)'},
+  // ★ 디저트 시리즈
+  d_tang_pop:{name:'바삭 설탕 팡',cost:18,effect:'burn997',power:1.6,burnTurns:2,burnPower:0.5,desc:'모든 적에게 1.6배 피해 + 2턴 동안 화상(턴당 공격력 0.5배)'},
+  d_soda_spring:{name:'소다 퐁퐁',cost:17,effect:'soda997',heal:0.18,tiles:4,desc:'HP 18% 회복 + 물 타일 4개 생성'},
+  d_mincho_bite:{name:'호불호 한 입',cost:18,effect:'weak997',ratio:0.25,turns:2,desc:'민트초코를 억지로 한 입! 모든 적의 공격력을 2턴 동안 25% 낮춰요'},
+  d_madel_butter:{name:'버터 방패',cost:17,effect:'butter997',ratio:0.65,turns:2,heal:0.08,desc:'2턴 동안 받는 피해 35% 감소 + HP 8% 회복'},
+  d_podo_poke:{name:'포도알 콕',cost:18,effect:'vuln997',power:3.5,ratio:0.25,turns:2,desc:'HP가 가장 높은 적에게 3.5배 피해 + 그 적이 2턴 동안 받는 피해 25% 증가'},
+  d_berry_wish:{name:'촛불 소원',cost:25,effect:'double997',power:2,actions:1,desc:'모든 적에게 2배 피해 + 다음 연결에서 모든 동료의 체인이 2번 공격해요'},
+  d_bubble_straw:{name:'빨대 쭈욱',cost:24,effect:'straw997',ratio:0.15,healMax:0.2,tiles:4,desc:'HP가 가장 높은 적의 현재 HP 15%를 빨아들여 파티 HP 회복(최대 20%) + 가까운 타일 4개를 물 강화 타일로 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
+  d_matcha_bomb:{name:'쌉싸름 말차 폭탄',cost:24,effect:'mincho997',power:2,maxPower:5,fearTurns:1,desc:'모든 적에게 2배 피해 · 체력이 많이 남은 적일수록 최대 5배 · 쌉싸름한 맛에 일반 적은 1턴 동안 겁먹고 도망가요(공격 못 함)'},
+  d_brulee_crack:{name:'탁! 설탕 깨기',cost:25,effect:'brulee997',from:['fire','dark'],count:6,power:1.5,desc:'가까운 불·어둠 타일을 최대 6개 빛 강화 타일로 바꾸고 모든 적에게 1.5배 피해 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
+  d_taro_foam:{name:'보랏빛 거품 톡',cost:25,effect:'brulee997',from:['water','light'],count:6,power:1.5,desc:'가까운 물·빛 타일을 최대 6개 어둠 강화 타일로 바꾸고 모든 적에게 1.5배 피해 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
   royal_briar_thorns:{name:'잠든 장미정원',cost:23,effect:'royalBriar',desc:'일반 적은 2턴, 보스는 1턴 재워요. 다음 연결에서 모든 적이 기본·체인 피해를 40% 더 받아요.'},
 };
 
@@ -4232,6 +4310,67 @@ __mods['src/core/effects.js'] = (() => {
 // 모든 핸들러: async (battle, member, skill) => void
 const {cheb}=__mods['src/core/board.js'];
 const EFFECTS = {
+  // ★ 디저트 시리즈
+  async burn997(b,m,s){
+    for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
+    for(const e of b.aliveEnemies()){e.burn={turns:s.burnTurns,damage:Math.max(1,Math.round(m.atk*s.burnPower))};b.hooks.popup(e.r,e.c,'화상 2턴','#E0602A')}
+    b.hooks.sfx('boom');b.hooks.shake(6);
+  },
+  async soda997(b,m,s){
+    b.heal(Math.round(b.maxHp*s.heal));
+    const spots=b.garden86().filter(q=>b.board.get(q.r,q.c).color!==m.el);let n=0;
+    while(n<s.tiles&&spots.length){const q=b.rng.pick(spots);spots.splice(spots.indexOf(q),1);b.paint86(q,m.el);n++}
+    b.hooks.popupPlayer('물 타일 +'+n,'#3288bf');b.hooks.sfx('sparkle');
+  },
+  async weak997(b,m,s){
+    for(const e of b.aliveEnemies()){e.weak997={turns:s.turns,ratio:s.ratio};b.hooks.popup(e.r,e.c,'공격력 -'+Math.round(s.ratio*100)+'%','#4F9A5C',{big:true})}
+    b.hooks.sfx('sparkle');
+  },
+  async butter997(b,m,s){
+    b.guard992(s.turns,s.ratio);
+    b.heal(Math.round(b.maxHp*s.heal));
+    b.hooks.popupPlayer('버터 방패!','#D99A12');b.hooks.sfx('sparkle');
+  },
+  async vuln997(b,m,s){
+    const list=b.aliveEnemies();if(!list.length)return;
+    const e=list.reduce((a,x)=>x.hp>a.hp?x:a);
+    b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
+    if(e.hp>0){e.vuln997={turns:s.turns,ratio:s.ratio};b.hooks.popup(e.r,e.c,'받는 피해 +'+Math.round(s.ratio*100)+'%','#8E5BC2',{big:true,delay:220})}
+    b.hooks.sfx('hit');b.hooks.shake(5);
+  },
+  async brulee997(b,m,s){
+    const list=b.garden97(s.from).filter(q=>!b.board.get(q.r,q.c).enh997).slice(0,s.count);
+    for(const q of list){b.paint86(q,m.el);const t=b.board.get(q.r,q.c);t.enh997=true;b.hooks.burst(q.r,q.c,m.el,8)}
+    b.hooks.popupPlayer(b.elName97(m.el)+' 강화 타일 '+list.length+'개!',m.el==='dark'?'#7357C2':'#D99A12');b.hooks.sfx('sparkle');
+    await b.wait(220);
+    for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
+    b.hooks.sfx('boom');b.hooks.shake(8);
+  },
+  async straw997(b,m,s){
+    const list=b.aliveEnemies();
+    if(list.length){
+      const e=list.reduce((a,x)=>x.hp>a.hp?x:a),d=Math.max(1,Math.round(e.hp*s.ratio));
+      b.damageEnemy(e,d,{raw:true,color:m.el,big:true});
+      b.heal(Math.max(1,Math.min(Math.round(b.maxHp*s.healMax),d)));
+    }
+    const cells=b.garden86().filter(q=>!b.board.get(q.r,q.c).enh997).sort((a,c)=>cheb(a,b.player)-cheb(c,b.player)).slice(0,s.tiles);
+    for(const q of cells){b.paint86(q,m.el);const t=b.board.get(q.r,q.c);t.enh997=true;b.hooks.burst(q.r,q.c,m.el,8)}
+    b.hooks.popupPlayer('쭈욱! 물 강화 타일 '+cells.length+'개','#3288bf');b.hooks.sfx('heal');
+  },
+  async mincho997(b,m,s){
+    for(const e of b.aliveEnemies()){const p=s.power+(s.maxPower-s.power)*Math.max(0,Math.min(1,e.hp/e.maxHp));b.damageEnemy(e,b.skillDamage(m,e,p),{color:m.el,big:true})}
+    for(const e of b.aliveEnemies())if(!e.boss&&!e.def.boss&&!e.def.raid){e.fear997=s.fearTurns;b.hooks.popup(e.r,e.c,'쌉싸름! 겁먹었어요','#3FA88A',{big:true,delay:260})}
+    b.hooks.sfx('boom');b.hooks.shake(8);
+  },
+  async double997(b,m,s){
+    for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
+    b.double997=s.actions;
+    b.hooks.banner('촛불 소원! 다음 연결에서 체인 두 번 공격','fire',true);b.hooks.sfx('sparkle');
+  },
+  async espresso997(b){
+    b.espresso997=true;
+    b.hooks.banner('한 잔 더! 시간이 멈췄어요 · 지금 한 번 더 연결해요','dark',true);b.hooks.sfx('sparkle');
+  },
   async hwadeok(b,m,s){return EFFECTS.dropRate(b,m,s)},
   async kkamang(b,m,s){return EFFECTS.dropRate(b,m,s)},
   async bangul(b){
@@ -4310,13 +4449,13 @@ const EFFECTS = {
   },
   async convertShield(b,m,s) {
     b.board.convertRandom(s.count,m.el);
-    b.shield={turns:s.shieldTurns,ratio:s.shieldRatio};
+    b.guard992(s.shieldTurns,s.shieldRatio);
     b.hooks.popupPlayer('타일 생성 · 피해 30% 감소!', '#4A9E3E');
     b.hooks.sfx('sparkle');
   },
   async convertPercentHp(b,m,s) {
     b.board.convertRandom(s.count,m.el);
-    for(const e of b.aliveEnemies()) b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.ratio)),{color:m.el,big:true});
+    for(const e of b.aliveEnemies()) b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.ratio)),{raw:true,color:m.el,big:true});
     b.hooks.sfx('sparkle');
   },
   async damageAll(b, m, s) {
@@ -4355,16 +4494,16 @@ const EFFECTS = {
     b.hooks.sfx('sparkle');
   },
   async shield(b, m, s) {
-    b.shield = { turns: s.turns, ratio: s.ratio };
+    b.guard992(s.turns,s.ratio);
     b.hooks.popupPlayer('보호막!', '#D99A12');
     b.hooks.sfx('sparkle');
   },
   async delay(b, m, s) {
-    for (const e of b.aliveEnemies()) { e.cd += s.turns; b.hooks.popup(e.r, e.c, `+${s.turns}턴`, '#7357C2'); }
+    for (const e of b.aliveEnemies()) { if(b.delay992(e,s.turns)) b.hooks.popup(e.r, e.c, `+${s.turns}턴`, '#7357C2'); }
     b.hooks.sfx('sparkle');
   },
   async percentHp(b, m, s) {
-    for (const e of b.aliveEnemies()) b.damageEnemy(e, Math.max(1, Math.round(e.hp * s.ratio)), { color: m.el });
+    for (const e of b.aliveEnemies()) b.damageEnemy(e, Math.max(1, Math.round(e.hp * s.ratio)), {raw:true, color: m.el });
     b.hooks.sfx('boom');
   },
   async phoenixMiracle(b,m,s) {
@@ -4391,7 +4530,7 @@ const EFFECTS = {
   },
   async oceanGrace(b,m,s) {
     b.regen={turns:s.regenTurns,ratio:s.regenRatio};
-    b.shield={turns:s.shieldTurns,ratio:s.shieldRatio};
+    b.guard992(s.shieldTurns,s.shieldRatio);
     b.hooks.popupPlayer('바다의 가호! 매턴 25%', '#2A8EA6');
     for(const e of b.aliveEnemies()) b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el});
     b.hooks.sfx('heal');
@@ -4440,8 +4579,8 @@ const EFFECTS = {
     for(const e of b.aliveEnemies()) {
       b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el}); if(e.hp<=0)continue;
       if(e.boss) {
-        if(!e.delayImmune) {e.cd+=s.bossDelay; e.delayImmune=s.bossImmune+1;b.hooks.popup(e.r,e.c,'보스 공격 +1턴','#865AB6');}
-        else b.hooks.popup(e.r,e.c,'지연 면역','#926BA8');
+        if(b.delay992(e,s.bossDelay)) { e.delayImmune=s.bossImmune+1;b.hooks.popup(e.r,e.c,'보스 공격 +1턴','#865AB6');}
+
       } else {e.sleep=1;b.hooks.popup(e.r,e.c,'꿈속으로!','#815FC8');}
     }
     b.hooks.sfx('sparkle');
@@ -4449,7 +4588,7 @@ const EFFECTS = {
   async snowParade(b,m,s) {
     // 1) 현재 HP의 10%, 2) 공격력 4배 광역, 3) 살아남은 적에게 턴마다 1배 2회.
     // 기존 동결/보스 약화 효과는 보존한다.
-    for(const e of b.aliveEnemies()) b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.percentHp)),{color:m.el,big:true});
+    for(const e of b.aliveEnemies()) b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.percentHp)),{raw:true,color:m.el,big:true});
     for(const e of b.aliveEnemies()) {
       b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
       if(e.hp<=0)continue;
@@ -4547,23 +4686,23 @@ const EFFECTS = {
   },
   async healShield(b,m,s) {
     b.heal(Math.round(b.maxHp*s.healRatio));
-    b.shield={turns:s.shieldTurns,ratio:s.shieldRatio};
+    b.guard992(s.shieldTurns,s.shieldRatio);
     b.hooks.popupPlayer('회복 · 보호막!', '#55A0C6');
     b.hooks.sfx('sparkle');
   },
   async curseHeal(b,m,s) {
-    for(const e of b.aliveEnemies()) b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.ratio)),{color:m.el});
+    for(const e of b.aliveEnemies()) b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.ratio)),{raw:true,color:m.el});
     b.heal(Math.round(b.maxHp*s.healRatio));
     b.hooks.sfx('sparkle');
   },
   async delayHeal(b,m,s) {
-    for(const e of b.aliveEnemies()) {e.cd+=s.turns;b.hooks.popup(e.r,e.c,'잠깐!', '#7357C2');}
+    for(const e of b.aliveEnemies()) {if(b.delay992(e,s.turns))b.hooks.popup(e.r,e.c,'잠깐!', '#7357C2');}
     b.heal(Math.round(b.maxHp*s.healRatio));
   },
   async curseDelay(b,m,s) {
     for(const e of b.aliveEnemies()) {
-      b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.ratio)),{color:m.el});
-      if(e.hp>0) {e.cd+=s.turns;b.hooks.popup(e.r,e.c,'속박!', '#7357C2');}
+      b.damageEnemy(e,Math.max(1,Math.round(e.hp*s.ratio)),{raw:true,color:m.el});
+      if(e.hp>0) {if(b.delay992(e,s.turns))b.hooks.popup(e.r,e.c,'속박!', '#7357C2');}
     }
     b.hooks.sfx('sparkle');
   },
@@ -4721,7 +4860,7 @@ function moonInit(b,d){
  Object.assign(m,{seal:rule>0,lamp:rule<0,need:Math.abs(rule),marks:[],guide:[],done:false,phase:1,guard:boss&&(i===4||rule>0),stop:false,show:null,fx:[],first:true,opening:!b.floorIdx&&(i===1||i===6),extra:false,auto:false});
  if(has('ssuk')&&b.floorIdx)b.heal(Math.round(b.maxHp*.08));
  if(has('sandeul')){let a=b.flowerCells83().filter(q=>cheb(q,b.player)===1);if(a.length)b.flowers83.add(key(b.rng.pick(a)))}
- if(boss){let e=b.enemies[0];if(has('cheongha'))b.shield={ratio:.55,turns:3};
+ if(boss){let e=b.enemies[0];if(has('cheongha'))b.guard992(3,.55);
  if(has('kkamang'))e.cd++;
  if(has('yeoubi'))e.atk=Math.round(e.atk*.88);
  if(i===10)e.actions=['hit','moonStrike','hit'];if(i===8){e.actions=['leap','leap','hit'];e.cdMax=1}}
@@ -4775,7 +4914,7 @@ function moonInit(b,d){
  if(all){m.guard=false;m.stop=true;for(let e of b.aliveEnemies()){e.zone=null;e.cd=Math.max(2,e.cd)}}
  if(has('bangul')&&!m.extra)b.heal(Math.round(b.maxHp*.05));
  if(has('chorong')&&all)for(let a of b.party)a.gauge=Math.min(a.cost,a.gauge+2);
- if(has('yeoubi')&&seal&&all)for(let e of b.aliveEnemies())e.cd++;
+ if(has('yeoubi')&&seal&&all)for(let e of b.aliveEnemies())b.delay992(e,1);
  if(has('hwadeok')||all&&!b.floor.boss)for(let e of b.aliveEnemies())b.damageEnemy(e,Math.ceil(e.maxHp*((has('hwadeok')?.045*hits.length:0)+(all&&!b.floor.boss?.3:0))),{color:'fire',big:true});
  m.extra=true;b.hooks.sfx('clear');b.hooks.banner(all?(!b.aliveEnemies().length?'모두 밝혔어요!':b.floor.boss?'모두 점등 · 공격 취소':'모두 점등 · 전체 공격'):(seal?'그림자 호롱불 점등!':'호롱불 점등!'),'light',true);
  b.hooks.update();await b.wait(430);m.fx=[];
@@ -4850,7 +4989,7 @@ class Battle {
     this.moon86=this.fox86=this.herb86=0;this.lamp86=false;this.last86=null;this.castPair86=null;
     this.flowers83=new Set();this.ball83=this.briar83=this.sea83=false;
     // Temporary buffs reset on entering the next floor. Revival usage remains dungeon-wide.
-    this.shield=null; this.phoenixWard=0; this.regen=null; this.atkBuff=null; this.chainBoost=null; this.dropEffect=null;
+    this.prismReady=true; this.guards992=[]; this.shield=null; this.phoenixWard=0; this.regen=null; this.atkBuff=null; this.chainBoost=null; this.dropEffect=null;
     this.locks = []; this.ice = new Set(); this.portals = []; this.belt = null; this.chest = null; this.aurora = null; this.auroraRes = null; this.resMul = 1; this.frost = []; this.frostN = 0; this.frostCd = 0; this.auroraPending = false; this.conveyors = []; this.lotus = false; this.lanternMode = false; this.lanternPending = false; this.lanternDone = false;
     for (const e of this.floor.enemies) this.spawnEnemy(e.type, e.r, e.c);
     this.gims = (this.floor.gim || []).filter((g) => g.every).map((g) => ({ ...g, t: g.every - (g.offset || 0), armed: null }));
@@ -4979,13 +5118,13 @@ class Battle {
   auroraShift(quiet) {
     const A = this.auroraRes; A.t = A.every;
     const opts = ELEMENT_IDS.filter((x) => x !== A.el); A.el = opts[this.rng.int(opts.length)];
-    if (!quiet) this.hooks.banner('🌌 오로라가 ' + AUR_EL[A.el].name + ' 빛으로! ' + AUR_EL[A.el].name + ' 블록으로 공격하면 ×1.5', A.el, true);
+    if (!quiet) this.hooks.banner('오로라가 ' + AUR_EL[A.el].name + ' 색으로 바뀌었어요!', A.el, true); this.hooks.update();
     this.hooks.sfx('sparkle');
   }
   async auroraBurst() {
     const A = this.auroraRes; A.gauge = 0;
     this.stats.auroraBurst = (this.stats.auroraBurst || 0) + 1;
-    this.hooks.banner('🌌 오로라 커튼! 모든 적 공격 + ❄️ 빙결', A.el, true); this.hooks.sfx('skill');
+    this.hooks.banner('오로라 커튼! 모든 적 공격 + 1턴 빙결', A.el, true); this.hooks.sfx('skill');
     if (this.hooks.auroraFx) this.hooks.auroraFx(A.el);
     await this.wait(520); this.hooks.shake(10);
     this.beginDamageBatch();
@@ -5093,8 +5232,26 @@ class Battle {
   garden86(){return this.flowerCells83().filter(q=>!(this.chest?.r===q.r&&this.chest.c===q.c)&&!this.beamAtSafe86(q))}
   beamAtSafe86(q){return this.beacon&&this.beamAt(q.r,q.c)}
   water86(){return this.garden86().filter(q=>cheb(q,this.player)===1&&this.board.get(q.r,q.c).color!=='water')}
+  garden97(from){const F=[].concat(from);return this.garden86().filter(q=>F.includes(this.board.get(q.r,q.c).color)).sort((a,c)=>cheb(a,this.player)-cheb(c,this.player))}
+  elName97(k){return ({fire:'불',water:'물',wood:'풀',light:'빛',dark:'어둠'})[k]||k}
+  dmul997(m,len){
+    let k=1+Math.min(0.5,0.1*(this.enhN997||0));
+    const ch=m.def.chain;
+    if(ch.grow)k*=1+Math.min(ch.growMax||0.6,ch.grow*Math.max(0,(len||0)-ch.need));
+    if(this.party.some(p=>p.def.trait&&p.def.trait.dessertSet))k*=1+0.05*this.party.filter(p=>p.def.dessert).length;
+    return k;
+  }
+  flee997(e){
+    const p=this.player,d0=cheb(e,p);let best=null;
+    for(let dr=-1;dr<=1;dr++)for(let dc=-1;dc<=1;dc++){
+      if(!dr&&!dc)continue;const r=e.r+dr,c=e.c+dc;
+      if(!this.board.inside(r,c)||this.occupied(r,c))continue;
+      const d=cheb({r,c},p);if(d>d0&&(!best||d>best.d))best={r,c,d};
+    }
+    if(!best)return false;e.r=best.r;e.c=best.c;return true;
+  }
   paint86(q,color){const tile=this.board.get(q.r,q.c);tile.color=color;tile.pop=.01;if(color==='wood'||color==='water')this.hooks.burst(q.r,q.c,color,3)}
-  need86(m){return this.moon86?Math.max(3,m.def.chain.need-1):m.def.chain.need}
+  need86(m){const n=this.moon86?Math.max(3,m.def.chain.need-1):m.def.chain.need;return this.free997?Math.max(3,n-1):n}
   moonCells94(){return this.freeCells(1).filter(({r,c})=>cheb({r,c},this.player)===1&&!this.steamAt(r,c)&&!this.floodAt(r,c)&&this.board.get(r,c)?.color!=='light')}
   reason86(m){
     if(m.skill.effect==='wolha'&&!this.moonCells94().length)return '주변에 빛으로 바꿀 일반 타일이 없어요';
@@ -5104,6 +5261,8 @@ class Battle {
       if(this.last86.gauge>=this.last86.cost)return '직전 동료의 게이지가 가득 찼어요';
     }
     if(k==='bangul'&&!this.water86().length)return '주변에 바꿀 타일이 없어요';
+    if(k==='brulee997'&&!this.garden97(m.skill.from).length)return '바꿀 '+[].concat(m.skill.from).map(k=>this.elName97(k)).join('·')+' 타일이 없어요';
+    if(k==='espresso997'&&this.espresso997)return '이미 한 잔 마셨어요! 먼저 연결해 주세요';
     if(k==='sandeul'&&!this.garden86().length)return '바꿀 일반 타일이 없어요';
     if(k==='chorong'&&this.lamp86)return '이미 등불이 켜져 있어요';
     if(k==='ssuk'&&this.herb86)return '아직 보약 효과가 남아 있어요';
@@ -5356,7 +5515,7 @@ class Battle {
     const C = CONFIG.chain;
     const max = len >= CONFIG.maxChain ? CONFIG.maxChainMul : 1;
     const boosted = m.atk * this.traitMul(m) * (1 + this.boost83()) *
-      (this.chainBoost?.element === m.el ? (1 + this.chainBoost.ratio) : 1);
+      (this.chainBoost?.element === m.el ? (1 + this.chainBoost.ratio) : 1) * this.dmul997(m, len);
     const d = boosted * m.def.chain.power * (1 + C.lenBonus * (len - 1)) * max * (1 + C.comboBonus * combo)
       * affinity(m.el, e.el) * this.rng.range(0.95, 1.05);
     return Math.max(1, Math.round((d - e.defense) * (this.resMul || 1) * (1 + ((this.mods && this.mods.chainPer) || 0) * (len || 0))));   // v9.42 오로라 공명 ×1.5
@@ -5385,6 +5544,19 @@ class Battle {
       this.hooks.popup(e.r, e.c, total.toLocaleString('ko-KR'), color, { big: big || numbers.length > 1, aff, detail });
     }
   }
+  guard992(turns,ratio) {
+    const list=this.guards992;
+    const same=list.find(g=>g.ratio===ratio);
+    if(same)same.turns=Math.max(same.turns,turns);
+    else list.push({turns,ratio});
+    list.sort((a,b)=>a.ratio-b.ratio);
+    this.shield=list[0];
+  }
+  delay992(e,turns) {
+    if(e.delayImmune>0){this.hooks.popup(e.r,e.c,'지연 면역','#926BA8');return false}
+    e.cd+=turns;
+    return true;
+  }
   krAdj(e, dmg, opts) {
     const M = this.mods; if (!M || !M.on || !opts || !opts.color || !(dmg > 0)) return dmg;
     let mul = M.allDmg || 1;
@@ -5405,6 +5577,7 @@ class Battle {
   damageEnemy(e, dmg, opts = {}) {
     if (e.hp <= 0) return;
     if (!opts.raw) dmg = this.krAdj(e, dmg, opts);
+    if (e.vuln997 && !opts.raw) dmg = Math.max(1, Math.round(dmg * (1 + e.vuln997.ratio)));
     if (this.echoRec && !opts.echo) this.echoRec.set(e, (this.echoRec.get(e) || 0) + dmg);   // v9.58 모래시계 기록
     e.hp = Math.max(0, e.hp - dmg);
     if (e.hp === 0) this.stats.kills++;
@@ -5441,6 +5614,8 @@ class Battle {
   }
 
   damagePlayer(dmg, e) {
+    if (e && e.cocoa997) { e.cocoa997 = false; this.hooks.popupPlayer('코코아 가루로 막았어요!', '#7A4A2E'); this.hooks.sfx('sparkle'); return; }
+    if (e && e.weak997) dmg = Math.max(1, Math.round(dmg * (1 - e.weak997.ratio)));
     if(this.sea83||this.shield)dmg=Math.round(dmg*Math.min(this.sea83?.15:1,this.shield?.ratio??1));
     if (this.guardCut) dmg = Math.max(1, Math.round(dmg * (1 - this.guardCut)));
     if (this.mods.defCut) dmg = Math.max(1, Math.round(dmg * (1 - Math.min(0.4, this.mods.defCut))));
@@ -5470,6 +5645,8 @@ class Battle {
   async executePath(path) {
     if (this.busy || this.result || !path.length) return;
     this.busy = true;
+    this.enhN997 = 0;
+    if (this.espresso997) { this.espresso997 = false; this.free997 = true; }
     if(this.luna){this.luna.turn++;this.luna.walking=true}
     if (this.echo) { await this.echoFire(); if (await this.checkFloorClear()) { this.busy = false; this.hooks.update(); return; } }   // v9.58 ⏳ 지난 턴 메아리
     const color = this.resolvedColor85(path);
@@ -5479,9 +5656,9 @@ class Battle {
     const basicHitCounts = new Map();
     // 이번 턴에 선택한 속성의 동료만 주인공 뒤를 따라갑니다.
     // 다른 속성 동료는 카드에 남고, 체인 공격에 참여하지 않습니다.
-    this.pathColor = color; this.prismReady = true; this.zapKeys = new Set();
+    this.pathColor = color; this.zapKeys = new Set();
     const res = !!(this.auroraRes && this.auroraRes.el === color); this.resMul = res ? 1.5 : 1;   // v9.42 오로라 공명
-    if (res) { this.hooks.banner('🌌 오로라 공명 ×1.5!', color, true); this.hooks.sfx('sparkle'); }
+    if (res) { this.hooks.banner('오로라 공명! 피해 ×1.5', color, true); this.hooks.sfx('sparkle'); }
     const windN = (this.winds && this.winds.length) ? path.filter((q) => this.windAt(q.r, q.c)).length : 0;   // v9.42 순풍: 바람 칸 1개당 체인 +2
     let windSoFar = 0;
     if (typeof fortuneEvent === 'function') fortuneEvent('path', { color, len: path.length });
@@ -5503,6 +5680,7 @@ class Battle {
         m.r = behind.r; m.c = behind.c;
       });
       this.board.get(p.r, p.c).pop = 1;
+      { const tt = this.board.get(p.r, p.c); if (tt.enh997) { tt.enh997 = false; this.enhN997 = (this.enhN997 || 0) + 1; const pc = Math.min(50, this.enhN997 * 10); this.hooks.popup(p.r, p.c, '강화 +' + pc + '%', '#E0A82A', { big: true }); this.hooks.burst(p.r, p.c, 'light', 9); this.hooks.sfx('sparkle'); } }
       if (this.locks && this.locks.length) for (const l of this.locks) if (!l.open && l.color === color && cheb(l, p) === 1) this.openLock(l);
       if (this.chest && this.chest.r === p.r && this.chest.c === p.c) this.takeChest();
       { const s = this.starAt(p.r, p.c); if (s && !s.lit) { s.lit = true; this.hooks.burst(p.r, p.c, 'light', 8); this.hooks.popup(p.r, p.c, `★ ${this.starsG.filter((q) => q.lit).length}/3`, 'light', { big: true }); } }
@@ -5549,7 +5727,14 @@ class Battle {
         this.hooks.sfx('skill');
         await this.wait(160);
         this.beginDamageBatch();
-        for (const e of targets) this.damageEnemy(e, Math.max(1,Math.round(this.chainDamage(m, e, len, combo)*(m.el===color?1:.7))), { color: m.el, big: true });
+        { let dealt997 = 0; const reps997 = this.double997 > 0 ? 2 : 1;
+          for (let rr = 0; rr < reps997; rr++) {
+            if (rr) { this.endDamageBatch(); this.hooks.popupPlayer('두 번 공격!', '#F06A8A'); this.hooks.sfx('hit', k + 4); await this.wait(150); this.beginDamageBatch(); }
+            for (const e of targets) { if (e.hp <= 0) continue; const hp0 = e.hp; this.damageEnemy(e, Math.max(1,Math.round(this.chainDamage(m, e, len, combo)*(m.el===color?1:.7))), { color: m.el, big: true }); dealt997 += hp0 - e.hp; }
+          }
+          if (m.def.chain.drain && dealt997 > 0) { const h997 = Math.min(Math.round(this.maxHp * (m.def.chain.drainMax || 0.06)), Math.round(dealt997 * m.def.chain.drain)); if (h997 > 0) this.heal(h997); }
+          if (m.def.chain.cocoa && len >= 7) { const list = this.aliveEnemies(); if (list.length) { const t997 = list.reduce((a, x) => x.hp > a.hp ? x : a); t997.cocoa997 = true; this.hooks.popup(t997.r, t997.c, '코코아 가루! 다음 공격 1회 무효', '#7A4A2E', { big: true }); } }
+        }
         if(len>=7&&m.id==='nm_wolha')for(const a of this.party)if(a!==m)a.gauge=Math.min(a.cost,a.gauge+2);
         if(len>=7&&m.id==='nm_yeoubi')await this.fires86(m,2,m.el===color?1:.7,false);
         this.endDamageBatch();
@@ -5560,12 +5745,12 @@ class Battle {
     this.combo = combo;
     if (this.zapKeys && this.zapKeys.size) this.zapPending = [...this.zapKeys];
     if (windN) this.stats.windBonus = (this.stats.windBonus || 0) + windN * 2;
-    if (res && this.auroraRes) { const A = this.auroraRes; A.gauge = Math.min(100, A.gauge + path.length * 17); this.hooks.popupPlayer('🌌 공명 ' + A.gauge + '%', AUR_EL[color].deep); if (A.gauge >= 100) this.auroraPending = true; }
+    if (res && this.auroraRes) { const A = this.auroraRes; A.gauge = Math.min(100, A.gauge + path.length * 17); this.hooks.popupPlayer('공명 ' + A.gauge + '%', AUR_EL[color].deep); if (A.gauge >= 100) this.auroraPending = true; }
     this.stats.maxChain = Math.max(this.stats.maxChain, len);
     this.stats.maxCombo = Math.max(this.stats.maxCombo, combo);
 
     // 게이지 충전
-    for (const m of this.party) {
+    if (!this.free997) for (const m of this.party) {
       const g = Math.round((m.el === color ? len * CONFIG.gauge.sameColor : Math.ceil(len * CONFIG.gauge.otherColorRatio)) * (this.mods.gaugeMul || 1));
       m.gauge = Math.min(m.cost, m.gauge + g);
     }
@@ -5626,8 +5811,11 @@ class Battle {
 
     this.ball83=this.briar83=false;
     if(this.atkBuff && --this.atkBuff.actionsLeft <= 0) this.atkBuff=null;
+    if(this.double997 > 0 && --this.double997 <= 0) this.hooks.popupPlayer('촛불 소원 끝', '#B07A9A');
     if(this.chainBoost && --this.chainBoost.actionsLeft <= 0) this.chainBoost=null;
+    const free997 = this.free997; this.free997 = false;
     if (await this.checkFloorClear()) { this.busy = false; return; }
+    if (free997) { this.hooks.banner('시간이 다시 흘러요', 'dark', true); this.restoreStoryMove(); this.busy = false; this.hooks.update(); return; }
     const effectCleared = await this.enemyPhase();
     if (effectCleared || this.result) { this.busy=false; this.hooks.update(); return; }
     this.endTurn();
@@ -5641,6 +5829,7 @@ class Battle {
     const ch = m.def.chain;
     switch (ch.target) {
       case 'farthest':return [this.far86()];
+      case 'col3': { const l = alive.filter((e) => Math.abs(e.c - this.player.c) <= 1); return l.length ? l : [this.nearest(alive)]; }
       case 'all': return alive;
       case 'lowest': return [alive.reduce((a, b) => (b.hp < a.hp ? b : a))];
       case 'random': return Array.from({ length: ch.hits || 1 }, () => this.rng.pick(alive));
@@ -5717,7 +5906,7 @@ class Battle {
     if (this.puddles) ex.push('💧 웅덩이를 지나면 이어진 웅덩이 근처 적 전원 찌릿!');
     if (this.lotus) ex.push('🪷 연잎에서 멈추면 짝 연잎으로 폴짝');
     if (this.lanternMode) ex.push('🏮 같은 색으로 등불 옆을 지나 모두 켜면 전체 공격');
-    if (this.auroraRes) ex.push('🌌 오로라 색 블록으로 공격하면 ×1.5, 공명 100%면 전체 공격');
+    if (this.auroraRes) ex.push('위 안내판의 오로라 색 타일로 공격하면 피해 ×1.5');
     if (this.frostN) ex.push('❄️ 얼음 껍질 옆을 지나면 파직! 근처 적 냉기 피해');
     if (this.conveyors && this.conveyors.length) ex.push('⚙️ 충돌 벨트: 밀린 적이 막히면 쾅!');
     if (this.winds && this.winds.length) ex.push('🌬️ 순풍: 바람 다음 칸은 색이 달라도 이어지고 체인 +2');
@@ -5815,6 +6004,7 @@ class Battle {
         }
         if (n > 0) { this.hooks.popup(e.r, e.c, '부하 호출!', '#7357C2', { big: true }); this.hooks.sfx('summon'); this.hooks.update(); await this.wait(320); }
       }
+      if (e.fear997 > 0) { e.fear997--; if (this.flee997(e)) { this.hooks.enemyMove(e.r, e.c); await this.wait(170); } this.hooks.popup(e.r, e.c, '겁먹어서 도망!', '#3FA88A'); continue; }
       if (e.chill > 0) { e.chill--; this.hooks.popup(e.r, e.c, '❄️ 꽁꽁! 행동 연기', '#4A9BD6'); continue; }
       if (e.soak > 0) { e.soak--; this.hooks.popup(e.r, e.c, '🌊 허우적! 행동 연기', '#2E8FB0'); continue; }
       if (e.shock > 0) { e.shock--; this.hooks.popup(e.r, e.c, '⚡ 찌릿! 마비', '#B8901A'); continue; }
@@ -5906,16 +6096,17 @@ class Battle {
   }
 
   endTurn() {
-    this.turn++; this.stats.turns++;
+    this.turn++; this.stats.turns++; this.prismReady=true;
     this.turnsLeft = Math.max(0, this.turnsLeft - 1);
     if(this.regen) {
       this.heal(Math.round(this.maxHp*this.regen.ratio));
       if(--this.regen.turns<=0)this.regen=null;
     }
     this.sea83=false;
-    if (this.shield && --this.shield.turns <= 0) this.shield = null;
+    if(this.shield){this.guards992=this.guards992.filter(g=>--g.turns>0);this.shield=this.guards992[0]||null}
     if(this.phoenixWard>0)this.phoenixWard--;
     for(const e of this.aliveEnemies())if(e.delayImmune>0)e.delayImmune--;
+    for(const e of this.aliveEnemies()){ if(e.vuln997&&--e.vuln997.turns<=0)e.vuln997=null; if(e.weak997&&--e.weak997.turns<=0)e.weak997=null; }
     if (this.treasure && !this.result) this.chestTick();
     if (this.d.raid && this.turnsLeft === 0 && !this.result) {
       this.result = { win: false, raid: true, timeUp: true, stats: this.stats };
@@ -6116,9 +6307,133 @@ function shade(hex, amt) {
 }
 function hashStr(s) { let h = 7; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return Math.abs(h); }
 
-const HEAD_TOP = { round: -0.46, blob: -0.44, bean: -0.5, square: -0.42, drop: -0.58, ghost: -0.47 };
-const EYE_Y = { round: -0.04, blob: 0.0, bean: -0.12, square: -0.06, drop: 0.02, ghost: -0.08 };
+const HEAD_TOP = { round: -0.46, blob: -0.44, bean: -0.5, square: -0.42, drop: -0.58, ghost: -0.47, cake: -0.47, macaron: -0.4, roll: -0.34, pudding: -0.47, shell: -0.42, cup: -0.53 };
+const EYE_Y = { round: -0.04, blob: 0.0, bean: -0.12, square: -0.06, drop: 0.02, ghost: -0.08, cake: 0.02, macaron: -0.1, roll: 0.0, pudding: 0.04, shell: 0.06, cup: 0.04 };
 
+
+// 디저트 시리즈 몸 무늬 (몸 모양 안쪽에 그림)
+function dessertDeco(ctx, L, s, t) {
+  const dc = L.decoColor;
+  const drip = (y0, color, pts) => {
+    ctx.fillStyle = color; ctx.beginPath(); ctx.moveTo(-0.7 * s, -0.8 * s); ctx.lineTo(0.7 * s, -0.8 * s); ctx.lineTo(0.7 * s, y0 * s);
+    for (const [x, d] of pts) { ctx.quadraticCurveTo((x + 0.09) * s, y0 * s, x * s, (y0 + d) * s); ctx.quadraticCurveTo((x - 0.05) * s, (y0 + d + 0.06) * s, (x - 0.08) * s, y0 * s); }
+    ctx.lineTo(-0.7 * s, y0 * s); ctx.closePath(); ctx.fill();
+  };
+  switch (L.deco) {
+    case 'hotteok': {   // 노릇한 가장자리 + 살짝 비친 꿀 + 씨앗
+      ctx.save(); bodyPath(ctx, L.body, s); ctx.lineWidth = 0.18 * s; ctx.strokeStyle = 'rgba(176,100,34,.3)'; ctx.stroke(); ctx.restore();
+      ctx.fillStyle = 'rgba(255,236,180,.45)'; ctx.beginPath(); ctx.ellipse(0, -0.04 * s, 0.34 * s, 0.2 * s, 0, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#D9781E'; ctx.beginPath(); ctx.ellipse(0.24 * s, 0.24 * s, 0.1 * s, 0.045 * s, -0.2, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#FFC45A'; ctx.beginPath(); ctx.ellipse(0.22 * s, 0.225 * s, 0.05 * s, 0.018 * s, -0.2, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#FFF4D6'; for (const [x, y, a] of [[-0.3, -0.24, 0.5], [0.28, -0.27, -0.6], [-0.36, 0.16, 1], [-0.2, 0.28, -0.4]]) { ctx.beginPath(); ctx.ellipse(x * s, y * s, 0.024 * s, 0.012 * s, a, 0, TAU); ctx.fill(); }
+      break;
+    }
+    case 'tanghulu': {   // 반짝이는 설탕 코팅 + 딸기씨
+      ctx.fillStyle = '#FFE9A8'; for (const [x, y] of [[-0.3, -0.2], [0.28, -0.24], [-0.36, 0.12], [0.34, 0.1], [-0.18, 0.3], [0.16, 0.3], [0.0, -0.36], [-0.12, -0.3], [0.12, -0.32]]) { ctx.beginPath(); ctx.ellipse(x * s, y * s, 0.016 * s, 0.026 * s, x, 0, TAU); ctx.fill(); }
+      ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.beginPath(); ctx.ellipse(0.24 * s, -0.16 * s, 0.05 * s, 0.13 * s, 0.5, 0, TAU); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.beginPath(); ctx.ellipse(-0.3 * s, 0.24 * s, 0.07 * s, 0.03 * s, -0.4, 0, TAU); ctx.fill();
+      break;
+    }
+    case 'grape': {   // 포도알 무늬
+      for (const [x, y] of [[-0.3, -0.24], [0.3, -0.24], [-0.38, 0.1], [0.38, 0.1], [-0.22, 0.3], [0.22, 0.3], [0, 0.36], [-0.12, -0.38], [0.12, -0.38]]) {
+        ctx.fillStyle = shade(L.color, -0.12); ctx.beginPath(); ctx.arc(x * s, y * s, 0.075 * s, 0, TAU); ctx.fill();
+        ctx.fillStyle = 'rgba(255,255,255,.45)'; ctx.beginPath(); ctx.arc((x - 0.025) * s, (y - 0.025) * s, 0.018 * s, 0, TAU); ctx.fill();
+      }
+      break;
+    }
+    case 'taro': {   // 하얀 우유 거품 + 하트 라떼 아트 + 타로 알갱이
+      ctx.fillStyle = '#FFF7F0'; ctx.beginPath(); ctx.moveTo(-0.7 * s, -0.8 * s); ctx.lineTo(0.7 * s, -0.8 * s); ctx.lineTo(0.7 * s, -0.24 * s);
+      for (let i = 0; i < 7; i++) { const x0 = 0.7 - i * 0.2; ctx.quadraticCurveTo((x0 - 0.1) * s, (-0.17 + (i % 2) * 0.03) * s, (x0 - 0.2) * s, -0.24 * s); }
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#D7C3F5'; ctx.beginPath(); const hx = -0.2 * s, hy = -0.33 * s, hr = 0.045 * s;
+      ctx.moveTo(hx, hy + hr * 1.3); ctx.bezierCurveTo(hx - hr * 2, hy, hx - hr, hy - hr * 1.4, hx, hy - hr * 0.4); ctx.bezierCurveTo(hx + hr, hy - hr * 1.4, hx + hr * 2, hy, hx, hy + hr * 1.3); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,.35)'; for (const [x, y] of [[-0.32, 0.18], [0.3, 0.12], [0.06, 0.32], [-0.1, 0.24], [0.24, 0.3]]) { ctx.beginPath(); ctx.arc(x * s, y * s, 0.022 * s, 0, TAU); ctx.fill(); }
+      break;
+    }
+    case 'soda': {   // 뽀글뽀글 탄산
+      ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 0.035 * s;
+      for (const [x, y, r, sp] of [[0.26, 0.0, 0.06, 0], [0.14, 0.24, 0.04, 1.3], [-0.28, 0.18, 0.035, 2.2], [0.32, 0.26, 0.025, 3], [-0.2, -0.22, 0.03, 4]]) { const yy = (y - ((t * 0.12 + sp * 0.1) % 0.3)) * s; ctx.beginPath(); ctx.arc(x * s, yy, r * s, 0, TAU); ctx.stroke(); }
+      ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.ellipse(-0.24 * s, -0.06 * s, 0.05 * s, 0.14 * s, 0.3, 0, TAU); ctx.fill();
+      break;
+    }
+    case 'caramel': {   // 푸딩 위 캐러멜이 주르륵
+      drip(-0.24, dc, [[0.4, 0.06], [0.22, 0.12], [0.02, 0.05], [-0.2, 0.13], [-0.4, 0.07]]);
+      ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.beginPath(); ctx.ellipse(-0.12 * s, -0.36 * s, 0.1 * s, 0.025 * s, -0.2, 0, TAU); ctx.fill();
+      ctx.fillStyle = 'rgba(200,120,30,.18)'; ctx.fillRect(-0.7 * s, 0.26 * s, 1.4 * s, 0.3 * s);
+      break;
+    }
+    case 'swirl': {   // 롤케이크 양 끝 크림 소용돌이
+      for (const k of [-1, 1]) {
+        const cx = k * 0.44 * s, cy = 0.04 * s;
+        ctx.fillStyle = shade(L.color, -0.1); ctx.beginPath(); ctx.arc(cx, cy, 0.2 * s, 0, TAU); ctx.fill();
+        ctx.strokeStyle = dc; ctx.lineWidth = 0.055 * s; ctx.beginPath();
+        for (let a = 0; a < 4.2 * Math.PI; a += 0.2) { const r = 0.02 * s + a * 0.013 * s; const x = cx + Math.cos(a * k) * r, y = cy + Math.sin(a * k) * r; if (a === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); }
+        ctx.stroke();
+      }
+      ctx.fillStyle = 'rgba(255,255,255,.28)'; for (const [x, y] of [[-0.1, -0.22], [0.12, -0.24], [0.02, 0.3]]) { ctx.beginPath(); ctx.arc(x * s, y * s, 0.018 * s, 0, TAU); ctx.fill(); }
+      break;
+    }
+    case 'ridges': {   // 마들렌 조개 무늬
+      ctx.strokeStyle = 'rgba(170,98,28,.38)'; ctx.lineWidth = 0.035 * s;
+      for (const k of [-0.42, -0.26, 0.26, 0.42]) { ctx.beginPath(); ctx.moveTo(k * 0.25 * s, 0.42 * s); ctx.quadraticCurveTo(k * 0.9 * s, 0.1 * s, k * 1.05 * s, -0.3 * s); ctx.stroke(); }
+      ctx.fillStyle = 'rgba(190,110,30,.3)'; ctx.fillRect(-0.7 * s, 0.28 * s, 1.4 * s, 0.3 * s);
+      ctx.fillStyle = 'rgba(255,255,255,.4)'; ctx.beginPath(); ctx.ellipse(0.2 * s, -0.3 * s, 0.08 * s, 0.03 * s, 0.4, 0, TAU); ctx.fill();
+      break;
+    }
+    case 'cookie': {   // 까만 쿠키 사이 하얀 크림 (눈은 크림 위)
+      ctx.fillStyle = '#FFF8EC'; ctx.beginPath(); ctx.moveTo(-0.7 * s, -0.27 * s);
+      for (let i = 0; i <= 14; i++) ctx.lineTo((-0.7 + i * 0.1) * s, (-0.27 + (i % 2 ? 0.02 : 0)) * s);
+      for (let i = 14; i >= 0; i--) ctx.lineTo((-0.7 + i * 0.1) * s, (0.08 + (i % 2 ? -0.02 : 0)) * s);
+      ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,.18)'; ctx.lineWidth = 0.03 * s;
+      for (const [x, y] of [[-0.3, -0.33], [0, -0.35], [0.3, -0.33], [-0.3, 0.24], [0, 0.27], [0.3, 0.24]]) { ctx.beginPath(); ctx.arc(x * s, y * s, 0.045 * s, 0, TAU); ctx.stroke(); }
+      break;
+    }
+    case 'brulee': {   // 반짝이는 설탕 껍질 + 하얀 그릇
+      drip(-0.2, '#D9862C', [[0.38, 0.03], [0.1, 0.05], [-0.2, 0.03]]);
+      ctx.strokeStyle = 'rgba(255,240,200,.75)'; ctx.lineWidth = 0.022 * s;
+      for (const seg of [[[-0.3, -0.36], [-0.18, -0.3], [-0.1, -0.38]], [[0.06, -0.32], [0.18, -0.36], [0.3, -0.28]]]) { ctx.beginPath(); seg.forEach(([x, y], i) => i ? ctx.lineTo(x * s, y * s) : ctx.moveTo(x * s, y * s)); ctx.stroke(); }
+      ctx.fillStyle = '#FFFFFF'; ctx.fillRect(-0.7 * s, 0.2 * s, 1.4 * s, 0.4 * s);
+      ctx.strokeStyle = 'rgba(59,42,38,.12)'; ctx.lineWidth = 0.03 * s;
+      for (let x = -0.4; x <= 0.41; x += 0.13) { ctx.beginPath(); ctx.moveTo(x * s, 0.24 * s); ctx.lineTo(x * s, 0.44 * s); ctx.stroke(); }
+      break;
+    }
+    case 'pearls': {   // 밀크티 컵 뚜껑 + 펄
+      ctx.fillStyle = 'rgba(255,255,255,.5)'; ctx.fillRect(-0.7 * s, -0.8 * s, 1.4 * s, 0.6 * s);
+      ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.fillRect(-0.7 * s, -0.23 * s, 1.4 * s, 0.06 * s);
+      for (const [x, y, ph] of [[-0.26, 0.31, 0], [-0.13, 0.35, 1.2], [0.0, 0.36, 2.1], [0.13, 0.35, 3], [0.26, 0.31, 4], [-0.3, 0.2, 5.1], [0.3, 0.2, 0.6]]) {
+        const yy = (y + Math.sin(t * 2 + ph) * 0.015) * s;
+        ctx.fillStyle = dc || '#3E2721'; ctx.beginPath(); ctx.arc(x * s, yy, 0.05 * s, 0, TAU); ctx.fill(); ctx.strokeStyle = 'rgba(59,42,38,.25)'; ctx.lineWidth = 0.015 * s; ctx.stroke();
+        ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.arc((x - 0.015) * s, yy - 0.018 * s, 0.014 * s, 0, TAU); ctx.fill();
+      }
+      break;
+    }
+    case 'chips': {   // 민트초코 칩
+      ctx.fillStyle = '#4A2E24';
+      for (const [x, y, a] of [[-0.32, -0.26, 0.4], [0.3, -0.3, -0.5], [-0.38, 0.18, 1], [0.36, 0.12, -1.1], [0.02, 0.32, 0.2], [-0.14, -0.38, -0.3], [0.18, 0.3, 0.8], [-0.2, 0.3, -0.7]]) {
+        ctx.save(); ctx.translate(x * s, y * s); ctx.rotate(a); ctx.beginPath(); ctx.moveTo(0, -0.04 * s); ctx.lineTo(0.035 * s, 0.025 * s); ctx.lineTo(-0.035 * s, 0.025 * s); ctx.closePath(); ctx.fill(); ctx.restore();
+      }
+      break;
+    }
+    case 'berrycake': {   // 생크림 지붕 + 딸기 단면 띠
+      ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.moveTo(-0.6 * s, -0.7 * s); ctx.lineTo(0.6 * s, -0.7 * s); ctx.lineTo(0.6 * s, -0.18 * s);
+      const n = 5, w = 1.2 * s / n;
+      for (let i = 0; i < n; i++) { const x0 = 0.6 * s - i * w; ctx.quadraticCurveTo(x0 - w * 0.25, (i % 2 ? -0.04 : -0.1) * s, x0 - w * 0.5, -0.18 * s); ctx.quadraticCurveTo(x0 - w * 0.75, -0.22 * s, x0 - w, -0.18 * s); }
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#FFFFFF'; ctx.fillRect(-0.7 * s, 0.2 * s, 1.4 * s, 0.07 * s);
+      for (let x = -0.36; x <= 0.37; x += 0.18) { ctx.fillStyle = '#FF5C6E'; ctx.beginPath(); ctx.arc(x * s, 0.235 * s, 0.05 * s, Math.PI, 0); ctx.fill(); ctx.fillStyle = '#FFD1D8'; ctx.beginPath(); ctx.arc(x * s, 0.235 * s, 0.025 * s, Math.PI, 0); ctx.fill(); }
+      for (const [x, y, c] of [[-0.3, -0.34, '#FFD45C'], [0.14, -0.42, '#8ED1F5'], [0.3, -0.28, '#9ED98C'], [-0.06, -0.3, '#FF8FB1']]) { ctx.fillStyle = c; ctx.beginPath(); ctx.ellipse(x * s, y * s, 0.035 * s, 0.018 * s, x * 3, 0, TAU); ctx.fill(); }
+      break;
+    }
+    case 'tira': {   // 코코아 가루 + 커피 시트 층
+      ctx.fillStyle = '#6B4430'; ctx.fillRect(-0.7 * s, -0.8 * s, 1.4 * s, 0.56 * s);
+      ctx.fillStyle = 'rgba(255,230,200,.35)'; for (const [x, y] of [[-0.3, -0.34], [-0.1, -0.3], [0.12, -0.36], [0.3, -0.3], [0.02, -0.38], [-0.22, -0.28], [0.22, -0.27]]) { ctx.beginPath(); ctx.arc(x * s, y * s, 0.014 * s, 0, TAU); ctx.fill(); }
+      ctx.fillStyle = '#B9875A'; ctx.fillRect(-0.7 * s, 0.17 * s, 1.4 * s, 0.1 * s);
+      ctx.fillStyle = '#8C5B3A'; ctx.fillRect(-0.7 * s, 0.36 * s, 1.4 * s, 0.2 * s);
+      break;
+    }
+  }
+}
 function bodyPath(ctx, body, s) {
   ctx.beginPath();
   switch (body) {
@@ -6127,6 +6442,33 @@ function bodyPath(ctx, body, s) {
       ctx.moveTo(-w, b);
       ctx.bezierCurveTo(-w * 1.02, -0.62 * s, w * 1.02, -0.62 * s, w, b);
       ctx.quadraticCurveTo(0, b + 0.07 * s, -w, b);
+      break;
+    }
+    case 'cake': {   // 디저트 시리즈: 둥근 지붕 케이크
+      ctx.moveTo(-0.48 * s, 0.38 * s); ctx.lineTo(-0.48 * s, -0.1 * s);
+      ctx.bezierCurveTo(-0.48 * s, -0.6 * s, 0.48 * s, -0.6 * s, 0.48 * s, -0.1 * s);
+      ctx.lineTo(0.48 * s, 0.38 * s); ctx.quadraticCurveTo(0, 0.45 * s, -0.48 * s, 0.38 * s);
+      break;
+    }
+    case 'macaron': ctx.roundRect(-0.53 * s, -0.4 * s, 1.06 * s, 0.8 * s, 0.38 * s); break;
+    case 'roll': ctx.roundRect(-0.56 * s, -0.34 * s, 1.12 * s, 0.74 * s, 0.36 * s); break;
+    case 'pudding': {
+      ctx.moveTo(-0.5 * s, 0.38 * s); ctx.lineTo(-0.38 * s, -0.28 * s);
+      ctx.bezierCurveTo(-0.34 * s, -0.54 * s, 0.34 * s, -0.54 * s, 0.38 * s, -0.28 * s);
+      ctx.lineTo(0.5 * s, 0.38 * s); ctx.quadraticCurveTo(0, 0.46 * s, -0.5 * s, 0.38 * s);
+      break;
+    }
+    case 'shell': {
+      ctx.moveTo(-0.56 * s, 0.36 * s);
+      ctx.bezierCurveTo(-0.64 * s, -0.56 * s, 0.64 * s, -0.56 * s, 0.56 * s, 0.36 * s);
+      ctx.quadraticCurveTo(0, 0.45 * s, -0.56 * s, 0.36 * s);
+      break;
+    }
+    case 'cup': {
+      ctx.moveTo(-0.44 * s, -0.2 * s);
+      ctx.bezierCurveTo(-0.44 * s, -0.64 * s, 0.44 * s, -0.64 * s, 0.44 * s, -0.2 * s);
+      ctx.lineTo(0.35 * s, 0.38 * s); ctx.quadraticCurveTo(0, 0.46 * s, -0.35 * s, 0.38 * s);
+      ctx.closePath();
       break;
     }
     case 'bean': ctx.roundRect(-0.38 * s, -0.5 * s, 0.76 * s, 0.9 * s, 0.36 * s); break;
@@ -6244,6 +6586,103 @@ function drawTop(ctx, L, s, t) {
   const top = (HEAD_TOP[L.body] ?? -0.46) * s;
   const tc = L.topColor || shade(L.color, -0.15);
   switch (L.top) {
+    case 'cherry': {   // 디저트 시리즈 머리 장식
+      const y = top + 0.02 * s, sw = Math.sin(t * 2.6) * 0.08;
+      ctx.save(); ctx.translate(0.06 * s, y); ctx.rotate(sw);
+      ctx.save(); ctx.strokeStyle = '#4E8A3A'; ctx.beginPath(); ctx.moveTo(0, -0.05 * s); ctx.quadraticCurveTo(0.04 * s, -0.24 * s, 0.16 * s, -0.26 * s); ctx.stroke(); ctx.restore();
+      ctx.beginPath(); ctx.arc(0, -0.04 * s, 0.09 * s, 0, TAU); fillStroke(ctx, tc);
+      ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.beginPath(); ctx.arc(-0.03 * s, -0.07 * s, 0.022 * s, 0, TAU); ctx.fill();
+      ctx.restore();
+      break;
+    }
+    case 'stick': {   // 탕후루 꼬치 + 위에 작은 딸기
+      const y = top + 0.04 * s;
+      ctx.save(); ctx.translate(0, y); ctx.rotate(Math.sin(t * 2) * 0.04);
+      ctx.beginPath(); ctx.roundRect(-0.025 * s, -0.36 * s, 0.05 * s, 0.38 * s, 0.02 * s); fillStroke(ctx, '#E8C38C');
+      ctx.beginPath(); ctx.arc(0, -0.3 * s, 0.09 * s, 0, TAU); fillStroke(ctx, tc);
+      ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.beginPath(); ctx.ellipse(0.03 * s, -0.33 * s, 0.018 * s, 0.035 * s, 0.4, 0, TAU); ctx.fill();
+      ctx.restore();
+      break;
+    }
+    case 'grapeleaf': {
+      const y = top + 0.02 * s, sw = Math.sin(t * 2.4) * 0.1;
+      ctx.save(); ctx.translate(0, y); ctx.rotate(sw);
+      ctx.beginPath(); ctx.moveTo(0, 0.02 * s); ctx.quadraticCurveTo(0.02 * s, -0.08 * s, -0.02 * s, -0.14 * s); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(0, -0.06 * s); ctx.bezierCurveTo(0.08 * s, -0.2 * s, 0.24 * s, -0.16 * s, 0.22 * s, -0.04 * s); ctx.bezierCurveTo(0.16 * s, 0.0, 0.06 * s, -0.02 * s, 0, -0.06 * s); ctx.closePath(); fillStroke(ctx, tc);
+      ctx.save(); ctx.strokeStyle = '#4E8A3A'; ctx.lineWidth *= 0.6; ctx.beginPath(); ctx.arc(-0.1 * s, -0.12 * s, 0.05 * s, 0.5, 5.4); ctx.stroke(); ctx.restore();
+      ctx.restore();
+      break;
+    }
+    case 'crownstraw': {   // 왕관 + 비스듬한 빨대
+      { const y = top + 0.1 * s; ctx.save(); ctx.translate(0.2 * s, y); ctx.rotate(0.45 + Math.sin(t * 2) * 0.03);
+        ctx.beginPath(); ctx.roundRect(-0.04 * s, -0.42 * s, 0.08 * s, 0.42 * s, 0.03 * s); fillStroke(ctx, '#FFFFFF');
+        ctx.save(); ctx.beginPath(); ctx.roundRect(-0.04 * s, -0.42 * s, 0.08 * s, 0.42 * s, 0.03 * s); ctx.clip();
+        ctx.fillStyle = L.strawColor || '#4FA3E6'; for (let k = 0; k < 6; k++) { ctx.save(); ctx.translate(0, (-0.4 + k * 0.08) * s); ctx.rotate(-0.6); ctx.fillRect(-0.1 * s, 0, 0.2 * s, 0.03 * s); ctx.restore(); }
+        ctx.restore(); ctx.beginPath(); ctx.roundRect(-0.04 * s, -0.42 * s, 0.08 * s, 0.42 * s, 0.03 * s); ctx.stroke(); ctx.restore(); }
+      { const y = top + 0.04 * s, w = 0.2 * s;
+        ctx.beginPath(); ctx.moveTo(-w, y); ctx.lineTo(-w, y - 0.14 * s); ctx.lineTo(-w * 0.5, y - 0.07 * s); ctx.lineTo(0, y - 0.18 * s);
+        ctx.lineTo(w * 0.5, y - 0.07 * s); ctx.lineTo(w, y - 0.14 * s); ctx.lineTo(w, y); ctx.closePath(); fillStroke(ctx, tc);
+        ctx.beginPath(); ctx.arc(0, y - 0.05 * s, 0.03 * s, 0, TAU); ctx.fillStyle = L.gem || '#FF7FA6'; ctx.fill(); }
+      break;
+    }
+    case 'crownsteam': {   // 왕관 + 모락모락 김
+      ctx.save(); ctx.strokeStyle = L.steamColor || '#D9CCF2'; ctx.lineWidth *= 1.1;
+      for (const k of [-1, 1]) { const o = ((t * 0.7 + (k > 0 ? 0.5 : 0)) % 1); ctx.globalAlpha = 1 - o * 0.9;
+        const x = k * 0.3 * s, y0 = top - 0.02 * s - o * 0.14 * s;
+        ctx.beginPath(); ctx.moveTo(x, y0); ctx.bezierCurveTo(x - 0.06 * s, y0 - 0.06 * s, x + 0.06 * s, y0 - 0.1 * s, x, y0 - 0.17 * s); ctx.stroke(); }
+      ctx.restore();
+      { const y = top + 0.04 * s, w = 0.2 * s;
+        ctx.beginPath(); ctx.moveTo(-w, y); ctx.lineTo(-w, y - 0.14 * s); ctx.lineTo(-w * 0.5, y - 0.07 * s); ctx.lineTo(0, y - 0.18 * s);
+        ctx.lineTo(w * 0.5, y - 0.07 * s); ctx.lineTo(w, y - 0.14 * s); ctx.lineTo(w, y); ctx.closePath(); fillStroke(ctx, tc);
+        ctx.beginPath(); ctx.arc(0, y - 0.05 * s, 0.03 * s, 0, TAU); ctx.fillStyle = L.gem || '#FF7FA6'; ctx.fill(); }
+      break;
+    }
+    case 'steam': {
+      ctx.save(); ctx.strokeStyle = tc; ctx.lineWidth *= 1.1;
+      for (const k of [-1, 0, 1]) { const o = ((t * 0.7 + (k + 1) * 0.33) % 1); ctx.globalAlpha = 1 - o * 0.9;
+        const x = k * 0.12 * s, y0 = top - 0.02 * s - o * 0.14 * s;
+        ctx.beginPath(); ctx.moveTo(x, y0); ctx.bezierCurveTo(x - 0.06 * s, y0 - 0.06 * s, x + 0.06 * s, y0 - 0.1 * s, x, y0 - 0.17 * s); ctx.stroke(); }
+      ctx.restore();
+      break;
+    }
+    case 'chef': {
+      const y = top + 0.04 * s;
+      ctx.beginPath(); ctx.roundRect(-0.15 * s, y - 0.12 * s, 0.3 * s, 0.13 * s, 0.03 * s); fillStroke(ctx, tc);
+      ctx.beginPath(); ctx.arc(-0.12 * s, y - 0.2 * s, 0.1 * s, 0, TAU); ctx.arc(0.12 * s, y - 0.2 * s, 0.1 * s, 0, TAU); fillStroke(ctx, tc);
+      ctx.beginPath(); ctx.arc(0, y - 0.27 * s, 0.13 * s, 0, TAU); fillStroke(ctx, tc);
+      ctx.fillStyle = tc; ctx.fillRect(-0.13 * s, y - 0.22 * s, 0.26 * s, 0.12 * s);
+      break;
+    }
+    case 'straw': {
+      const y = top + 0.12 * s;
+      ctx.save(); ctx.translate(0.08 * s, y); ctx.rotate(0.35 + Math.sin(t * 2) * 0.03);
+      ctx.beginPath(); ctx.roundRect(-0.045 * s, -0.42 * s, 0.09 * s, 0.42 * s, 0.03 * s); fillStroke(ctx, '#FFFFFF');
+      ctx.save(); ctx.beginPath(); ctx.roundRect(-0.045 * s, -0.42 * s, 0.09 * s, 0.42 * s, 0.03 * s); ctx.clip();
+      ctx.fillStyle = tc; for (let k = 0; k < 6; k++) { ctx.save(); ctx.translate(0, (-0.4 + k * 0.08) * s); ctx.rotate(-0.6); ctx.fillRect(-0.1 * s, 0, 0.2 * s, 0.03 * s); ctx.restore(); }
+      ctx.restore(); ctx.beginPath(); ctx.roundRect(-0.045 * s, -0.42 * s, 0.09 * s, 0.42 * s, 0.03 * s); ctx.stroke();
+      ctx.restore();
+      break;
+    }
+    case 'berrycrown': {
+      const y = top + 0.05 * s, w = 0.17 * s;
+      ctx.beginPath(); ctx.moveTo(-w, y); ctx.lineTo(-w, y - 0.12 * s); ctx.lineTo(-w * 0.5, y - 0.05 * s); ctx.lineTo(0, y - 0.16 * s); ctx.lineTo(w * 0.5, y - 0.05 * s); ctx.lineTo(w, y - 0.12 * s); ctx.lineTo(w, y); ctx.closePath(); fillStroke(ctx, tc);
+      const by = y - 0.2 * s + Math.sin(t * 2.4) * 0.01 * s;
+      ctx.beginPath(); ctx.moveTo(0, by - 0.09 * s); ctx.bezierCurveTo(-0.11 * s, by - 0.08 * s, -0.08 * s, by + 0.06 * s, 0, by + 0.08 * s); ctx.bezierCurveTo(0.08 * s, by + 0.06 * s, 0.11 * s, by - 0.08 * s, 0, by - 0.09 * s); ctx.closePath(); fillStroke(ctx, '#FF5C6E');
+      ctx.fillStyle = '#FFE9A8'; for (const [x, yy] of [[-0.03, -0.02], [0.03, 0.02], [0, 0.05], [0.035, -0.04]]) { ctx.beginPath(); ctx.arc(x * s, by + yy * s, 0.009 * s, 0, TAU); ctx.fill(); }
+      ctx.beginPath(); ctx.moveTo(-0.05 * s, by - 0.085 * s); ctx.lineTo(0, by - 0.13 * s); ctx.lineTo(0.05 * s, by - 0.085 * s); ctx.closePath(); fillStroke(ctx, '#7CC46A');
+      break;
+    }
+    case 'espresso': {
+      const y = top + 0.04 * s;
+      ctx.beginPath(); ctx.ellipse(0, y, 0.17 * s, 0.035 * s, 0, 0, TAU); fillStroke(ctx, tc);
+      ctx.beginPath(); ctx.moveTo(-0.11 * s, y - 0.02 * s); ctx.lineTo(-0.09 * s, y - 0.14 * s); ctx.lineTo(0.09 * s, y - 0.14 * s); ctx.lineTo(0.11 * s, y - 0.02 * s); ctx.closePath(); fillStroke(ctx, tc);
+      ctx.beginPath(); ctx.arc(0.13 * s, y - 0.08 * s, 0.04 * s, -1.2, 1.2); ctx.stroke();
+      ctx.fillStyle = '#6B4430'; ctx.beginPath(); ctx.ellipse(0, y - 0.135 * s, 0.085 * s, 0.018 * s, 0, 0, TAU); ctx.fill();
+      ctx.save(); ctx.strokeStyle = 'rgba(160,140,130,.8)';
+      for (const k of [-1, 1]) { const o = ((t * 0.8 + (k > 0 ? 0.5 : 0)) % 1); ctx.globalAlpha = 1 - o; const x = k * 0.04 * s, y0 = y - 0.18 * s - o * 0.1 * s; ctx.beginPath(); ctx.moveTo(x, y0); ctx.bezierCurveTo(x - 0.04 * s, y0 - 0.05 * s, x + 0.04 * s, y0 - 0.08 * s, x, y0 - 0.13 * s); ctx.stroke(); }
+      ctx.restore();
+      break;
+    }
     case 'flame': {
       const f = 1 + Math.sin(t * 8) * 0.06;
       ctx.save(); ctx.translate(0, top + 0.04 * s); ctx.scale(1, f);
@@ -7312,6 +7751,7 @@ function drawCreature(ctx, look, x, y, size, t = 0, o = {}) {
     for (const dy of [-0.3, 0.26]) ctx.fillRect(-s, dy * s, 2 * s, 0.07 * s);
   }
   if (L.belly) { ctx.fillStyle = L.belly; ctx.beginPath(); ctx.ellipse(0, s * 0.3, s * 0.28, s * 0.2, 0, 0, TAU); ctx.fill(); }
+  if (L.deco) dessertDeco(ctx, L, s, t);
   ctx.fillStyle = 'rgba(80,40,20,0.08)'; ctx.beginPath(); ctx.ellipse(0, s * 0.62, s * 0.7, s * 0.3, 0, 0, TAU); ctx.fill();
   ctx.fillStyle = 'rgba(255,255,255,0.45)'; ctx.beginPath(); ctx.ellipse(-s * 0.2, -s * 0.24, s * 0.1, s * 0.055, -0.6, 0, TAU); ctx.fill();
   ctx.restore();
@@ -17617,8 +18057,8 @@ const App = {
 };
 
   function openRogue(root, ext) { App.open(root, ext); }
-  function record() { try { const d = JSON.parse(localStorage.getItem(Store.key) || 'null'); return d ? { cleared: Object.keys(d.cleared || {}).length, riftBest: d.riftBest || 0 } : { cleared: 0, riftBest: 0 }; } catch (e) { return { cleared: 0, riftBest: 0 }; } }
-  return { openRogue, record, App, Game, CLASSES, ACTS, SKILLS, UI, Renderer, genItem, A, heroSheets, actSheet, bossSheet, UNIQUES, ENGRAVE, itemLines, migrateGear };
+  function record() { try { const d = Store.load(); return d ? { cleared: Object.keys(d.cleared || {}).length, riftBest: d.riftBest || 0 } : { cleared: 0, riftBest: 0 }; } catch (e) { return { cleared: 0, riftBest: 0 }; } }
+  return { Store, openRogue, record, App, Game, CLASSES, ACTS, SKILLS, UI, Renderer, genItem, A, heroSheets, actSheet, bossSheet, UNIQUES, ENGRAVE, itemLines, migrateGear };
 })();
 __mods['src/events/sneak2/data.js'] = (() => {
 
@@ -20696,6 +21136,13 @@ class BattleView {
       this.drawTile(ctx, t, this.cx(c), this.cy(r - t.fall), C, alpha, lifted, time,b.flowerAt83(r,c));
     }
     ctx.restore();
+    if (b.espresso997 || b.free997) {   // 한 잔 더: 시간이 멈춘 커피빛 테두리
+      ctx.save(); ctx.globalAlpha = 0.16; ctx.fillStyle = '#6B4430'; ctx.fillRect(this.pad, this.pad, cols * C, rows * C);
+      ctx.globalAlpha = 0.6 + Math.sin(time * 4) * 0.25; ctx.strokeStyle = '#7A4A2E'; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(this.pad - 2, this.pad - 2, cols * C + 4, rows * C + 4, 14); ctx.stroke();
+      const tx = this.pad + cols * C / 2, ty = this.pad + 16; ctx.globalAlpha = 1; ctx.font = '16px Jua, sans-serif'; const label = '한 잔 더! 적이 멈췄어요'; const tw = ctx.measureText(label).width + 26;
+      ctx.fillStyle = '#6B4430'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(tx - tw / 2, ty - 13, tw, 27, 14); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#FFF1D6'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, tx, ty + 1); ctx.restore();
+    }
 
     // v9 보스 내려찍기 예고 칸
     for (const e of b.enemies) {
@@ -20849,6 +21296,15 @@ class BattleView {
     ctx.fillStyle = 'rgba(255,255,255,0.35)';
     ctx.beginPath(); ctx.roundRect(-s * 0.36, -s * 0.4, s * 0.72, s * 0.22, s * 0.11); ctx.fill();
     if (lifted) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.beginPath(); ctx.roundRect(-s / 2, -s / 2, s, s, s * 0.3); ctx.stroke(); }
+    if (t.enh997) {   // 강화 타일: 금테 + 반짝이
+      const k = 0.5 + 0.5 * Math.sin(time * 5 + x * 0.05);
+      ctx.save(); ctx.lineWidth = Math.max(2.5, s * 0.08); ctx.strokeStyle = '#3B2A26'; ctx.beginPath(); ctx.roundRect(-s / 2, -s / 2, s, s, s * 0.3); ctx.stroke();
+      ctx.lineWidth = Math.max(1.5, s * 0.05); ctx.strokeStyle = '#FFD45C'; ctx.beginPath(); ctx.roundRect(-s / 2 + 1, -s / 2 + 1, s - 2, s - 2, s * 0.28); ctx.stroke();
+      const sx = s * 0.3, sy = -s * 0.3, r = s * (0.12 + 0.05 * k);
+      ctx.fillStyle = '#FFFBEA'; ctx.strokeStyle = '#E0A82A'; ctx.lineWidth = 1.2; ctx.beginPath();
+      for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * 0.38 : r; ctx.lineTo(sx + Math.cos(a) * rr, sy + Math.sin(a) * rr); }
+      ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore();
+    }
     if(rainbow){
       ctx.scale(s,s);ctx.translate(0,.036);ctx.fillStyle='#fff';
       ctx.shadowColor='#47306466';ctx.shadowBlur=2;ctx.shadowOffsetY=1;
@@ -20985,6 +21441,7 @@ class BattleView {
   drawAuroraRes(ctx, time) {   // v9.42 오로라 공명 배지 + 게이지
     const A = this.battle.auroraRes, C = this.cell, pad = this.pad, el = ELEMENTS[A.el], { cols, rows } = CONFIG.board;
     ctx.save(); ctx.strokeStyle = el.color; ctx.globalAlpha = 0.5 + 0.25 * Math.sin(time * 2.5); ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(pad - 1, pad - 1, cols * C + 2, rows * C + 2, 14); ctx.stroke(); ctx.restore();
+    if (document.getElementById('aur997')) return;
     const tx = '🌌 ' + el.name + ' 오로라 · ' + A.t + '턴', fz = C * 0.21;
     ctx.save(); ctx.font = '800 ' + fz + 'px Jua, Pretendard, sans-serif';
     const pct = '공명 ' + A.gauge + '%', tw = ctx.measureText(tx).width + ctx.measureText(pct).width + C * 0.42, bh = fz * 1.3 + C * 0.15, bx = pad + 3, by = pad + 3;
@@ -21541,14 +21998,139 @@ __mods['src/main.js'] = (() => {
 
 const $ = (s) => document.querySelector(s);
 const DPR = Math.min(window.devicePixelRatio || 1, 2);
-const TARGET_LABEL = { farthest:'가장 먼 적', nearest: '가장 가까운 적', all: '모든 적', random: '무작위 적', lowest: 'HP가 가장 낮은 적', cross: '같은 줄의 적' };
+const TARGET_LABEL = { farthest:'가장 먼 적', nearest: '가장 가까운 적', all: '모든 적', random: '무작위 적', lowest: 'HP가 가장 낮은 적', cross: '같은 줄의 적', col3: '내 세로 3줄의 적' };
 
 // ── 로컬 자동 저장 — 새로고침 후에도 보유 동료·소환 결과 유지 ──
 // v3는 별도의 새 저장 슬롯을 사용. 이전 v2 데이터는 건드리지 않음.
 const SAVE_KEY = 'mallang_dungeon_v3';
-function loadSave() {
-  let raw = {};
-  try { raw = JSON.parse(localStorage.getItem(SAVE_KEY) || '{}') || {}; } catch (_) {}
+const mirror99=SAVE_KEY+'_mirror99', pre99=SAVE_KEY+'_pre_restore';
+let onReceipt991=null;
+let base99=null,issue99='',pending99=false,owner99=!navigator.locks,exit99=false,unlock99,weak99=false;
+function read99(str){
+ const obj=JSON.parse(str);
+ if(!obj||!Array.isArray(obj.owned)||!obj.owned.includes('horong')||!Array.isArray(obj.cleared)||!Array.isArray(obj.party))throw Error('기록 형식 오류');
+ const {_save99:m,...body}=obj;
+ if(m!==undefined&&(!m||m.schema!==1||m.digest!==backupDigest(body)))throw Error('기록 손상');
+ if(body.events&&Object.entries(body.events).some(([k,v])=>!(window.__MALLANG_TEST&&k==='_testkr'&&v===1)&&(!v||typeof v!=='object'||Array.isArray(v))))throw Error('진행 기록 손상');
+ if('events' in body&&(!body.events||typeof body.events!=='object'||Array.isArray(body.events)))throw Error('진행 기록 손상');
+ for(const k of ['gems','shards','pulls','pity','pity5'])if(k in body&&(!Number.isSafeInteger(body[k])||body[k]<0))throw Error('재화 기록 손상');
+ if(m&&(!body.events||!body.levels||!Number.isSafeInteger(body.gems)))throw Error('기록 누락');
+ return body;
+}
+function pack99(data){
+ const s=JSON.stringify({...data,_save99:{schema:1,time:Date.now(),digest:backupDigest(data)}});
+ read99(s);return s
+}
+function fault99(reason){
+ issue99=reason;queueMicrotask(()=>{if(issue99&&!exit99)panel99()});return false
+}
+function initial99(){
+ try{
+  if(window.__LOCAL_OFF99)throw Error();
+  base99=localStorage.getItem(SAVE_KEY);
+  if(base99===null){
+   if(localStorage.getItem(mirror99)!==null||localStorage.getItem(pre99)!==null)fault99('bad');
+   return {}
+  }
+  try{return read99(base99)}catch{fault99('bad');return {}}
+ }catch{fault99('off');return {}}
+}
+function current99(){
+ if(exit99||issue99)return false;
+ try{return localStorage.getItem(SAVE_KEY)===base99||fault99('stale')}catch{return fault99('space')}
+}
+function check99(){if(!exit99&&owner99&&!issue99)current99()}
+addEventListener('storage',e=>{if(e.key===SAVE_KEY||e.key===null)check99()});
+addEventListener('pageshow',e=>{if(e.persisted&&exit99)location.reload();else check99()});
+document.addEventListener('visibilitychange',check99);
+addEventListener('pagehide',()=>{
+ try{if(!exit99 && owner99 && !issue99 && CG?.r)cwSnap(CG)}
+ finally{exit99=true;unlock99?.()}
+});
+addEventListener('beforeunload',e=>{if(issue99==='space'&&!exit99){e.preventDefault();e.returnValue=''}});
+if(!owner99)navigator.locks.request(SAVE_KEY+'_writer',{ifAvailable:true},lock=>{
+ if(exit99)return;
+ if(!lock)return void fault99('busy');
+ owner99=true;
+ const held=new Promise(r=>unlock99=r);
+ if(issue99)panel99();else if(current99()){if(pending99)persistSave();Ad76.recover()}
+ return held
+}).catch(()=>fault99('off'));
+function write99(k,s){
+ localStorage.setItem(k,s);
+ if(localStorage.getItem(k)!==s)throw Error('저장 확인 실패')
+}
+function commit99(s){
+ if(localStorage.getItem(SAVE_KEY)!==base99)return fault99('stale');
+ if(base99!==s){write99(SAVE_KEY,s);base99=s}
+ try{if(localStorage.getItem(mirror99)!==s)write99(mirror99,s);weak99=false}
+ catch{if(!weak99)queueMicrotask(()=>eventToast('원본은 저장됐지만 자동 복사에 실패했어요. 설정에서 파일로 백업해 주세요.'));weak99=true}
+ return true
+}
+function persistSave(){
+ if(!current99())return false;
+ if(!owner99){pending99=true;return false}
+ pending99=false;
+ try{
+   const ok=commit99(pack99(snapshotGameProgress()));
+   if(ok&&save.events._bag?.receipt991){
+    const token=save.events._bag.receipt991;
+    try{
+     const key=SAVE_KEY+'_rewarded76',x=JSON.parse(localStorage.getItem(key));
+     if(x?.pending?.uid===token)write99(key,JSON.stringify({day:x.day,n:x.n}))
+    }catch{}
+    if(onReceipt991?.uid===token){const f=onReceipt991.run;onReceipt991=null;queueMicrotask(f)}
+   }
+   return ok
+ }catch(e){console.warn('저장 실패',e);return fault99('space')}
+}
+function replace99(data){
+ if(!owner99||exit99||(issue99&&issue99!=='bad'))throw Error('저장 상태를 확인해 주세요.');
+ if(!issue99&&save.events._royal99&&data.events&&!('_royal99' in data.events))data.events._royal99=save.events._royal99;
+ const s=pack99(data);
+ if(localStorage.getItem(SAVE_KEY)!==base99)return fault99('stale');
+ if(base99!==null&&!issue99)write99(pre99,base99);
+ if(commit99(s)){exit99=true;location.reload()}
+}
+function panel99(){
+ const kind=issue99;
+ let d=document.getElementById('save99');
+ if(!d){
+  d=document.createElement('dialog');d.id='save99';
+  d.style.cssText='position:fixed;inset:0;margin:auto;width:min(90vw,370px);max-height:85dvh;overflow:auto;padding:21px;background:#fffaef;color:#402c2a;border:3px solid;border-radius:23px;box-shadow:0 6px #402c2a;font:600 15px/1.55 sans-serif';
+  d.oncancel=e=>e.preventDefault();document.body.append(d);d.showModal()
+ }
+ const msg={busy:['다른 탭에서 플레이 중이에요','먼저 열어 둔 게임을 닫고 여기서 다시 열어 주세요.'],stale:['저장 기록이 달라졌어요','이 탭의 저장을 멈췄어요. 다시 열면 최신 기록을 불러와요.'],space:['진행 기록을 저장하지 못했어요','탭을 닫지 말고 먼저 파일로 백업해 주세요. 사이트 데이터를 지우면 기록도 사라져요. 기기 공간을 확보한 뒤 다시 시도해 주세요.'],off:['저장소를 열 수 없어요','저장을 허용한 일반 브라우저에서 다시 열어 주세요.'],bad:['저장 기록을 읽을 수 없어요','새 게임으로 덮어쓰지 않았어요. 아래에서 복구할 기록을 선택해 주세요.'],manage:['기록 복구','이 기기에 남아 있는 기록이에요. 복구하면 현재 진행 상황이 바뀌어요.']}[kind||'manage'];
+ d.replaceChildren();
+ const add=(t,s)=>{const e=document.createElement(t);e.textContent=s;d.append(e);return e};
+ add('strong',msg[0]).style.fontSize='20px';add('p',msg[1]);
+ const btn=(s,fn)=>{const b=add('button',s);b.style.cssText='display:block;width:100%;margin-top:10px;border:2px solid #523936;border-radius:14px;padding:10px;background:#ffdf83;color:#402c2a;font:inherit';b.onclick=fn;return b};
+ if(kind==='space'||kind==='stale')btn('이 탭 기록을 파일로 백업',()=>backupDownload());
+ if(kind==='space')btn('저장 다시 시도',()=>{issue99='';if(persistSave()){d.close();d.remove();if(current==='gacha')renderGacha();eventToast('저장했어요.')}});
+ if(!kind||kind==='bad'){
+  const apply=x=>{try{if(confirm('별가루 '+x.gems+' · 클리어 '+x.cleared.length+'개 · 누적 뽑기 '+x.pulls+'회\n이 기록으로 복구할까요?'))replace99(x)}catch{add('p','복구에 실패했어요. 저장 공간을 확인해 주세요.')}};
+  for(const [key,name] of [[mirror99,'자동 백업'],[pre99,'직전 복원 전 기록']]){
+   try{const s=localStorage.getItem(key);if(!s)continue;
+    const x=read99(s),time=JSON.parse(s)._save99?.time;
+    btn(name+' · 별가루 '+x.gems+(time?'\n'+new Date(time).toLocaleString('ko-KR'):''),()=>apply(x)).style.whiteSpace='pre-line'
+   }catch{}
+  }
+  if(!kind)btn('닫기',()=>{d.close();d.remove()});
+  else{
+   if(base99!==null)btn('손상된 원본 파일 보관',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([base99]));a.download='malang_damaged.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)});
+   const f=add('input','');f.hidden=true;f.type='file';f.accept='.json';f.onchange=async()=>{try{const file=f.files[0];if(!file||file.size>33554432)throw Error();apply(validateBackupDocument(JSON.parse(await file.text())))}catch{add('p','백업 파일을 확인해 주세요.')}};
+   btn('백업 파일에서 복구',()=>f.click());
+   btn('새 기록으로 시작',()=>{
+    if(!confirm('자동 복구와 파일 복구를 먼저 시도해 주세요. 현재 손상된 기록과 자동 백업을 덮어씁니다.'))return;
+    if(prompt('진행하려면 초기화를 입력해 주세요.')!=='초기화')return;
+    try{const n=loadSave({});replace99({...n,owned:[...n.owned],cleared:[]})}catch{add('p','저장 공간을 확인해 주세요.')}
+   }).style.background='#fff';
+  }
+ }
+ if(kind)btn('다시 열기',()=>location.reload())
+}
+const first99=initial99();
+function loadSave(raw=read99(localStorage.getItem(SAVE_KEY))){
   const valid = new Set(CHARACTERS.map((c) => c.id));
   const owned = new Set([...STARTER_IDS, ...(Array.isArray(raw.owned) ? raw.owned : [])].filter((id) => valid.has(id)));
   const party = (Array.isArray(raw.party) ? raw.party : DEFAULT_PARTY)
@@ -21566,12 +22148,29 @@ function loadSave() {
     subingiGiftClaimed: raw.subingiGiftClaimed === true,
     events: cleanEvents(raw.events) };
 }
-// v9 이벤트 모드 저장: 이벤트 id → 그 이벤트가 쓰는 자유 형식 객체 (최대 64KB)
 function cleanEvents(v) {
-  if (!v || typeof v !== 'object' || Array.isArray(v)) return {};
-  try { const j = JSON.stringify(v); if (j.length > 65536) return {}; const o = JSON.parse(j); for (const k of Object.keys(o)) if (!o[k] || typeof o[k] !== 'object' || Array.isArray(o[k])) delete o[k]; return o; } catch (_) { return {}; }
+ if(v===undefined)return {};
+ if(!v||typeof v!=='object'||Array.isArray(v))throw Error('잘못된 진행 기록');
+ return JSON.parse(JSON.stringify(v));
 }
-const save = loadSave();
+const save = loadSave(first99);
+const royal99=__mods['src/events/rogue.js'].Store;
+if(!issue99&&!('_royal99' in save.events)){
+ try{
+  const old=localStorage.getItem(royal99.key);
+  if(old!==null){
+   const r=JSON.parse(old);
+   if(!r||!Array.isArray(r.stash)||!r.equip||!r.cleared)throw Error();
+   save.events._royal99=r;
+  }
+ }catch{queueMicrotask(()=>eventToast('이전 왕실 원정대 기록을 읽지 못했어요. 원본은 보관했어요.'))}
+}
+royal99.load=()=>save.events._royal99?JSON.parse(JSON.stringify(save.events._royal99)):null;
+royal99.save=data=>{if(!current99())return;save.events._royal99=JSON.parse(JSON.stringify(data));persistSave()};
+royal99.wipe=()=>{if(current99())delete save.events._royal99};
+if(!issue99&&(base99!==null||save.events._royal99))persistSave();
+
+
 // 테스트판 전용 (window.__MALLANG_TEST): 처음 열면 모든 동료·던전·재화를 채워 둔다. 배포판에서는 실행되지 않음.
 
 // 1레벨 시작. 중복은 조각만 지급하고 훈련소를 통해 레벨업. HP +4%, 공격력 +5%.
@@ -21595,14 +22194,6 @@ function portrait(c, size = 72, opts = {}) {
   if (!opts.silhouette) wrap.append(levelBadge(memberLevel(c.id)));
   return wrap;
 }
-function persistSave() {
-  try { localStorage.setItem(SAVE_KEY, JSON.stringify({
-    owned: [...save.owned], levels: save.levels, party: save.party, cleared: [...save.cleared],
-    tutorialSeen: save.tutorialSeen, gems: save.gems, shards: save.shards,
-    pulls: save.pulls, pity: save.pity, pity5: save.pity5, subingiGiftClaimed: save.subingiGiftClaimed, events: save.events,
-  })); } catch (e) { console.warn('로컬 저장 실패:', e); }
-}
-
 // ── v8.4.2 저장 백업: 파일로 내보내고, 검증한 뒤 복원하기 ──
 // SAVE_KEY는 기존 버전과 동일하게 유지한다. 출처가 다른 파일도 수동으로 이동할 수 있다.
 const BACKUP_FORMAT = 'mallang-dungeon-save';
@@ -21639,7 +22230,7 @@ function makeBackupDocument(legacy = false) {
   return {
     format: BACKUP_FORMAT, formatVersion: legacy ? 1 : BACKUP_VERSION,
     game: '말랑던전', createdAt: new Date().toISOString(),
-    exportedFrom: 'v9.6.0', data, checksum: backupDigest(data),
+    exportedFrom: 'v9.99.5', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
   };
 }
 function validateBackupDocument(doc) {
@@ -21650,6 +22241,9 @@ function validateBackupDocument(doc) {
   if (!isRecord(doc.data)) fail('백업 파일에 저장 정보가 없습니다.');
   if (doc.checksum !== backupDigest(doc.data)) fail('파일 내용이 손상되었거나 수정되었습니다. 새로 백업해 주세요.');
   const raw = doc.data;
+  if(doc.formatVersion===2&&(!isRecord(raw.events)||Object.entries(raw.events).some(([k,v])=>!(window.__MALLANG_TEST&&k==='_testkr'&&v===1)&&!isRecord(v))))fail('이벤트 기록 형식이 올바르지 않습니다.');
+  if(!window.__MALLANG_TEST&&(doc.testBuild||raw.events?._test))fail('테스트판 기록은 일반판에서 불러올 수 없어요.');
+  if(raw.events?._royal99&&(!Array.isArray(raw.events._royal99.stash)||!isRecord(raw.events._royal99.equip)||!isRecord(raw.events._royal99.cleared)))fail('원정대 기록을 확인해 주세요.');
   const validChars = new Set(CHARACTERS.map((c) => c.id));
   const validDungeons = new Set(DUNGEONS.map((d) => d.id));
   if (!Array.isArray(raw.owned) || raw.owned.length === 0 || raw.owned.length > validChars.size ||
@@ -21738,6 +22332,7 @@ function openBackupSettings() {
       <button type="button" class="settings-choice" id="settings-restore">
         <span class="settings-choice-icon">⬆</span><span><strong>저장 데이터 불러오기</strong><small>v8.x · v9 백업 파일을 복원할 수 있어요</small></span>
       </button>
+      <button type="button" class="settings-choice" id="manage99"><span class="settings-choice-icon">↶</span><span><strong>기기 내 기록 복구</strong><small>자동 백업 · 파일 복원 전 기록</small></span></button>
       <input type="file" id="settings-backup-file" accept=".json,application/json" hidden />
       <div class="settings-message" id="settings-message" role="status" hidden></div>
       <div class="settings-preview" id="settings-preview" hidden></div>
@@ -21746,9 +22341,10 @@ function openBackupSettings() {
         <p>② 다른 기기나 새 게임 주소에서 게임을 연 뒤 <b>설정 → 불러오기</b>를 누르고 해당 JSON 파일을 선택하세요.</p>
         <p>③ 기록 요약을 확인한 다음 <b>기존 기록 덮어쓰기</b>를 선택하면 백업 시점으로 복원됩니다.</p>
         <p class="settings-caution">※ 백업 후의 추가 진행은 자동 반영되지 않습니다. 업데이트 전후나 중요한 동료 획득 후 다시 백업하세요. 백업 파일 자체가 삭제되면 복구할 수 없습니다.</p>
-        <p>※ <b>전체 백업(v9.7)</b>은 이벤트 별·보상 수령 기록까지 보관합니다. <b>v8.x 호환 백업</b>은 구버전에서 불러올 수 있으나 이벤트 기록과 이벤트 전용 동료는 제외됩니다.</p>
+        <p>※ <b>전체 백업(v9.99)</b>은 왕실 원정대와 이벤트 별·보상 수령 기록까지 보관합니다. <b>v8.x 호환 백업</b>은 구버전에서 불러올 수 있으나 이벤트 기록과 이벤트 전용 동료는 제외됩니다.</p>
         <p>※ 게임 중인 전투의 현재 턴과 적 HP는 백업되지 않습니다. 던전 클리어·보유 재화·동료 성장 기록은 백업됩니다.</p>
       </div>`;
+    m.querySelector('#manage99').onclick=()=>panel99();
     const musicOptions = [
       {id:'auto',title:'말랑던전',description:'기존 기본곡 · 통통 튀는 멜로디'},
       {id:'jazz',title:'말랑 스윙',description:'재즈 · 전자피아노와 비브라폰'},
@@ -21834,7 +22430,7 @@ function openBackupSettings() {
       const file=picker.files && picker.files[0];
       if(!file)return;
       try {
-        if(file.size > 2000000) throw new Error('파일 용량이 너무 큽니다. (최대 2MB)');
+        if(file.size > 33554432) throw new Error('파일 용량이 너무 큽니다. (최대 32MB)');
         const doc=JSON.parse(await file.text());
         const clean=validateBackupDocument(doc);
         if (!m.isConnected || $('#overlay').hidden) return;
@@ -21851,14 +22447,7 @@ function openBackupSettings() {
         const apply=document.createElement('button');apply.type='button';apply.className='danger';apply.textContent='기존 기록 덮어쓰기';
         apply.onclick=()=>{
           try {
-            const old=localStorage.getItem(SAVE_KEY);
-            // 마지막 복원 이전 저장을 한 세대 별도 보관 (브라우저 저장공간이 살아있는 동안만).
-            if (old !== null) localStorage.setItem(BEFORE_RESTORE_KEY, old);
-            const raw=JSON.stringify(clean);
-            localStorage.setItem(SAVE_KEY, raw);
-            if(localStorage.getItem(SAVE_KEY)!==raw) throw new Error('저장 확인에 실패했습니다.');
-            showStatus('기록을 복원했습니다. 게임을 새로 열어 복원된 기록을 표시합니다.');
-            window.location.reload();
+            replace99(clean);
           } catch(err) {showStatus('복원에 실패했습니다. 기존 데이터는 변경되지 않았을 수 있으니 현재 기록을 확인해 주세요. ' + err.message,true);}
         };
         actions.append(cancel,apply);
@@ -21893,6 +22482,7 @@ function clearLive(container) { liveCanvases = liveCanvases.filter((l) => l.cv.i
 // ── 화면 전환 ──
 let current = 'title';
 function go(name) {
+  if(current==='arcade'&&name!=='arcade'&&['pinball','keyring','claw','ninja'].includes(ARC.mode)){arcCur()?.stop?.();if(name!=='equip')ARC.mode='lobby'}
   if(current==='party'||current==='gacha')moon89.leave();
   if (name === 'equip' && !equipOpen()) { eventToast(EQUIP_LOCK_MSG); return; }   // v9.64
   if (name === 'hub' && current === 'bond' && window.__deptRetBond) { window.__deptRetBond = 0; name = 'dept'; }   // 백화점 사진관에서 나오면 백화점으로
@@ -22216,7 +22806,7 @@ function end(res){
  if(stars){(d.post91??=[])[j]=1;persistSave()}
  let e=page91(i+'장 · '+(stars?'클리어':'다시 도전'),map);
  e.innerHTML='<div class="mlPaper result91"><div class="dg-stars">'+('★'.repeat(stars)+'☆'.repeat(3-stars))+'</div><h2>'+i+'장 · '+md89[j][0]+'</h2><p>'+(stars?'3층 모두 클리어':(b.floorIdx+1)+'층에서 도전 종료')+'　·　총 '+m.turn+'턴</p><p>밝힌 호롱불 '+(m.lights+m.seals)+'개　·　체력 '+Math.max(0,Math.floor(100*b.hp/b.maxHp))+'%</p>'+(award?'<b>'+(first?'첫 클리어':'추가 보상')+' · 별가루 +'+award+'</b>':'')+(stars&&i===10?'<p>다음 보름달이 가장 밝은 밤에 다시 만나요.</p>':'')+'</div>';
- e.firstChild.prepend(face('h',88),face('horong',88));btn(e,'장 선택으로 돌아가기',map);if(!stars)btn(e,'이 장 다시 도전',prepare,'mlMini')}
+ e.firstChild.prepend(face('h',88),face('horong',88));btn(e,'장 선택으로 돌아가기',map);if(!stars)btn(e,'이 장 다시 도전',()=>{if(current==='luna'&&battle===b&&e.isConnected)enter94()},'mlMini')}
  if(show)talk(true,result);else result()
 }
 return {sky,visit94,back(c){if(!choice||choice!==c)return false;map();return true},leave(){choice=''},decorate(d){let el=$('#scr-battle');el.classList.remove('mlShowdown');el.classList.toggle('mlBattle',!!d.moon);if(d.moon)el.style.setProperty('--sky',sky(d.moon-1));else $('#battle-tip').textContent='같은 색 타일을 잇고, 그 속성의 동료를 데리고 함께 공격하세요'},map,card,end,hud,track,open}
@@ -24033,6 +24623,7 @@ function showSummonReveal(results, cost, count) {
   },count===1?1700:1850);
 }
 function summon(count) {
+    if(!owner99||!current99())return;
   if(pick93&&!active94()){if(!gachaBusy){resetInlineSummon();renderGacha();eventToast('픽업 기간이 끝났어요.')}return}
   const poolBySummon = CHARACTERS.filter((c) => !c.eventOnly);
   const cost = count === 10 ? GACHA.tenCost : GACHA.singleCost;
@@ -24110,7 +24701,7 @@ function summon(count) {
       friendGiftData()[key] = 1;
     }
   }
-  persistSave();
+  if(!persistSave())return;
   gachaBusy = true;
   renderGacha();
   showSummonReveal(results, cost, count);
@@ -24164,7 +24755,7 @@ const GIM_HELP = {
   stars:    ['⭐', '별자리', '한 번의 길에 별 3개를 모두 넣으면 모든 적에게 별빛 공격! 보스는 조금 덜 아파요.'],
   lotus:    ['🪷', '순간이동 연잎', '연잎 위에서 길이 끝나면 짝이 되는 연잎으로 폴짝 건너가요. 호수 건너편으로 한 번에 이동!'],
   lantern:  ['🏮', '자물쇠 등불', '등불과 같은 색으로 바로 옆을 지나가면 켜지고 보상을 받아요. 등불을 모두 켜면 모든 적을 공격해요.'],
-  aurora:   ['🌌', '오로라 공명', '3턴마다 오로라 속성이 바뀌어요. 그 색 블록으로 공격하면 피해 1.5배 + 공명 게이지 충전. 100%가 되면 모든 적 공격 + ❄️ 1턴 빙결!'],
+  aurora:   ['', '오로라 공명', '① 보드 위 안내판에서 <strong>지금 오로라 색</strong>을 확인해요.<br>② 그 색 타일<span class="a9in-slot"></span>을 이어서 공격하면 피해가 <strong>1.5배</strong>!<br>③ 공명할 때마다 게이지가 차요. <strong>100%</strong>가 되면 모든 적을 공격하고 1턴 꽁꽁 얼려요.<br>④ 오로라 색은 <strong>3턴마다</strong> 바뀌어요.'],
   frost:    ['❄️', '얼음 껍질', '밟을 수 없는 얼음 결정이에요. 바로 위·아래·옆 칸을 지나가면 파직 깨지며 2칸 안의 적에게 냉기 피해 + 행동 1턴 멈춤. 다 깨면 잠시 뒤 다시 얼어요.'],
   tide:     ['🌊', '밀물·썰물', '3턴마다 바닷물이 들어왔다 빠져요. 밀물엔 아래 두 줄이 잠겨 길을 그을 수 없고, 그 줄의 적은 파도에 휩쓸려 피해를 받고 한 번 쉬어요. 썰물엔 조개가 드러나요. 밟으면 스킬 게이지 +10%!'],
   puddle:   ['💧', '빗물 웅덩이', '길이 웅덩이를 지나가면 찌릿! 맞닿아 이어진 웅덩이 전체에 전기가 퍼져 웅덩이 위·옆 적이 모두 감전돼요(일반 적은 1턴 마비). 비구름이 지날 때마다 웅덩이가 늘어나요.'],
@@ -24199,6 +24790,7 @@ function updateGimHelpBtn() {
 }
 function gimCardHtml(k) { let [ic, nm, tx] = GIM_HELP[k];
  if(k==='moonSeal'||k==='moonLight')ic='<canvas width="120" height="120" style="width:36px;height:36px" aria-hidden="true"></canvas>';
+ if(k==='aurora'){ic='<canvas class="a9ic" width="100" height="100" aria-hidden="true"></canvas>';tx=tx.replace('<span class="a9in-slot"></span>','<canvas class="a9in" width="60" height="60" aria-hidden="true"></canvas>');}
  if(k==='moonBoss'&&battle?.luna){let row=md89[battle.d.moon-1];nm='보스 · '+row[4];tx=row[9]+' '+(battle.d.moon===3?'':'마지막 불을 켜면 한 턴 쉬어요.')}
  return '<div class="gim-card" data-gim="' + k + '"><div class="gi">' + ic + '</div><div><b>' + nm + '</b><p>' + tx + '</p></div></div>'; }
 function openGimHelp(opts) {
@@ -24220,6 +24812,7 @@ function openGimHelp(opts) {
     const g=card.querySelector('canvas').getContext('2d');
     lamp92(g,58,61,120,card.dataset.gim==='moonSeal',false,0);
   });
+  { const ae = (battle && battle.auroraRes && battle.auroraRes.el) || 'water'; ov.querySelectorAll('.gim-card[data-gim="aurora"] canvas').forEach((cv) => aur997Tile(cv, ae)); }
   ov._close = close;
   ov.addEventListener('click', (e) => { if (e.target === ov && !opts.intro) close(); });
   ov.querySelector('.ev-help-close').addEventListener('click', close);
@@ -24258,8 +24851,13 @@ function startBattle(dungeonId, custom) {
     auroraFx: (el) => showAuroraCurtain(el),
     hazardFx: (g, cells) => view.hazardFx(g, cells),
     update: (info) => updateHud(info),
-    end: (res) => dg.moon?setTimeout(()=>{if(current==='battle'&&battle?.result===res)moon89.end(res)},200):setTimeout(() => mbStoryLose(res, () => showResult(res)), 200),
+    end: (res) => dg.moon?setTimeout(()=>{if(current==='battle'&&battle?.result===res)moon89.end(res)},200):setTimeout(() => {
+      if(current!=='battle'||battle!==source991||battle.result!==res||!res||source991.end991===res)return;
+      source991.end991=res;
+      mbStoryLose(res,()=>{if(battle===source991&&battle.result===res)showResult(res)})
+    },200),
   } });
+  const source991=battle;
   battle.dungeonId = dungeonId;
   battle.hard = !!(custom && custom.hard); battle.treasure = !dg.raid && !!getDungeon(dungeonId); battle.forceChest = battle.treasure && storyConds(dg)[2].k === 'chest';
   $('#scr-battle').style.background = `linear-gradient(${dg.theme.bg}, var(--bg))`;
@@ -24316,9 +24914,38 @@ function pulseCard(i) {
   c.animate([{ transform: 'translateY(0) scale(1)' }, { transform: 'translateY(-10px) scale(1.08)' }, { transform: 'translateY(0) scale(1)' }], { duration: 380, easing: 'ease-out' });
 }
 
+
+// v9.99.x 15막 오로라 공명 안내판 (보드 위에 크게, 계속 보이게)
+function aur997Tile(cv, elId) {
+  try { const g = cv.getContext('2d'), W = cv.width; g.clearRect(0, 0, W, W); view.drawTile(g, { color: elId, pop: 0, fall: 0 }, W / 2, W / 2 - W * 0.03, W * 1.08, 1, false, 0); } catch (_) {}
+}
+function aur997Hud() {
+  const wrap = $('#board-wrap'); if (!wrap) return;
+  let p = $('#aur997'); const A = battle && battle.auroraRes;
+  if (!A || battle.result) { if (p) p.hidden = true; return; }
+  if (!p) {
+    p = document.createElement('div'); p.id = 'aur997'; p.className = 'aur997';
+    p.innerHTML = '<canvas width="100" height="100" aria-hidden="true"></canvas><div class="a9t"><small>지금 오로라 색</small><b></b><em>로 공격 → 피해 ×1.5</em></div>'
+      + '<div class="a9r"><span class="a9turn"></span><div class="a9bar"><i></i></div><span class="a9pct"></span></div>';
+    wrap.appendChild(p);
+  }
+  const place = () => { const wr = wrap.getBoundingClientRect(), br = $('#board').getBoundingClientRect(); p.style.top = 'auto'; p.style.bottom = Math.round(wr.bottom - br.top + 6) + 'px'; p.style.left = '10px';
+    const tb = document.querySelector('#scr-battle .bt-turns'); if (tb) { const r1 = p.getBoundingClientRect(), r2 = tb.getBoundingClientRect(); if (r2.height && r1.top < r2.bottom + 2 && r1.left < r2.right) p.style.left = Math.round(r2.right - wr.left + 6) + 'px'; } };
+  place();
+  if (!p._ro && window.ResizeObserver) { p._ro = new ResizeObserver(place); p._ro.observe($('#board')); p._ro.observe(wrap); }
+  p.hidden = false;
+  const el = ELEMENTS[A.el];
+  if (p._el !== A.el) { p._el = A.el; aur997Tile(p.querySelector('canvas'), A.el); p.classList.remove('flash'); void p.offsetWidth; p.classList.add('flash'); }
+  const b = p.querySelector('.a9t b'); b.textContent = el.name + ' 타일'; b.style.color = (el.deep || '#2A2350');
+  p.querySelector('.a9turn').innerHTML = '<b>' + A.t + '턴</b> 뒤 색 바뀜';
+  p.querySelector('.a9bar i').style.width = Math.min(100, A.gauge) + '%';
+  p.querySelector('.a9pct').textContent = A.gauge >= 100 ? '공명 가득!' : '공명 ' + A.gauge + '%';
+  p.classList.toggle('full', A.gauge >= 100);
+}
 function updateHud(info = {}) {
   if (!battle) return;
   try { mbStoryHud(); } catch (_) {}
+  try { aur997Hud(); } catch (_) {}
   const b = battle, dg = b.d;
   $('#bt-dungeon').textContent = dg.name;
   $('#bt-floor').textContent = b.luna?moon89.hud(b):b.raid ? `이번 도전 피해 ${raidDamage().toLocaleString('ko-KR')}` : `${stage77(dg).label} · ${b.floorIdx+1}/${dg.floors.length}층${b.floor.boss?' · 보스':''}`;
@@ -24389,6 +25016,7 @@ function showBanner(text, el, big) {
   b.textContent = text;
   b.style.borderColor = ELEMENTS[el]?.deep || 'var(--ink)';
   b.style.boxShadow = `0 4px 0 ${ELEMENTS[el]?.deep || 'var(--ink)'}`;
+  b.style.animationDuration = (String(text).length > 16 ? 2.4 : String(text).length > 9 ? 1.7 : 1.1) + 's';
   b.classList.remove('show'); void b.offsetWidth; b.classList.add('show');
   b.classList.toggle('big', !!big);
 }
@@ -24828,18 +25456,20 @@ function showTutorial() {
 function showResult(res) {
   if (battle && battle.raid) { if (current === 'battle' && res && !res.quit) showRaidResult(res); return; }
   if (!res || res.quit || current !== 'battle') return;
+  if(!battle||battle.settled991||(battle.intro991&&!res._gift))return;
   if (!res.win && !res._gift) {   // v9.18: 첫 패배 → 뽑기 설명 + 별가루 200
     const st = save.events.story || (save.events.story = {});
     if (!st.firstLoss) {
       st.firstLoss = true;
       {
-        save.gems += 200; persistSave(); const b0 = battle;
+        battle.intro991=true;save.gems += 200; persistSave(); const b0 = battle;
         EVC.playStory($('#app'), [["horong", "링, 괜찮아? 우리 둘만으로는 아직 힘들었나 봐..."], ["ring", "응... 적이 너무 많았어. 같이 싸워 줄 동료가 더 있으면 좋을 텐데."], ["horong", "그럴 땐 별의 소환소에 가 보자! 화면 아래 「뽑기」 버튼을 누르면 갈 수 있어."], ["horong", "별가루 100개로 동료 1명, 900개로 10명을 한꺼번에 뽑을 수 있어. 10번 뽑기가 100개 더 싸!"], ["ring", "별가루는 어떻게 모아?"], ["horong", "던전에서 모아! 이기면 많이 받고, 지더라도 간 만큼 조금은 받아. 처음 깨는 던전은 보너스도 있어."], ["horong", "동료는 2성부터 5성까지 있어. 별이 많을수록 귀하고 강해. 10번 안에 4성 이상이 꼭 한 번은 나와!"], ["horong", "이미 있는 동료가 또 나오면 「조각」으로 바뀌어. 동료를 눌러 「조각 강화」를 하면 레벨이 올라."], ["horong", "새 동료가 오면 「파티」에서 같이 갈 동료를 골라 줘. 최대 4명! 색이 다양하면 블록을 더 많이 쓸 수 있어."], ["ring", "좋아, 한번 뽑아 볼게!"], ["horong", "처음이니까 내가 모아 둔 별가루 200개를 줄게! 두 번 뽑을 수 있어. 두근두근!"]], () => { if (battle === b0 && current === 'battle') showResult(Object.assign({}, res, { _gift: 200 })); });
         return;
       }
       persistSave();
     }
   }
+  battle.settled991=true;
   const dg = battle.d, hard = !!battle.hard, st9 = storyState(),stage=stage77(dg),actEnd=res.win&&stage.last;
   const firstClear = res.win && (hard ? !st9.hclear[dg.id] : !save.cleared.has(dg.id));
   if (res.win) { if (hard) st9.hclear[dg.id] = true; else save.cleared.add(dg.id); }
@@ -25515,7 +26145,7 @@ function showRaidResult(res) {
     const a = vel('div', 'actions');
     const toRaid = vel('button', 'btn', '레이드 화면'); toRaid.onclick = () => { delete m.dataset.lock; closeModal(); go('raid'); };
     const again = vel('button', 'btn btn-primary', '다시 도전 ⚔'); again.disabled = !left || d.done;
-    again.onclick = () => { delete m.dataset.lock; closeModal(); startRaid(); };
+    again.onclick = () => { if(!again.isConnected||again.disabled||$('#overlay').hidden)return;again.disabled=true;delete m.dataset.lock; closeModal(); startRaid(); };
     a.append(toRaid, again); m.append(a);
   });
 }
@@ -25572,7 +26202,7 @@ function renderRaid() {
   body.append(party);
   const go2 = vel('button', 'btn btn-primary btn-xl raid-go', d.done ? '이번 주 토벌 완료! 🎉' : raidTicketsLeft() ? `도전하기 ⚔<small>오늘 ${raidTicketsLeft()}번 남음 · 12턴</small>` : `내일 다시 도전<small>${fmtLeft(msToNextDay())} 뒤 충전</small>`);
   go2.disabled = d.done || !raidTicketsLeft();
-  go2.onclick = () => { sfx('tap'); startRaid(); };
+  go2.onclick = () => { if(current!=='raid'||!go2.isConnected||go2.disabled)return; sfx('tap'); startRaid(); };
   body.append(go2);
   body.append(vel('p', 'raid-rule', '한 번 도전하면 <b>12턴</b> 동안 싸워요. 쓰러져도 준 피해는 그대로 남고, 한 주 동안 체력이 이어져요. 빨간 칸 <b>내려찍기</b>는 피하고, 약점 속성 동료를 데려가면 훨씬 세게 때려요.'));
 }
@@ -26529,12 +27159,61 @@ const Ad76=(()=>{
  const reason=available?'':location.protocol!=='https:'?'로컬 파일에서는 실제 광고를 볼 수 없어요.':window.__NOSTORE?'저장 공간을 사용할 수 없어 광고 보상이 꺼져 있어요.':'이 버전에는 광고가 연결되지 않았어요.';
  const ledger=SAVE_KEY+'_rewarded76';
  let active=false,sdk=null;
+ // The latest rewarded KST day is a high-water mark. Older days never reopen.
+ function journal(){
+   const s=localStorage.getItem(ledger);
+   if(s===null)return null;
+   const x=JSON.parse(s);
+   if(!x||!/^\d{4}-\d{2}-\d{2}$/.test(x.day)||!Number.isInteger(x.n)||x.n<0||x.n>MB_AD_MAX)throw Error('광고 기록 오류');
+   return x
+ }
+ function syncDay(b,x){
+   if(x&&(!b.adDay||x.day>b.adDay)){b.adDay=x.day;b.adN=x.n}
+   else if(x&&x.day===b.adDay)b.adN=Math.max(b.adN|0,x.n);
+ }
+ function blocked(){
+   try{const b=MBAG.d();syncDay(b,journal());return b.adDay>cafeKstDay()}catch{return true}
+ }
  function left(){
-   const b=MBAG.d(),day=cafeKstDay();
-   if(b.adDay!==day){b.adDay=day;b.adN=0}
-   let n=Math.max(0,Math.floor(+b.adN||0));
-   try{const prev=JSON.parse(localStorage.getItem(ledger));if(prev?.day===day)n=Math.max(n,prev.n|0)}catch{}
-   b.adN=Math.min(n,MB_AD_MAX);return MB_AD_MAX-b.adN
+   try{
+    const b=MBAG.d(),day=cafeKstDay();
+    syncDay(b,journal());
+    if(b.adDay>day)return 0;
+    return b.adDay===day?MB_AD_MAX-Math.max(0,Math.min(MB_AD_MAX,b.adN|0)):MB_AD_MAX
+   }catch{return 0}
+ }
+ function settle(x){
+   const b=MBAG.d(),r=x.pending;
+   if(!r||!MB_ITEMS[r.id]?.ad||!r.uid)return false;
+   if(b.receipt991!==r.uid){
+     if(MBAG.full(r.id))return false;
+     if(r.id==='ticket')krData().tix++;
+     else b.it[r.id]=(b.it[r.id]||0)+1;
+     b.receipt991=r.uid
+   }
+   syncDay(b,x);
+   return persistSave()
+ }
+ function recover(){
+   if(!owner99||!current99())return;
+   try{
+     const x=journal();
+     if(!x?.pending)return;
+     const unseen=MBAG.d().receipt991!==x.pending.uid;
+     if(settle(x)&&unseen)eventToast('지난 광고 보상을 가방에 넣었어요.')
+   }catch{eventToast('광고 기록을 확인할 수 없어 광고를 잠시 중지했어요.')}
+ }
+ function prepare(){
+   if(!owner99||!current99())return false;
+   try{
+    const x=journal();
+    if(x?.pending){recover();if(journal()?.pending)return false}
+    const b=MBAG.d();syncDay(b,journal());
+    if(!left())return false;
+    // Reserve space before the ad starts, without charging for a view.
+    write99(ledger,JSON.stringify({day:b.adDay||cafeKstDay(),n:b.adN|0,pad:' '.repeat(160)}));
+    return true
+   }catch{return false}
  }
  function load(){
    if(window.googletag?.apiReady)return Promise.resolve(window.googletag);
@@ -26554,13 +27233,24 @@ const Ad76=(()=>{
    active=true;
    const ov=vel('div','mb-ad'),box=vel('div','mb-ad-box'),label=vel('b',null,it.n+(instant?'로 부활':' '+(id==='ticket'?'1장':'1개'))),info=vel('div','ad76-info','광고 보상 승인 시 '+(instant?'바로 부활해요.':'가방에 넣어 드려요.')+'<br>오늘 남은 광고 보상 '+left()+'회 · 모든 게임 공용'),yes=vel('button','btn btn-primary','광고 보기'),no=vel('button','btn','취소');
    ov.append(box);box.append(mbIcon(id,68),label,info,yes,no);document.body.append(ov);
-   const start=performance.now();let granted=false,ended=false,visible=false,started=false,slot,pub,api,clock,release;
+   const start=performance.now();let token991=null,paid991=false,granted=false,ended=false,visible=false,started=false,slot,pub,api,clock,release;
    const listeners=[];
    const track=event=>window.dispatchEvent(new CustomEvent('malang:reward',{detail:{id,placement,event,test,ms:Math.round(performance.now()-start)}}));
    const clear=()=>{clearTimeout(clock);clearInterval(clock);try{for(const [k,fn] of listeners)pub.removeEventListener(k,fn);if(slot)api.destroySlots([slot])}catch{}};
    const finish=reason=>{
      if(ended)return;ended=true;clear();ov.remove();active=false;release?.();track(reason);
-     done(granted);
+     const complete=()=>{
+       if(instant&&granted){
+        if(!current99()||!MBAG.count(id))return done(false);
+        MBAG.d().it[id]--;
+        if(!persistSave()){onReceipt991={uid:token991,run:()=>done(true)};return}
+       }
+       done(granted)
+     };
+     if(granted&&!paid991&&issue99==='space')onReceipt991={uid:token991,run:complete};
+     else if(granted&&!paid991&&save.events._bag?.receipt991===token991&&current99())complete();
+     else if(granted&&!paid991)done(false);
+     else complete();
    };
    const failure=()=>{
      if(ended)return;if(granted)return finish('closed');
@@ -26569,15 +27259,17 @@ const Ad76=(()=>{
    };
    const grant=()=>{
      if(ended||!visible||granted||!left()||MBAG.full(id))return;
-     const b=MBAG.d();granted=true;b.adN++;
-     if(!instant){if(id==='ticket')krData().tix++;else b.it[id]=(b.it[id]||0)+1}
-     persistSave();try{localStorage.setItem(ledger,JSON.stringify({day:b.adDay,n:b.adN}))}catch{}
-     track('granted');
+     if(!owner99||!current99())return;
+     token991=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+'-'+performance.now();
+     const x={day:cafeKstDay(),n:MB_AD_MAX-left()+1,pending:{id,uid:token991}};
+     try{write99(ledger,JSON.stringify(x))}catch{}
+     granted=true;paid991=settle(x);
+     track(paid991?'granted':'pending');
    };
    no.onclick=()=>finish('cancel');
    async function run(){
     if(ended)return;
-    if(!left()||MBAG.full(id))return finish('limit');
+    if(!left()||MBAG.full(id)||!prepare())return failure();
     track('request');yes.hidden=true;info.textContent='광고 준비 중…';
     
     try{
@@ -26605,9 +27297,10 @@ const Ad76=(()=>{
    };
    track('prompt')
  }
- return {show,left,available,reason}
+ return {show,left,available,reason,recover,blocked}
 })();
 
+if(owner99)queueMicrotask(()=>Ad76.recover());
 const MBAG = window.MBAG = {
   d() {
     const b = vget('_bag', () => ({ it: {}, adDay: '', adN: 0 }));
@@ -26626,12 +27319,13 @@ const MBAG = window.MBAG = {
   add(id, n = 1) { if(!MB_ITEMS[id])return; if (id === 'ticket') krData().tix += n; else { const b = this.d(); b.it[id] = Math.min(mbMax(id), (b.it[id] || 0) + n); } persistSave(); },
   take(id) { const b = this.d(); if (!(b.it[id] > 0)) return false; b.it[id]--; persistSave(); return true; },
   adLeft(){return Ad76.left()},
-  buy(id, done, dl) {   // 별가루로 사기 (dl: 게임 안에서 사면 말랑 배달)
+  buy(id, done, dl) {
+    if(!owner99||!current99())return;   // 별가루로 사기 (dl: 게임 안에서 사면 말랑 배달)
     const it = MB_ITEMS[id];
     if (this.full(id)) { eventToast('가방이 가득 찼어요 (최대 ' + mbMax(id) + '개)'); return; }
     if(!it.price)return;
     if (save.gems < it.price) { eventToast('별가루가 부족해요'); sfx('tap'); return; }
-    save.gems -= it.price; this.add(id); persistSave(); mbStripsRefresh();
+    save.gems -= it.price; this.add(id); if(!persistSave())return; mbStripsRefresh();
     if (dl) this.deliver(id, done); else { sfx('clear'); if (done) done(); else eventToast(`「${it.n}」 1개를 샀어요!`); }
   },
   free(id,done,dl,placement='bag'){
@@ -26874,7 +27568,7 @@ function openHelperShop(tab,remote){
    if(full){buttons.append(el('full','가방이 가득 찼어요. 사용 후 다시 받을 수 있어요.'))}
    else{
     if(it.price){const poor=save.gems<it.price,b=btn('buy',poor?'별가루 '+(it.price-save.gems)+' 부족':'✦ '+it.price+' 구매',()=>get(false));b.disabled=poor;buttons.append(b)}
-    if(it.ad){const b=btn('gift',!Ad76.available?'광고 이용 불가':'▶ 광고 보기 '+left+'/3',()=>get(true));b.disabled=!Ad76.available||!left;buttons.append(b)}
+    if(it.ad){const b=btn('gift',!Ad76.available?'광고 이용 불가':Ad76.blocked()?'기기 날짜 확인':'▶ 광고 보기 '+left+'/3',()=>get(true));b.disabled=!Ad76.available||!left;buttons.append(b)}
    }
    panel.append(desc,buttons);
    if(it.ad&&!Ad76.available&&!full)buttons.querySelector('.w75-gift').title=Ad76.reason;
@@ -29026,7 +29720,7 @@ function cwPause(){
  cwModal(cwLabel(G.r),'<p>현재 매출 🪙 '+(G.r.total+G.coins)+' · 평판 ★ '+G.r.stars+'</p><div class="cwList">'+'보유 '+Object.keys(G.s).length+'/5 · 다음 카드까지 ★ '+(6-G.r.stars%6)+'개<br>'+cwOwned(G.r)+'</div>',[['계속하기',()=>G.paused=false],['저장하고 쉬기',()=>{cwSnap(G);cafeClose()},'sub'],['영업 방법',()=>cwGuide(cwPause),'sub'],['이번 도전 종료',()=>cwModal('영업을 마칠까요?','<p>지금까지의 매출을 정산하고 도전을 마쳐요.</p>',[['영업 종료',()=>cwEnd(G,true)],['돌아가기',cwPause,'sub']]),'sub']])
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&CG?.r&&!CG.paused&&!CG.over)cwPause()});
-window.addEventListener('pagehide',()=>{if(CG?.r)cwSnap(CG)});
+
 const CWevents=['출근길 · 커피','디저트 주문','폭염 · 빙수','소나기 · 라떼','고양이 소동','배달 폭주','별빛 축제','SNS 맛집','비가 그쳤어요! 손님이 몰려와요'];
 function cwOrder(G){
  const id=CWpick(cafeGuestPick()),w=G.r.week,el=getChar(id).element;
@@ -33938,12 +34632,12 @@ const M = {
     if (this.pop) return;
     if (this.st === 'idle') {
       if (S.coins < PRICE) { toast(`🪙 코인이 ${PRICE}개 필요해요! 젤리 팡팡에서 모아 와요`); Snd.sad(); return; }
-      S.coins -= PRICE; CD().tries++; CD().dry = (CD().dry || 0) + 1; persistSave(); Snd.coin(); Snd.ding(1); vib(10);
+      S.coins -= PRICE; persistSave(); Snd.coin(); Snd.ding(1); vib(10);
       this.st = 'aim'; this.tm = 30; this._tc = 30; this.hint = 2.5; this.stick.enable(true); this.ui(); return;
     }
     if (this.st === 'aim') this.startDrop();
   },
-  startDrop() { this.st = 'drop'; this.stick.enable(false); this.dropT = 0; Snd.tone(420, .12, 'triangle', .05, 300); this.ui(); },
+  startDrop() { if(this.st!=='aim')return; this.st = 'drop'; const cd=CD(); cd.tries=(cd.tries||0)+1; cd.dry=(cd.dry||0)+1; persistSave(); this.stick.enable(false); this.dropT = 0; Snd.tone(420, .12, 'triangle', .05, 300); this.ui(); },
   rfFree() { const cd = CD(), day = typeof cafeKstDay === 'function' ? cafeKstDay() : new Date().toDateString(); return cd.rfDay !== day; },
   refillAll() {   // 판 새로 채우기: 하루 한 번 무료, 그다음은 코인 1개
     if (this.st !== 'idle' || this.pop) return;
@@ -34082,15 +34776,15 @@ const M = {
   },
   endRound() { this.st = 'idle'; this.open = 0; this.cy = 0; this.held = null; this.saveFloor(); persistSave(); this.ui(); },
   won(d) {
-    if (d.id === '__kr') { CD().won++; CD().dry = 0; persistSave(); this.flash = .7; Snd.rev('SSR'); vib([30, 30, 80]); const it = krCapsulePrize(); window.__krLastCap = it; setTimeout(() => krReveal([it], '🔑 키링 캡슐 획득!'), 650); setTimeout(() => this.refill(), 900); return; }
+    if (d.id === '__kr') { CD().won++; CD().dry = 0; persistSave(); this.flash = .7; Snd.rev('SSR'); vib([30, 30, 80]); const it = krCapsulePrize(); window.__krLastCap = it; persistSave(); this.prizeTimer993=setTimeout(() => {if(current==='arcade'&&ARC.mode==='claw'&&this.vis)krReveal([it], '🔑 키링 캡슐 획득!')}, 650); this.refillTimer993=setTimeout(() => this.refill(), 900); return; }
     setTimeout(krDollBarRender, 700);
     const info = DM[d.id], dl = arcData().dolls, isNew = !dl[d.id];
     dl[d.id] = (dl[d.id] || 0) + 1; CD().won++; CD().dry = 0;
     persistSave(); this.flash = .7; Snd.rev(info.r === 'SSR' || info.r === 'SR' || info.r === 'P' ? 'SSR' : 'R'); vib([30, 30, 80]);
     const [sx, sy] = this.P(this.CH / 2, this.CH / 2, 10);
     for (let i = 0; i < 40; i++) { const a = rand(0, TAU), v = rand(80, 260); this.fx.push({ x: sx, y: sy, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 200, l: rand(.8, 1.4), c: `hsl(${rand(0, 360)},95%,70%)`, s: rand(2, 4.5) }); }
-    setTimeout(() => this.showPop(info, isNew), 650);
-    setTimeout(() => this.refill(), 900);
+    this.prizeTimer993=setTimeout(() => this.showPop(info, isNew), 650);
+    this.refillTimer993=setTimeout(() => this.refill(), 900);
   },
   showPop(info, isNew) {
     const p = $('#clpop', this.el); this.pop = info; p.hidden = false;
@@ -34351,7 +35045,7 @@ function open(host) {
   on = true; last = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(frame);
 }
 function stop() {
-  if (!on) return; on = false; cancelAnimationFrame(raf); M.vis = false; M.hold = false;
+  if (!on) return; on = false; cancelAnimationFrame(raf); M.vis = false; M.hold = false; clearTimeout(M.prizeTimer993);clearTimeout(M.refillTimer993);
   if (M.held) { const d = M.held; M.held = null; d.free = false; d.y = 0; }
   M.dolls = M.dolls.filter((d) => !d.gone && !d.win); M.dolls.forEach((d) => { if (d.free) { d.free = false; d.y = 0; } });
   if (M.stick) M.stick.enable(false);
@@ -34559,6 +35253,7 @@ const M = {
     this.shw = 0; this.fzI = .45; this.blades.clear();
   },
   begin() {
+    if(!on||current!=='arcade'||ARC.mode!=='ninja'||!['ready','over'].includes(this.st))return;
     if (S.coins < PRICE) { toast('🪙 코인이 필요해요'); Snd.sad(); return; }
     S.coins -= PRICE; ND().plays++; persistSave(); Snd.coin(); this.ui();
     this.reset(); this.ov.hidden = true; this.st = 'play'; this.hintT = ND().plays <= 2 ? 4 : 0;
@@ -35763,7 +36458,7 @@ function startPanel(body, o) {
     <div class="mga-tbl"><div class="mga-th">🪙 1개로 ✨ 별가루 받기!</div>${o.table.map(([l, r]) => `<div class="mga-tr"><span>${l}</span><b>✨ ${r}</b></div>`).join('')}<div class="mga-tn">${o.note}</div></div>
     <div class="mga-rule">한 판 🪙${PRICE}</div>
     <button class="btn btn-primary mga-go" type="button">${S.coins >= PRICE ? `시작하기 🪙${PRICE}` : '코인이 모자라요'}</button></div>`;
-  const b = body.querySelector('.mga-go'); b.disabled = S.coins < PRICE; b.onclick = () => o.play();
+  const b = body.querySelector('.mga-go'); b.disabled = S.coins < PRICE; b.onclick = () => {if(!b.isConnected||b.disabled||current!=='arcade'||ARC.mode!==o.id)return;b.disabled=true;o.play()};
   if (o.id === 'merge' && window.MBAG) { const st = MBAG.strip('merge'); if (st) b.before(st); }
 }
 function pay() { const S = JL.state(); if (S.coins < PRICE) { eventToast('코인이 모자라요! 젤리 팡팡에서 모아 와요'); return false; } S.coins -= PRICE; persistSave(); sfx('tap'); return true; }
@@ -36460,6 +37155,7 @@ const M = {
   laneBall() { return this.bs.find((b) => b.mode === 'lane'); },
   freeCount() { let n = 0; for (const b of this.bs) if (b.mode !== 'lane') n++; return n; },
   begin() {
+    if(!on||current!=='arcade'||ARC.mode!=='pinball'||!['ready','over'].includes(this.st))return;
     if (S.coins < PRICE) { toast('🪙 코인이 필요해요'); Snd.sad(); return; }
     S.coins -= PRICE; const d = PD(); d.plays++; persistSave(); Snd.coin(); this.ui();
     this.reset(); this.ov.hidden = true; if (d.plays > 2) this.hint = 3;
@@ -36882,7 +37578,7 @@ function open(host) {
   window.addEventListener('keydown', M.kd); window.addEventListener('keyup', M.ku);
   on = true; last = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(frame);
 }
-function stop() { if (!on) return; on = false; cancelAnimationFrame(raf); window.removeEventListener('keydown', M.kd); window.removeEventListener('keyup', M.ku); persistSave(); }
+function stop() { if (!on) return; on = false; cancelAnimationFrame(raf); if(M.st!=='ready'&&Number.isFinite(M.score)&&M.score>PD().best)PD().best=M.score; window.removeEventListener('keydown', M.kd); window.removeEventListener('keyup', M.ku); persistSave(); }
 window.__PB = { M, open, stop };
 return { open, stop, M };
 })();
@@ -36930,7 +37626,7 @@ const KR_TYPES = {
   pinball: { ic: '🎱', name: '황금 핀볼 볼', st: 'startGauge', base: [0, 0, 0, 50], uniq: true, grow: 0.1, f: '전투 시작 시 스킬 게이지 #% 충전' },
   scope:   { ic: '🔭', name: '별지기 망원경', st: 'star', base: [0, 0, 0, 150], uniq: true, grow: 0.1, f: '8체인 이상이면 별빛 광역 공격 (파티 공격력의 #%)' },
   scale:   { ic: '🐉', name: '수호룡의 비늘', st: 'boss', base: [0, 0, 0, 25], uniq: true, grow: 0.1, f: '보스·레이드에게 주는 피해 +#%' },
-  prism:   { ic: '🔮', name: '오로라 프리즘', st: 'prism', base: [0, 0, 0, 20], uniq: true, grow: 0.1, f: '매 턴 첫 공격 피해 +#% (약점 보너스)' },
+  prism:   { ic: '🔮', name: '오로라 프리즘', st: 'prism', base: [0, 0, 0, 20], uniq: true, grow: 0.1, f: '매 턴 첫 공격 피해 +#% (현재 HP 비례 피해 제외)' },
   beacon:  { ic: '🗼', name: '별바다 등대 키링', st: 'atk', base: [0, 0, 0, 18], uniq: true, limited: true, grow: 0.1, f: '파티 공격력 +#% (3부 완주 기념 한정)' },   // v9.59 20-5 첫 클리어 한정 · 뽑기·드랍 제외
 };
 const KR_NORMAL = Object.keys(KR_TYPES).filter((k) => !KR_TYPES[k].uniq), KR_UNIQ = Object.keys(KR_TYPES).filter((k) => KR_TYPES[k].uniq && !KR_TYPES[k].limited);
@@ -37480,9 +38176,17 @@ function krReveal(items, title) {
 // ── 오락실 키링 뽑기 (Canvas 구슬통) ──
 const KRG_COL = ['#FF9FB0', '#8FD9C0', '#7FB2FF', '#FFD86B', '#FFB07A', '#C6E88A', '#FF8FC8', '#9BD7FF'];
 const KRG = {
+  timers993:new Set(),
+  later(fn,ms){
+    const el=KRG.el, timer=setTimeout(()=>{
+      KRG.timers993.delete(timer);
+      if(el===KRG.el&&el?.isConnected&&current==='arcade'&&ARC.mode==='keyring')fn();
+    },ms);
+    KRG.timers993.add(timer);
+  },
   cv: null, balls: [], outs: [], crank: 0, spin: 0, shake: 0, busy: false, rolled: 0, last: 0, raf: 0,
   open(body) {
-    body.innerHTML = ''; const S = JL.state(), d = krData(); const el = document.createElement('div'); el.className = 'krg';
+    KRG.stop(); body.innerHTML = ''; const S = JL.state(), d = krData(); const el = document.createElement('div'); el.className = 'krg';
     el.innerHTML = '<div class="krg-stage"><canvas class="krg-cv"></canvas></div><div class="krg-name"><b>말랑 키링 뽑기</b><span>일반 55% · 레어 33% · 에픽 10% · 전설 2% · 5연은 레어 이상 1개 보장</span></div>'
       + '<div class="krg-wallet">코인 <b>' + S.coins + '</b> · 뽑기권 <b>' + d.tix + '</b></div>'
       + '<div class="krg-btns"><button type="button" class="krg-b" data-k="one">1회<small>코인 ' + KR_GACHA.one + '</small></button><button type="button" class="krg-b five" data-k="five">5연<small>코인 ' + KR_GACHA.five + '</small></button><button type="button" class="krg-b tix" data-k="tix">뽑기권<small>1장</small></button></div>'
@@ -37491,7 +38195,7 @@ const KRG = {
     const cv = KRG.cv = el.querySelector('.krg-cv'); cv.width = 600; cv.height = 680;
     if (!KRG.balls.length) KRG.initBalls();
     KRG.btnState();
-    el.querySelectorAll('.krg-b').forEach((b) => { b.onclick = () => KRG.pull(b.dataset.k, body); });
+    el.querySelectorAll('.krg-b').forEach((b) => { b.onclick = () => {if(b.isConnected&&el===KRG.el)KRG.pull(b.dataset.k, body)}; });
     el.querySelector('.krg-my').onclick = () => { sfx('tap'); openKeyring('bag'); };
     cancelAnimationFrame(KRG.raf); KRG.last = performance.now(); KRG.raf = requestAnimationFrame(KRG.frame);
   },
@@ -37653,7 +38357,7 @@ const KRG = {
     for (const o of KRG.outs) if (o.t >= 0) { KRG.ball(x, o.x, o.y, 15, o.col, o.a, o.g >= 2 ? o.g : 0, t, o.y > 300); if (o.g >= 2) { x.save(); x.globalAlpha = 0.35; x.fillStyle = o.g === 3 ? '#FFD24D' : '#BE8CFF'; x.beginPath(); x.arc(o.x, o.y, 24, 0, T2); x.fill(); x.restore(); } }
   },
   pull(k, body) {
-    if (KRG.busy) return null;
+    if (KRG.busy||current!=='arcade'||ARC.mode!=='keyring'||!KRG.el?.isConnected||!['one','five','tix'].includes(k)) return null;
     const S = JL.state(), d = krData(), n = k === 'five' ? 5 : 1;
     if (k === 'tix') { if (d.tix < 1) return null; d.tix--; } else { if (S.coins < KR_GACHA[k]) return null; S.coins -= KR_GACHA[k]; }
     const got = []; for (let i = 0; i < n; i++) got.push(krNew(KR_GACHA.w));
@@ -37661,12 +38365,12 @@ const KRG = {
     persistSave(); const cc = document.getElementById('arc-coins'); if (cc) cc.textContent = '🪙 ' + JL.fmt(S.coins);
     KRG.busy = true; KRG.btnState(); KRG.spin = 0.9; KRG.shake = 0.9;
     try { JL.Snd.coin(); } catch (e) {}
-    got.forEach((it, i) => { KRG.outs.push({ x: 150, y: 270, vx: 95 + i * 6, vy: -40, a: 0, t: -(0.9 + i * 0.32), col: KR_TIER[it.g].col, g: it.g }); setTimeout(() => { KRG.rolled++; try { sfx('tap'); } catch (e) {} }, (0.9 + i * 0.32) * 1000); });
+    got.forEach((it, i) => { KRG.outs.push({ x: 150, y: 270, vx: 95 + i * 6, vy: -40, a: 0, t: -(0.9 + i * 0.32), col: KR_TIER[it.g].col, g: it.g }); KRG.later(() => { KRG.rolled++; try { sfx('tap'); } catch (e) {} }, (0.9 + i * 0.32) * 1000); });
     const wait = (0.9 + (n - 1) * 0.32 + 0.85) * 1000;
-    setTimeout(() => { KRG.busy = false; krReveal(got, n === 5 ? '5연 뽑기 결과' : '키링 뽑기 결과'); if (KRG.el && KRG.el.isConnected) KRG.btnState(); }, wait);
+    KRG.later(() => { KRG.busy = false; krReveal(got, n === 5 ? '5연 뽑기 결과' : '키링 뽑기 결과'); if (KRG.el && KRG.el.isConnected) KRG.btnState(); }, wait);
     return got;
   },
-  stop() { cancelAnimationFrame(KRG.raf); KRG.raf = 0; KRG.busy = false; KRG.outs = []; },
+  stop() { for(const id of KRG.timers993)clearTimeout(id);KRG.timers993.clear();KRG.spin=KRG.shake=0;cancelAnimationFrame(KRG.raf); KRG.raf = 0; KRG.busy = false; KRG.outs = []; },
 };
 // ── 오락실 키링 뽑기 ──
 function arcCabKeyring(x, cx, by, w, h, t) {
