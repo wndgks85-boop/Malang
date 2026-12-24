@@ -11,7 +11,7 @@ try{Object.defineProperty(window,n,{value:f,configurable:true})}catch(e){}if(n==
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#FFF4E4" />
-  <title>말랑던전 v9.98.07</title>
+  <title>말랑던전 v9.98.10</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
@@ -3355,6 +3355,19 @@ img.ghost { opacity: .22; filter: grayscale(1); }
 .party-tabs07 button.add{background:#fff;border-style:dashed;color:#8A6A3A}
 .party-buy07 .cost{font-size:20px;margin:10px 0 2px}
 </style>
+<style id="v9808css">
+.card79.flip08{animation:flip08 .36s ease-in-out both!important}
+@keyframes flip08{0%{transform:scaleX(1)}47%{transform:scaleX(0)}53%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+.card79.shard08{justify-content:center;background:linear-gradient(135deg,#f1ecff,#dff5ff);border-color:#8f74cf}
+.card79.shard08.s4{background:linear-gradient(135deg,#fff3cf,#e9e2ff)}.card79.shard08.s5{background:linear-gradient(135deg,#ffe1f0,#efe6ff,#cffafa)}
+.card79 .shard-image{display:flex;flex-direction:row;gap:7px;align-items:center;animation:none}
+.card79 .shard-image svg{width:46px;height:46px}.card79 .shard-image strong{font-size:18px;padding:2px 9px}
+.sum08{font-size:19px;color:#673E99}
+#tabs93 button[hidden]{display:none}#tabs93 button:nth-child(2)[aria-pressed=true]{background:#46316a;color:#fff2b7}
+#tabs93 button:nth-child(3)[aria-pressed=true]{background:#d9628f;color:#fff8d8}
+@media(prefers-reduced-motion:reduce){.card79.flip08{animation:none!important}}
+</style>
+<style id="v9810css">.ten-summary-count{height:28px;line-height:28px;overflow:visible}.ten-result-controls{min-height:54px}</style>
 </head>
 <body>
   <div id="app">
@@ -3532,7 +3545,7 @@ img.ghost { opacity: .22; filter: grayscale(1); }
         <span class="currency-pill" id="gacha-gems">✦ 0</span>
       </header>
       <p class="growth-hint">처음엔 동료 1명! 모험에서 쓰러져도 별가루를 받고, 동료를 뽑아 강해져요.</p>
-      <nav id="tabs93"><button>별의 소환</button><button>달빛 야시장 <b>픽업</b></button></nav>
+      <nav id="tabs93"><button>별의 소환</button><button>달빛 야시장 <b>픽업</b></button><button>동화 왕실 <b>픽업</b></button></nav>
 <div id="info93" hidden></div>
 <div class="gacha-hero" id="gacha-hero" aria-live="polite">
         <svg class="sky79" viewBox="0 0 400 268" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>
@@ -4169,10 +4182,10 @@ const ACTIVE_SKILLS = {
 
   // v8.5 ★★★★★ 공주·왕자 시리즈: 엄지공주만 풀 타일 3개 생성
   royal_cinderella_ball:{name:'자정이 되기 전에!',cost:24,effect:'royalBall',desc:'모든 적을 3배로 공격해요. 다음 연결의 기본·체인 공격력이 80% 올라요.'},
-  royal_mermaid_song:{name:'심해의 세레나데',cost:20,effect:'royalMermaid',desc:'HP를 20% 회복하고 1턴 동안 받는 피해를 85% 줄여요.'},
+  royal_mermaid_song:{name:'심해의 세레나데',cost:20,effect:'royalMermaid',desc:'HP를 30% 회복하고 1턴 동안 받는 피해를 85% 줄여요.'},
   royal_thumb_garden:{name:'봄의 정원',cost:20,effect:'royalThumb',desc:'어떤 색과도 이어지는 무지개 꽃을 최대 3개 피워요. 꽃을 지날 때마다 HP를 6% 회복해요.'},
   royal_rapunzel_sun:{name:'황금빛 머리카락',cost:21,effect:'royalRapunzel',desc:'모든 적을 4배로 공격하고 일반 적을 최대 2칸 당겨요. 같은 가로·세로 줄에 4배 추가 피해를 줘요.'},
-  royal_snowprince_mirror:{name:'사과한입 먹어볼래?',cost:22,effect:'royalSnowPrince',desc:'HP가 가장 높은 적에게 6배 피해를 줘요. 3턴간 매턴 적 최대 HP의 3%만큼 독 피해를 줘요. (턴당 공격력 5배 한도)'},
+  royal_snowprince_mirror:{name:'사과한입 먹어볼래?',cost:22,effect:'royalSnowPrince',desc:'HP가 가장 높은 적에게 9배 피해를 줘요. 3턴간 매턴 적 최대 HP의 3%만큼 독 피해를 줘요. (턴당 공격력 5배 한도)'},
   // ★ 디저트 시리즈
   d_tang_pop:{name:'바삭 설탕 팡',cost:18,effect:'burn997',power:1.6,burnTurns:2,burnPower:0.5,desc:'모든 적에게 1.6배 피해 + 2턴 동안 화상(턴당 공격력 0.5배)'},
   d_soda_spring:{name:'소다 퐁퐁',cost:17,effect:'soda997',heal:0.18,tiles:4,desc:'HP 18% 회복 + 물 타일 4개 생성'},
@@ -4184,7 +4197,7 @@ const ACTIVE_SKILLS = {
   d_matcha_bomb:{name:'쌉싸름 말차 폭탄',cost:24,effect:'mincho997',power:2,maxPower:5,fearTurns:1,desc:'모든 적에게 2배 피해 · 체력이 많이 남은 적일수록 최대 5배 · 쌉싸름한 맛에 일반 적은 1턴 동안 겁먹고 도망가요(공격 못 함)'},
   d_brulee_crack:{name:'탁! 설탕 깨기',cost:25,effect:'brulee997',from:['fire','dark'],count:6,power:1.5,desc:'가까운 불·어둠 타일을 최대 6개 빛 강화 타일로 바꾸고 모든 적에게 1.5배 피해 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
   d_taro_foam:{name:'보랏빛 거품 톡',cost:25,effect:'brulee997',from:['water','light'],count:6,power:1.5,desc:'가까운 물·빛 타일을 최대 6개 어둠 강화 타일로 바꾸고 모든 적에게 1.5배 피해 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
-  royal_briar_thorns:{name:'잠든 장미정원',cost:23,effect:'royalBriar',desc:'일반 적은 2턴, 보스는 1턴 재워요. 다음 연결에서 모든 적이 기본·체인 피해를 40% 더 받아요.'},
+  royal_briar_thorns:{name:'잠든 장미정원',cost:23,effect:'royalBriar',desc:'일반 적은 2턴, 보스는 1턴 재워요. 다음 연결에서 모든 적이 기본·체인 피해를 60% 더 받아요.'},
 };
 
 // 체인 스킬 타깃 종류: nearest(가장 가까운 적) / all / random(hits회) / lowest(HP 낮은 적) / cross(같은 행·열)
@@ -4657,7 +4670,7 @@ const EFFECTS = {
     b.ball83=true;b.hooks.sfx('sparkle');
   },
   async royalMermaid(b,m) {
-    b.sea83=true;b.heal(Math.round(b.maxHp*.2));
+    b.sea83=true;b.heal(Math.round(b.maxHp*.3));
   },
   async royalThumb(b,m) {
     const cells=b.flowerCells83(),near=cells.filter(q=>Math.max(Math.abs(q.r-b.player.r),Math.abs(q.c-b.player.c))===1);
@@ -4696,7 +4709,7 @@ const EFFECTS = {
   async royalSnowPrince(b,m) {
     const list=b.aliveEnemies();if(!list.length)return;
     const e=list.reduce((a,x)=>x.hp>a.hp?x:a);
-    b.damageEnemy(e,b.skillDamage(m,e,6),{color:m.el,big:true});
+    b.damageEnemy(e,b.skillDamage(m,e,9),{color:m.el,big:true});
     if(e.hp>0)e.poison83={turns:3,damage:Math.min(m.atk*5,Math.max(1,Math.round(e.maxHp*.03)))};
     b.hooks.sfx('sparkle');
   },
@@ -5448,7 +5461,7 @@ class Battle {
     for (const g of (this.floor.gim || [])) if (g.kind === 'lighthouse') this.placeBeacon(take);   // v9.59
     for (const g of (this.floor.gim || [])) if (g.kind === 'steam') { this.steam = new Set(); this.steamN = g.n || 5; for (let k = 0; k < this.steamN; k++) this.addSteam(); }
   }
-  lootGems(m) { return Math.round((8 + Math.min(10, this.d.act || 1) * 3) * m); }
+  lootGems(m) { return Math.max(10, Math.round((8 + Math.min(10, this.d.act || 1) * 3) * m / 10) * 10); }
   openLock(l) {
     l.open = true; this.stats.chests++;
     if (this.lanternMode && !this.lanternDone && this.locks.every((q) => q.open)) this.lanternPending = true;
@@ -5457,7 +5470,7 @@ class Battle {
   }
   takeChest() {
     const ch = this.chest; if (!ch) return; this.chest = null; this.stats.chests++;
-    if (this.rng.next() < 0.3) { const n = (2 + this.rng.int(3)); this.loot.shards += n; this.hooks.popup(ch.r, ch.c, `조각 +${n}`, 'dark', { big: true }); }
+    if (this.rng.next() < 0.3) { this.rng.int(3); const n = 10; this.loot.shards += n; this.hooks.popup(ch.r, ch.c, `조각 +${n}`, 'dark', { big: true }); }
     else { const g = this.lootGems(1); this.loot.gems += g; this.hooks.popup(ch.r, ch.c, `✦ +${g}`, 'light', { big: true }); }
     this.hooks.burst(ch.r, ch.c, 'light', 12); this.hooks.sfx('clear');
   }
@@ -5541,7 +5554,7 @@ class Battle {
   // ── 피해 계산 ──
   partyAtk() { return this.party.reduce((s, m) => s + m.atk, 0); }
 
-  boost83(){return Math.max(this.ball83?.8:0,this.briar83?.4:0,this.atkBuff?.ratio||0);}
+  boost83(){return Math.max(this.ball83?.8:0,this.briar83?.6:0,this.atkBuff?.ratio||0);}
   physDamage(color, e, combo) {
     const P = CONFIG.phys;
     const base = P.base + this.partyAtk() * (1 + this.boost83()) * P.atkRatio;
@@ -6260,7 +6273,20 @@ __mods['src/core/progression.js'] = (() => {
   const {GACHA} = __mods['src/data/gacha.js'];
 // 모험 완료 시 지급되는 별가루. 이 함수는 저장/화면과 독립적으로 계산한다.
 
-function calculateAdventureReward({ win = false, quit = false, firstClear = false, stats = {}, act = 1 } = {}) {
+// v9.98.08 보상 숫자 정리: 승리 별가루 100단위 · 조각 10단위, 패배는 모두 10단위
+const r08 = (v, u) => Math.max(u, Math.round(v / u) * u);
+function calculateAdventureReward(q = {}) {
+  const e = rawReward08(q);
+  if (q.quit) return e;
+  if (q.win) {
+    const base = q.firstClear ? r08(rawReward08({ ...q, firstClear: false }).total, 100) : r08(e.total, 100);
+    const total = q.firstClear ? Math.max(base + 100, r08(e.total, 100)) : base;
+    return { ...e, total, base, bonus: total - base, shards: r08(e.shards, 10) };
+  }
+  const total = r08(e.total, 10), base = Math.min(total, r08(e.base, 10)), floors = Math.min(total - base, Math.round(e.floors / 10) * 10);
+  return { ...e, total, base, floors, kills: total - base - floors, shards: r08(e.shards, 10) };
+}
+function rawReward08({ win = false, quit = false, firstClear = false, stats = {}, act = 1 } = {}) {
   const tier = act >= 14 ? Math.floor(act) - 3 : Math.max(1, Math.min(10, Math.floor(act) || 1));   // v9.57: 14막 11 · 15막 12 · 16막 13 · 17막 14 … (20막 17) — 캡 해제   // v9.40: 14막 ✦513·조각144 / 15막 ✦550·조각156
   if (quit) return { total: 0, base: 0, floors: 0, kills: 0, bonus: 0, shards: 0 };
   // v9: 막이 올라가도 보상이 깎이지 않는다. 이미 깬 던전을 반복해서 이기면 60%.
@@ -7008,123 +7034,153 @@ function drawSnowFairy(ctx,L,x,y,s,t,o={}) {
 
 // v8.5 공주·왕자 전용 캐릭터 렌더링. 색만 바꾼 기본 몬스터가 아니라
 // 드레스·머리·왕관·소품·실루엣으로 캐릭터마다 구분되는 6종 디자인.
-function drawRoyal(ctx,L,x,y,s,t,o={}) {
-  const k=L.variant||'cinderella', muted=L.color==='#CDBFAF';
-  const tint=(v)=>muted?'#C9BEB0':v;
-  const ink=muted?'#A99E93':'#574354';
-  const skin=tint('#FFEADB'), hair=tint(L.hair||'#D4B875'), dress=tint(L.dress||L.color);
-  const sparkle=tint(L.accent||'#FFF1C3');
-  const bob=o.still?0:Math.sin(t*3.2)*s*.023;
-  ctx.save();ctx.translate(x,y-bob);if(o.alpha!=null)ctx.globalAlpha*=o.alpha;
-  if(o.flip)ctx.scale(-1,1);
-  ctx.lineWidth=line06(s);ctx.lineJoin='round';ctx.lineCap='round';ctx.strokeStyle=ink;
-  if(!o.noShadow){ctx.fillStyle='rgba(50,40,60,.15)';ctx.beginPath();ctx.ellipse(0,s*.44,s*.34,s*.068,0,0,Math.PI*2);ctx.fill();}
-  const OF=(o.noOutfit||muted)?null:L.outfit, olw=line06(s)*1.18;
-  if(OF&&OF.back){ctx.save();ctx.lineWidth=olw;drawOutfit(ctx,L,s,t,'back',OF.back);ctx.restore();}
-  // Back-layer capes, flowers, long hair, sea tail and thorns.
-  if(k==='rapunzel'){
-    ctx.fillStyle=hair;ctx.beginPath();ctx.moveTo(-s*.21,-s*.35);ctx.bezierCurveTo(-s*.60,-s*.40,-s*.65,s*.36,-s*.29,s*.42);ctx.lineTo(s*.42,s*.42);ctx.bezierCurveTo(s*.71,s*.22,s*.52,-s*.46,s*.20,-s*.38);ctx.closePath();ctx.fill();ctx.stroke();
-  } else if(k==='mermaid'){
-    ctx.fillStyle=hair;ctx.beginPath();
-    for(let y=-.30;y<=.33;y+=.02){ctx.lineTo(-s*(.335+.017*Math.sin(y*30)),y*s);}
-    for(let x=-.335;x<=.335;x+=.02){ctx.lineTo(x*s,s*(.33+.028*Math.sin(x*42)));}
-    for(let y=.33;y>=-.30;y-=.02){ctx.lineTo(s*(.335+.017*Math.sin(y*30)),y*s);}
-    ctx.closePath();ctx.fill();ctx.stroke();
-    ctx.fillStyle=tint('#39A8AE');ctx.beginPath();ctx.moveTo(-s*.13,s*.09);ctx.bezierCurveTo(-s*.15,s*.24,-s*.10,s*.36,s*.08,s*.40);ctx.lineTo(s*.20,s*.42);ctx.quadraticCurveTo(s*.36,s*.47,s*.45,s*.41);ctx.quadraticCurveTo(s*.38,s*.36,s*.30,s*.33);ctx.quadraticCurveTo(s*.41,s*.30,s*.44,s*.21);ctx.quadraticCurveTo(s*.30,s*.20,s*.22,s*.29);ctx.bezierCurveTo(s*.16,s*.25,s*.12,s*.17,s*.13,s*.09);ctx.closePath();ctx.fill();ctx.stroke();
-    ctx.strokeStyle=tint('#2A8A90');ctx.lineWidth=s*.012;ctx.beginPath();ctx.moveTo(s*.22,s*.42);ctx.quadraticCurveTo(s*.32,s*.41,s*.38,s*.42);ctx.moveTo(s*.31,s*.33);ctx.quadraticCurveTo(s*.38,s*.28,s*.40,s*.24);ctx.stroke();
-    ctx.strokeStyle=tint('#8FE3DA');ctx.lineWidth=s*.014;for(const [qx,qy] of [[-.05,.19],[.03,.21],[-.07,.27],[.01,.29],[-.03,.35],[.06,.35]]){ctx.beginPath();ctx.arc(qx*s,qy*s,s*.03,.1*Math.PI,.9*Math.PI);ctx.stroke();}
-    ctx.strokeStyle=ink;ctx.lineWidth=line06(s);
-  } else if(k==='briar'){
-    ctx.strokeStyle=tint('#442E62');ctx.lineWidth=s*.065;
-    for(const side of [-1,1]){ctx.beginPath();ctx.moveTo(side*s*.38,s*.34);ctx.quadraticCurveTo(side*s*.64,0,side*s*.37,-s*.30);ctx.stroke();}
-    ctx.lineWidth=line06(s);ctx.strokeStyle=ink;
-  } else if(k==='snowprince'){
-    ctx.fillStyle=tint('#F8FAFF');ctx.beginPath();ctx.moveTo(-s*.16,-s*.13);ctx.lineTo(-s*.52,s*.35);ctx.lineTo(s*.50,s*.35);ctx.lineTo(s*.15,-s*.13);ctx.closePath();ctx.fill();ctx.stroke();
-  } else if(k==='thumb'){
-    // Oversized petals around the tiny flower princess.
-    ctx.fillStyle=tint('#F3B3C9');
-    for(let i=0;i<6;i++){const a=i*Math.PI/3;ctx.beginPath();ctx.ellipse(Math.cos(a)*s*.28,Math.sin(a)*s*.21+s*.15,s*.20,s*.105,a,0,Math.PI*2);ctx.fill();ctx.stroke();}
-  }
-  if(k==='cinderella'){
-    ctx.fillStyle=tint('#FFB254');for(const side of [-1,1]){ctx.beginPath();ctx.moveTo(side*s*.22,s*.25);ctx.quadraticCurveTo(side*s*.41,s*.43,side*s*.36,s*.22);ctx.lineTo(side*s*.25,s*.1);ctx.closePath();ctx.fill();}
-  }
-  // Dress / prince coat.
-  ctx.fillStyle=dress;ctx.strokeStyle=ink;
-  if(k==='mermaid'){ctx.beginPath();ctx.moveTo(-s*.18,-s*.10);ctx.quadraticCurveTo(0,-s*.17,s*.18,-s*.10);ctx.lineTo(s*.19,s*.12);ctx.quadraticCurveTo(0,s*.20,-s*.19,s*.12);ctx.closePath();ctx.fill();ctx.stroke();}
-  else {ctx.beginPath();ctx.moveTo(-s*.18,-s*.10);ctx.quadraticCurveTo(0,-s*.17,s*.18,-s*.1);
-  if(k==='snowprince') {ctx.lineTo(s*.22,s*.40);ctx.lineTo(-s*.23,s*.40);} else {
-    ctx.lineTo(s*.39,s*.35);ctx.quadraticCurveTo(0,s*.50,-s*.39,s*.35);
-  }ctx.closePath();ctx.fill();ctx.stroke();}
-  if(k!=='snowprince'&&k!=='mermaid'){
-    ctx.strokeStyle=tint('#FFF6E4');ctx.lineWidth=s*.018;ctx.beginPath();ctx.moveTo(-s*.17,s*.18);ctx.quadraticCurveTo(0,s*.29,s*.20,s*.18);ctx.stroke();ctx.strokeStyle=ink;
-  }
-  // Coat trim / pearls / petals / glowing hem.
-  if(k==='snowprince'){
-    ctx.fillStyle=tint('#FEF7E9');ctx.beginPath();ctx.moveTo(-s*.06,-s*.08);ctx.lineTo(s*.06,-s*.08);ctx.lineTo(s*.10,s*.35);ctx.lineTo(-s*.10,s*.35);ctx.closePath();ctx.fill();
-    ctx.strokeStyle=tint('#D43457');ctx.beginPath();ctx.moveTo(0,-s*.02);ctx.lineTo(0,s*.34);ctx.stroke();ctx.strokeStyle=ink;
-  } else if(k==='mermaid'){
-    ctx.fillStyle=sparkle;for(let i=0;i<5;i++){ctx.beginPath();ctx.arc((i-2)*s*.085,s*.162-Math.abs(i-2)*s*.012,s*.024,0,Math.PI*2);ctx.fill();}
-  } else if(k==='thumb'){
-    for(let i=0;i<5;i++){ctx.fillStyle=tint(i%2?'#FBC3D6':'#FFF0AC');ctx.beginPath();ctx.ellipse((i-2)*s*.12,s*.35,s*.095,s*.085,0,0,Math.PI*2);ctx.fill();}
-  }
-  // Hands behind portrait; small silhouette.
-  ctx.fillStyle=skin;ctx.strokeStyle=ink;
-  for(const side of [-1,1]) {ctx.beginPath();ctx.arc(side*s*.29,s*.105,s*.067,0,Math.PI*2);ctx.fill();ctx.stroke();}
-  // Long hair from the back. Cinderella bun, mermaid wave, Rapunzel hair,
-  // Thumb petal bob, Snow Prince short hair, Briar dramatic black curls.
-  if(k==='cinderella'){
-    ctx.fillStyle=hair;ctx.beginPath();ctx.arc(s*.19,-s*.51,s*.165,0,Math.PI*2);ctx.fill();ctx.stroke();
-  }
-  if(k==='briar'){
-    ctx.fillStyle=hair;for(const side of [-1,1]){ctx.beginPath();ctx.ellipse(side*s*.24,-s*.08,s*.145,s*.35,side*.12,0,Math.PI*2);ctx.fill();ctx.stroke();}
-  }
-  // Hair halo and face.
-  ctx.fillStyle=hair;ctx.beginPath();ctx.ellipse(0,-s*.265,s*.32,s*.32,0,0,Math.PI*2);ctx.fill();ctx.stroke();
-  ctx.fillStyle=skin;ctx.beginPath();ctx.ellipse(0,-s*.225,s*.263,s*.24,0,0,Math.PI*2);ctx.fill();ctx.stroke();
-  ctx.fillStyle=hair;ctx.beginPath();ctx.moveTo(-s*.27,-s*.36);
-  if(k==='snowprince'){ctx.lineTo(-s*.19,-s*.54);ctx.lineTo(-s*.06,-s*.42);ctx.lineTo(s*.08,-s*.57);ctx.lineTo(s*.27,-s*.34);} else if(k==='rapunzel'){ctx.quadraticCurveTo(-s*.01,-s*.57,s*.25,-s*.33);} else if(k==='thumb'){ctx.quadraticCurveTo(-s*.14,-s*.58,s*.23,-s*.40);ctx.lineTo(s*.28,-s*.30);} else {ctx.quadraticCurveTo(-s*.1,-s*.57,s*.11,-s*.46);ctx.quadraticCurveTo(s*.23,-s*.43,s*.27,-s*.33);}
-  ctx.quadraticCurveTo(0,-s*.33,-s*.27,-s*.36);ctx.closePath();ctx.fill();ctx.stroke();
-  // distinctive hair locks
-  if(k==='rapunzel'){
-    ctx.fillStyle=hair;ctx.beginPath();ctx.moveTo(s*.24,-s*.31);ctx.bezierCurveTo(s*.47,-s*.20,s*.50,s*.27,s*.39,s*.41);ctx.lineTo(s*.31,s*.35);ctx.bezierCurveTo(s*.35,s*.14,s*.25,-s*.16,s*.24,-s*.31);ctx.fill();ctx.stroke();
-    ctx.strokeStyle=tint('#E8A83F');ctx.lineWidth=s*.034;ctx.beginPath();ctx.moveTo(s*.33,-s*.02);ctx.lineTo(s*.42,s*.11);ctx.lineTo(s*.38,s*.21);ctx.lineTo(s*.44,s*.28);ctx.stroke();ctx.strokeStyle=ink;
-  }
-  // Facial features.
-  ctx.fillStyle=muted?'#918778':'#44334F';for(const side of [-1,1]){ctx.beginPath();ctx.ellipse(side*s*.103,-s*.23,s*.040,s*.060,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#FFF';ctx.beginPath();ctx.arc(side*s*.093,-s*.25,s*.012,0,Math.PI*2);ctx.fill();ctx.fillStyle=muted?'#918778':'#44334F';}
-  if(!muted){ctx.fillStyle='rgba(241,112,145,.27)';for(const side of [-1,1]){ctx.beginPath();ctx.ellipse(side*s*.202,-s*.137,s*.047,s*.032,0,0,Math.PI*2);ctx.fill();}}
-  ctx.strokeStyle=ink;ctx.lineWidth=s*.025;ctx.beginPath();ctx.arc(0,-s*.125,s*.042,0.06*Math.PI,.94*Math.PI);ctx.stroke();
-  // Crown, flower crown or sea-shell tiara.
-  ctx.fillStyle=tint(L.crown||'#FFDB9F');ctx.strokeStyle=ink;ctx.lineWidth=line06(s);
-  if(k==='thumb'){
-    ctx.beginPath();ctx.arc(0,-s*.51,s*.155,0,Math.PI*2);ctx.fill();ctx.stroke();
-    for(let j=0;j<5;j++){const a=j*Math.PI*2/5;ctx.fillStyle=tint(j%2?'#FFF2B4':'#FFC1D6');ctx.beginPath();ctx.arc(Math.sin(a)*s*.1,-s*.51+Math.cos(a)*s*.1,s*.07,0,Math.PI*2);ctx.fill();}
-  } else if(k==='mermaid'){
-    ctx.beginPath();ctx.moveTo(-s*.16,-s*.50);ctx.quadraticCurveTo(-s*.16,-s*.65,-s*.05,-s*.57);ctx.quadraticCurveTo(0,-s*.68,s*.05,-s*.57);ctx.quadraticCurveTo(s*.16,-s*.65,s*.16,-s*.5);ctx.closePath();ctx.fill();ctx.stroke();
-    ctx.fillStyle='#FFF9E4';ctx.beginPath();ctx.arc(0,-s*.57,s*.042,0,Math.PI*2);ctx.fill();
-  } else {
-    ctx.beginPath();ctx.moveTo(-s*.18,-s*.49);ctx.lineTo(-s*.18,-s*.59);ctx.lineTo(-s*.08,-s*.55);ctx.lineTo(0,-s*.70);ctx.lineTo(s*.08,-s*.55);ctx.lineTo(s*.18,-s*.60);ctx.lineTo(s*.18,-s*.49);ctx.closePath();ctx.fill();ctx.stroke();
-    ctx.fillStyle=tint('#FFFFFF');ctx.beginPath();ctx.arc(0,-s*.56,s*.032,0,Math.PI*2);ctx.fill();
-  }
-  // Hand-held signature props and finishing motifs.
-  if(k==='snowprince'){
-    ctx.fillStyle=muted?'#BFB3A7':'#E94C5D';ctx.beginPath();ctx.arc(s*.39,s*.08,s*.088,0,Math.PI*2);ctx.fill();ctx.stroke();
-    ctx.strokeStyle=tint('#4B9D65');ctx.beginPath();ctx.moveTo(s*.39,s*.005);ctx.lineTo(s*.43,-s*.04);ctx.stroke();
-  } else if(k==='cinderella'){
-    ctx.strokeStyle=tint('#E5AB48');ctx.lineWidth=s*.024;ctx.beginPath();ctx.moveTo(s*.33,s*.10);ctx.lineTo(s*.50,-s*.27);ctx.stroke();
-    ctx.fillStyle=sparkle;ctx.beginPath();ctx.moveTo(s*.47,-s*.31);ctx.lineTo(s*.55,-s*.37);ctx.lineTo(s*.60,-s*.24);ctx.lineTo(s*.44,-s*.24);ctx.closePath();ctx.fill();ctx.stroke();
-  } else if(k==='mermaid'){
-    ctx.fillStyle=sparkle;ctx.beginPath();ctx.arc(s*.38,s*.11,s*.07,0,Math.PI*2);ctx.fill();ctx.stroke();
-  } else if(k==='briar'){
-    for(const side of [-1,1]){ctx.fillStyle=tint('#B74887');ctx.beginPath();ctx.arc(side*s*.35,-s*.25,s*.095,0,Math.PI*2);ctx.fill();ctx.stroke();}
-  } else if(k==='thumb'){
-    ctx.fillStyle=tint('#F9E9AB');ctx.beginPath();ctx.arc(s*.38,-s*.09,s*.09,0,Math.PI*2);ctx.fill();ctx.stroke();
-  } else if(k==='rapunzel'){
-    ctx.fillStyle=tint('#FFF7D4');ctx.beginPath();ctx.arc(-s*.39,-s*.08,s*.060,0,Math.PI*2);ctx.fill();
-  }
-  if(OF){ctx.save();ctx.lineWidth=olw;if(OF.neck)drawOutfit(ctx,L,s,t,'neck',OF.neck);else if(OF.back==='cape')drawOutfit(ctx,L,s,t,'neck','cape_front');if(OF.face)drawOutfit(ctx,L,s,t,'face',OF.face);if(OF.head)drawOutfit(ctx,L,s,t,'head',OF.head);ctx.restore();}
-  if(!muted&&!o.still){ctx.fillStyle='rgba(255,255,255,.9)';for(let i=0;i<2;i++){const xx=Math.sin(t*1.5+i*2.4)*s*.43,yy=Math.cos(t*1.1+i*2.9)*s*.34;ctx.beginPath();ctx.arc(xx,yy,s*.025,0,Math.PI*2);ctx.fill();}}
-  ctx.restore();
-}
+// 동화 왕실 시리즈 리디자인 · 말랑 기준 그림체
+function drawRoyal08(g,L,x,y,s,t,o={}){
+ const k=L.variant,dim=L.color==='#CDBFAF',mood=L.mood90,ink=dim?'#A99E93':'#574354',eyeC=dim?'#918778':'#3E2F48',skin='#FFEADB',cream='#FFF4E0',gold='#FFD46F',gd='#D99A3A',
+  T=o.still?0:t,wave=Math.sin(T*3.1),blink=!o.still&&(T+(o.seed||0)*.03)%3.7>3.55,C=c=>dim?'#C9BEB0':c,LW=line06(s)*100/s,OF=(o.noOutfit||dim)?null:L.outfit,hat=!!(OF&&OF.head&&!/pin$/.test(OF.head)),IN=LW*.7;
+ const pc=drawRoyal08.pc||(drawRoyal08.pc=new Map()),path=d=>{let p=pc.get(d);if(!p)pc.set(d,p=new Path2D(d));return p};
+ const S=(p,c,w=LW,e=ink)=>{if(c){g.fillStyle=C(c);g.fill(p)}if(w){g.lineWidth=w;g.strokeStyle=dim?ink:e;g.stroke(p)}},
+  P=(d,...a)=>S(path(d),...a),E=(a,b,r,h,c,w,e,z=0)=>{const p=new Path2D;p.ellipse(a,b,r,h,z,0,7);S(p,c,w,e)},
+  both=f=>{g.save();f(1);g.scale(-1,1);f(-1);g.restore()},at=(a,b,z,q,f)=>{g.save();g.translate(a,b);g.rotate(z);g.scale(q,q);f();g.restore()};
+ const star=(a,b,r,c=gold,w=1.8)=>at(a,b,0,r/10,()=>P('M0 -11Q2 -2.4 10 0Q2 2.4 0 11Q-2 2.4 -10 0Q-2 -2.4 0 -11Z',c,w*10/r)),
+  hand=(a,b,c=skin,r=6.6)=>E(a,b,r,r,c),foot=c=>both(()=>P('M4 34H17Q19 43 11 43.5Q3 43.5 4 34Z',c)),
+  glow=(a,b,r,c)=>{if(dim)return;const q=g.createRadialGradient(a,b,r*.25,a,b,r);q.addColorStop(0,c+'BB');q.addColorStop(1,c+'00');E(a,b,r,r,q,0)},
+  leaf=(a,b,z,q,c)=>at(a,b,z,q,()=>{P('M0 8Q-10 -1 0 -13Q10 -1 0 8Z',c,2.3/q);P('M0 5V-5',null,1.3/q)}),
+  rose=(a,b,r,c,c2)=>at(a,b,0,r/10,()=>{E(0,0,10,9.6,c,LW*10/r);P('M-5.6 -1Q-3 -7 2.6 -5Q7 -2 4 2.6Q0 6 -3 2.4Q-3 -1.6 1 -1.4',null,IN*10/r,c2)}),
+  head=()=>E(0,-19,29.6,26.6,skin);
+ const face=(Y=-17.5,m={})=>{const X=11;
+  if(!dim)both(()=>E(X+8.6,Y+9.2,4.9,3.3,'rgba(241,112,145,.34)',0));
+  if(mood==='happy')both(()=>P(`M${X-4.2} ${Y+1.5}Q${X} ${Y-5.5} ${X+4.2} ${Y+1.5}`,null,2.5,eyeC));
+  else if(blink)both(()=>P(`M${X-4.4} ${Y-.5}Q${X} ${Y+4.6} ${X+4.4} ${Y-.5}`,null,2.5,eyeC));
+  else{for(const v of [-1,1]){E(v*X,Y,4,6,eyeC,0);E(v*X-1.1,Y-2.2,1.45,1.6,'#fff',0)}
+   if(m.lash)both(()=>P(`M${X+2.6} ${Y-4.4}Q${X+5} ${Y-5} ${X+6.2} ${Y-7.6}M${X+3.8} ${Y-1.6}Q${X+6.4} ${Y-1.8} ${X+7.8} ${Y-3.8}`,null,1.7,eyeC));
+   if(m.sleepy)both(()=>{E(X,Y,4,6,eyeC,0);P(`M${X-6} ${Y-8}H${X+6}V${Y-1.2}Q${X} ${Y-4.6} ${X-6} ${Y-2.8}Z`,skin,0);P(`M${X-4.8} ${Y-2.6}Q${X} ${Y-4.6} ${X+5.6} ${Y-.4}`,null,2.3,eyeC);});if(m.sleepy)for(const v of [-1,1])E(v*X-1,Y+.4,1.3,1.4,'#fff',0)}
+  if(m.chic&&!blink&&!mood){both(()=>{P(`M${X-4.4} ${Y-5.2}Q${X} ${Y-8.4} ${X+4.4} ${Y-4.6}L${X+7.4} ${Y-6.8}`,null,2.4,eyeC);P(`M${X+4.2} ${Y-1.8}L${X+7.4} ${Y-3.4}`,null,1.6,eyeC);P(`M${X-3.4} ${Y-12.4}Q${X+1} ${Y-14.4} ${X+5.6} ${Y-11.4}`,null,1.7,'#5B4580')});}
+  const my=Y+9.4;if(mood==='shock')E(0,my+2,2.3,2.8,eyeC,0);else if(mood==='sad')P(`M-3.6 ${my+3}Q0 ${my-1} 3.6 ${my+3}`,null,2.4);
+  else if(m.chic)P(`M-3 ${my+1.2}Q.8 ${my+4} 4 ${my}`,null,2.3);else if(m.smirk)P(`M-3.6 ${my+1.6}Q1.4 ${my+4.6} 4.8 ${my-.6}`,null,2.4);else if(m.sing)P(`M-4 ${my-.6}H4Q3.4 ${my+5.6} 0 ${my+5.6}Q-3.4 ${my+5.6} -4 ${my-.6}Z`,'#E9687C',1.9);else P(`M-4 ${my}Q0 ${my+5.4} 4 ${my}`,null,2.5)};
+ const puff=c=>both(()=>E(18.5,7,8.6,7.6,c));
+ g.save();g.translate(x,y);if(o.flip)g.scale(-1,1);if(o.alpha!=null)g.globalAlpha*=o.alpha;g.scale(s/100,s/100);
+ if(!o.noShadow){g.fillStyle='rgba(50,40,60,.15)';g.beginPath();g.ellipse(0,44,35,6.6,0,0,7);g.fill()}
+ g.translate(0,-2.2*wave);g.lineJoin=g.lineCap='round';
+ const wear=q=>{if(!OF)return;for(const w of q){const v=w==='neck'&&!OF.neck&&OF.back==='cape'?'cape_front':OF[w];if(!v)continue;g.save();g.scale(100/s,100/s);g.lineWidth=line06(s)*1.18;drawOutfit(g,L,s,t,w,v);g.restore()}};
+ wear(['back']);
+ if(k==='cinderella'){ // 자정의 불꽃 무도회
+  const h='#B65C43',d='#F4695A';
+  both(()=>P('M5 36H16Q19 43.6 11 43.8Q4 43.6 5 36Z','#D6F1FF'));
+  P('M-15 0Q0 -5 15 0Q22 13 38 31Q33 39 25.5 35.5Q21 43 12.5 38.5Q7 45 0 40Q-7 45 -12.5 38.5Q-21 43 -25.5 35.5Q-33 39 -38 31Q-22 13 -15 0Z',d);
+  P('M-7 10H7L15 38.4Q7 44.6 0 40Q-7 44.6 -15 38.4Z','#FFC86B',0);P('M-7 10L-14.6 38M7 10L14.6 38',null,IN,'#C8433A');
+  at(0,31,0,.5,()=>P('M1 -15Q0 -9 6 -5C13 5 5 10 -1 9C-10 9 -11 0 -6 -6L-4.6 -2Q-6 -10 1 -15Z','#F2604F',0));
+  P('M-12 10.5Q0 15 12 10.5',null,4.2,gold);puff('#FF8A6C');
+  // 올림머리: 뒤로 틀어 올린 불꽃 모양
+  if(!hat)P('M-13 -40Q-20 -57 -7 -61Q-8 -70 4 -76Q3 -69 10 -67Q21 -62 16 -40Z',h);if(!hat)P('M-4 -51Q-5 -58 3 -62M8 -51Q11 -56 8.6 -60',null,IN,'#8A3F2E');
+  head();P('M-30.5 -15C-38 -54 38 -54 30.5 -15Q29 -11 26.5 -13Q25 -28 12 -34.5Q-6 -24 -25 -22Q-26 -15 -28 -12.4Q-30 -12 -30.5 -15Z',h);
+  P('M-26 -14Q-31 -6 -26.5 0Q-22.5 -5 -25 -13Z',h,IN*1.15);P('M26 -14Q31 -6 26.5 0Q22.5 -5 25 -13Z',h,IN*1.15);
+  if(!hat){P('M-17 -41Q0 -48 17 -41L18 -51L9.5 -48L0 -57L-9.5 -48L-18 -51Z',gold);P('M0 -52.5L3.2 -48L0 -43.6L-3.2 -48Z','#F2604F',IN)}
+  face(-16.5,{lash:1});both(()=>{P('M27.5 2.4V4.6',null,1.6);E(27.5,6.6,2.3,2.7,'#D6F1FF',1.6)});
+  // 유리구두
+  at(0,22+wave,-.04,1,()=>{P('M-17 -9.6Q-10 -13 -6.4 -7.6Q-1 .6 8 1Q18.6 1.6 18.6 7.6Q18.4 10 15 10H2Q-5.4 9 -10.2 2.2L-11.4 10.6H-15.6Q-14.6 0 -17 -9.6Z','#D9F3FF');P('M-9 -5.6Q-3.4 3.6 6 4.6',null,2,'#fff');P('M-13.6 -4.6Q-12.8 1 -13.4 6',null,1.5,'#A9D8EE');star(-21,-15,5.6,'#FFF3B8',1.6)});
+  hand(-20,24,'#FFF9F0');hand(21,29,'#FFF9F0');
+ }else if(k==='mermaid'){ // 진주빛 바다의 노래
+  const h='#7CD9E6',h2='#3FA9BD',d='#35B3AE';
+  // 뒷머리 물결
+  P('M-24 -36Q-42 -28 -36 -14Q-46 -4 -37 7Q-45 18 -34 27Q-22 34 -14 24L14 24Q22 34 34 27Q45 18 37 7Q46 -4 36 -14Q42 -28 24 -36Z',h);
+  both(()=>P('M31.5 -8Q36 0 31 8Q35 15 30 21',null,IN,h2));
+  // 꼬리
+  P('M-15 10Q-22 30 -8 38Q6 45 24 40Q33 36 34 27Q26 31 16 27Q14 18 15 10Z',d);
+  P('M31 31Q24 18 34 9Q37 15 42 15.6Q49 10 53 15Q53 27 36 32Z','#74DCCB');P('M35 26Q36 19 37.6 16M38.6 27Q43 22 46.4 19.6',null,IN,'#2B8E8D');
+  for(const [a,b] of [[-7,27],[2,29],[-3,34.4],[7,35.4],[16,35]])P(`M${a-3.6} ${b}Q${a} ${b+4.6} ${a+3.6} ${b}`,null,IN,'#1F8587');
+  P('M-15 0Q0 -5 15 0L16.6 13Q0 20 -16.6 13Z',skin);P('M-15.6 8Q-15 1 -8 2Q-1.6 2 0 6.6Q1.6 2 8 2Q15 1 15.6 8Q9 14 0 11.4Q-9 14 -15.6 8Z','#C9A4EE',IN*1.2);
+  P('M-17.4 14Q0 22.4 17.4 14',null,4,'#FFF6E0');
+  head();both(()=>{P('M27 -20Q38 -30 44 -24Q41 -20 44 -16Q38 -9 28 -11Z','#74DCCB');P('M32 -17.6L39 -20.6M32 -14.6L39 -14.6',null,IN,'#2B8E8D')});
+  P('M-30.5 -13C-38 -54 38 -54 30.5 -13Q28 -9 26 -12Q26 -25 15 -30Q9 -24 1 -31Q-5 -23 -14 -28.6Q-25 -24 -26 -12Q-28 -9 -30.5 -13Z',h);
+  // 조개 왕관
+  if(!hat){P('M-17 -41Q-23 -55 -11 -56Q-8 -65 0 -65Q8 -65 11 -56Q23 -55 17 -41Q0 -47 -17 -41Z','#FFC4D2');P('M-6 -44.6L-9.6 -54M0 -45V-58M6 -44.6L9.6 -54',null,IN,'#E08BA4');E(0,-43.6,4.8,4.8,'#fff',LW*.85);both(()=>E(11,-41.6,3.2,3.2,'#fff',IN))}
+  face(-16.5,{sing:1});
+  // 진주 조개
+  at(0,25+wave,0,1,()=>{P('M-14 -1Q-16 -14 -7 -14.6Q0 -20 7 -14.6Q16 -14 14 -1Z','#FFB3C6');P('M-5 -4L-7 -11M5 -4L7 -11',null,IN,'#E08BA4');E(0,-3.4,6,6,'#FFFDF4',LW*.85);E(-2,-5.4,1.6,1.4,'#fff',0);P('M-15 -.6Q0 5.6 15 -.6Q13 10.6 0 11Q-13 10.6 -15 -.6Z','#FFC4D2')});
+  hand(-17.5,27);hand(17.5,27);
+ }else if(k==='thumb'){ // 꽃잎 왕국의 작은 여왕
+  const h='#B97A4C',pk='#F7A8C6',pk2='#FFCBDD';
+  foot('#7FCB70');
+  // 튤립 치마
+  P('M-14 2Q-34 14 -33 34Q-24 41 -14 34Q0 46 14 34Q24 41 33 34Q34 14 14 2Z',pk2);
+  P('M0 3Q-18 18 -13 37Q0 47 13 37Q18 18 0 3Z',pk);P('M0 20V37M-22 20Q-26 27 -25 33M22 20Q26 27 25 33',null,IN,'#D9769C');
+  P('M-14 -1Q0 -5 14 -1L15 9Q0 14 -15 9Z','#8ED47C');both(()=>leaf(19,8,2.05,1.05,'#8ED47C'));
+  // 양갈래 땋은 머리
+  at(0,0,0,1,()=>{g.scale(-1,1);E(31,1,7.6,7.4,h);E(33,13,6.6,6.6,h);P('M28 19.6L33 18L38 20.4L36.4 27Q32.6 29.4 29 26.6Z',h);P('M28.4 18.6H37.6',null,3.6,'#FFD46F')});
+  head();P('M-30.5 -10C-39 -55 39 -55 30.5 -10Q28 -6 25.6 -10Q27 -22 18 -30Q0 -24 -18 -30Q-27 -22 -25.6 -10Q-28 -6 -30.5 -10Z',h);
+  // 거꾸로 쓴 꽃 모자
+  if(!hat){P('M-4 -60Q-6 -69 3 -73',null,6.2);P('M-4 -60Q-6 -69 3 -73',null,2.6,'#7FCB70');
+  P('M0 -62Q-27 -60 -32 -36Q-25 -30 -18 -36Q-10 -28 0 -35.4Q10 -28 18 -36Q25 -30 32 -36Q27 -60 0 -62Z',pk);P('M-18 -37Q-17 -48 -8 -56M18 -37Q17 -48 8 -56M0 -37V-54',null,IN,'#D9769C');
+  P('M-12 -57Q0 -52 12 -57Q8 -65 0 -65Q-8 -65 -12 -57Z','#8ED47C')}
+  face(-15.5);
+  // 무지개 꽃
+  P('M27 39L39 0',null,6.2);P('M27 39L39 0',null,2.8,'#6FBE62');leaf(38,27,1.2,.6,'#8ED47C');
+  at(42,-6+wave*.5,.1,.96,()=>{['#FF7F6E','#FFC94D','#7BD06A','#62BDF2','#A98BEA'].forEach((c,i)=>at(0,0,i*1.2566,1,()=>E(0,-8.8,6.8,7.8,c,LW*.9)));E(0,0,5.6,5.6,'#FFF7DC',LW*.85)});
+  hand(32.6,19);hand(-25,17);
+ }else if(k==='rapunzel'){ // 황금빛 탑의 수호자
+  const h='#FFD255',h2='#D9962E',d='#FFF3D6';
+  // 해님 후광
+  {let q='';const n=26;for(let i=0;i<=n;i++){const a=-Math.PI-.18+i*(Math.PI+.36)/n,R=i%2?47:40;q+=(i?'L':'M')+(Math.cos(a)*R).toFixed(1)+' '+(-20+Math.sin(a)*R).toFixed(1)}P(q+'Z','#FFB95C')}E(0,-21,36.6,35.6,'#FFEFB8',IN,gd);
+  // 뒷머리
+  P('M-26 -34Q-40 -12 -34 14Q-30 24 -20 20L20 20Q30 24 34 14Q40 -12 26 -34Z',h);
+  foot('#E8A44A');P('M-16 0Q0 -5 16 0L32 34Q0 48 -32 34Z',d);
+  P('M-9.6 1L-15.6 39.4Q0 42.6 15.6 39.4L9.6 1Q0 4 -9.6 1Z','#FFB65E',0);P('M-9.6 1L-15.4 39.6M9.6 1L15.4 39.6',null,IN,h2);P('M-29.4 28.6Q0 42 29.4 28.6',null,2,'#FFCF7A');
+  head();P('M-30.5 -10C-39 -55 39 -55 30.5 -10Q28 -6 26 -10Q26 -25 1 -35Q-26 -25 -26 -10Q-28 -6 -30.5 -10Z',h);P('M-15 -41Q-23 -33 -25 -22M15 -41Q23 -33 25 -22',null,IN,h2);
+  // 해님 머리띠
+  if(!hat){P('M-10.6 -38.6Q0 -44 10.6 -38.6L9 -47L4.6 -45L0 -52L-4.6 -45L-9 -47Z','#FF9B57');E(0,-43,2.6,2.6,'#FFF3C2',0)}
+  face(-15.5);
+  // 온몸을 감는 땋은 머리
+  const B=[[33,-3,8.4,.35],[37.5,8,8.6,.1],[37,20,8.8,-.25],[31,31,9,-.8],[19.5,38,9,-1.25],[6,41,9,-1.5],[-8,41,8.8,-1.65],[-21,38,8.4,-1.95],[-32,31,7.8,-2.35]];
+  for(const [a,b,r,z] of B)at(a,b,z,1,()=>{P(`M${-r} -4Q${-r} -8.4 0 -6.6Q${r} -8.4 ${r} -4Q${r} 6 0 9.6Q${-r} 6 ${-r} -4Z`,h);P('M0 -5.6V6.4',null,1.5,h2)});
+  at(-39,23,-.7,1,()=>{P('M-4.6 5Q-9 -5 0 -12Q9 -5 4.6 5Z',h);P('M0 5.6L-10.4 1V11Z','#FF8A6C',LW*.85);P('M0 5.6L10.4 1V11Z','#FF8A6C',LW*.85);E(0,5.6,3.2,3.2,'#FF8A6C',LW*.8)});
+  for(const [a,b,c] of [[37.4,14,'#FFFFFF'],[13,39,'#FFB3C6'],[-15,40,'#FFFFFF']])at(a,b,0,1,()=>{for(let j=0;j<5;j++)at(0,0,j*1.257,1,()=>E(0,-3.7,2.7,3.2,c,1.4));E(0,0,2,2,'#FF9B57',0)});
+  hand(-25,15);hand(27,12);
+ }else if(k==='snowprince'){ // 독사과를 든 엉뚱한 왕자
+  const h='#344A78',d='#4C8BD6';
+  P('M-15 0Q-34 14 -38 37Q-29 43 -20 38L20 38Q29 43 38 37Q34 14 15 0Z','#F4F8FF');P('M-31 28L-27 39M31 28L27 39',null,IN,'#A9BEDC');
+  both(()=>P('M4 32H16.6V37Q19.6 43.8 11 43.8Q3.4 43.8 4 37Z','#5A4668'));
+  P('M-16 0Q0 -5 16 0L22 33Q0 41 -22 33Z',d);P('M-6 0L6 0L8.6 36.6Q0 38 -8.6 36.6Z','#FFF9EC',IN*1.1);for(const b of [13,21,29])E(0,b,2.2,2.2,gold,1.4);
+  both(()=>{P('M13 1Q22 -1 25 6Q21 10 14.6 8.4Z',gold);P('M17 8.8V11.6M21 8.6V11',null,1.7,gd)});
+  P('M-17 1Q0 13 17 1Q15 -6 0 -6Q-15 -6 -17 1Z','#fff');for(const [a,b] of [[-9,2.4],[0,5],[9,2.4]])P(`M${a} ${b-1.6}V${b+1.4}`,null,1.8);
+  head();
+  P('M-30.4 -12Q-37 -30 -27 -40Q-30 -47 -34 -49Q-22 -51 -16 -47Q-13 -55 -21 -60Q-5 -60 1 -50Q7 -57 16 -56Q12 -51 15 -47.6Q26 -46 31 -36Q35 -25 30.4 -12Q28 -8.6 26.4 -12Q27 -22 21 -30Q14 -26 5 -27.6Q-6 -22.6 -15 -26Q-20 -23 -24.6 -23Q-26.6 -18 -26.4 -12Q-28 -8.6 -30.4 -12Z',h);
+  if(!hat)at(15,-49,.3,1,()=>{P('M-11 5Q0 8.6 11 5L12.6 -8L5.4 -3.4L0 -11.6L-5.4 -3.4L-12.6 -8Z',gold);E(0,1,2.6,2.6,'#EE5A6C',1.4)});
+  
+  face(-15.5);
+  // 손거울
+  P('M-31 18L-33 32',null,7);P('M-31 18L-33 32',null,3.4,gold);at(-29.6,6+wave*.4,-.12,1,()=>{E(0,0,10.4,12.4,gold);E(0,0,6.8,8.8,'#CDEBFF',IN);P('M-3 1L2.6 -5M-1 5L4 0',null,1.7,'#fff')});hand(-32,23);
+  // 독사과
+  at(31.6,8+wave,.1,1,()=>{P('M0 -8.4Q-13 -14.6 -13.4 -1Q-12.6 11.6 -4.4 12.4Q0 10.6 4.4 12.4Q12.6 11.6 13.4 -1Q13 -14.6 0 -8.4Z','#F05468');P('M-13 -4.6Q-12 -14 0 -8.4Q12 -14 13 -4.6Q13 1.6 9.6 1.4Q7.4 .8 7.2 -2Q5.4 -4 3.6 -1.4Q3.6 5.6 .4 5.4Q-2.6 5 -2.6 -1Q-4.6 -4 -6.6 -1.4Q-7 3 -9.6 2.4Q-13 1.4 -13 -4.6Z','#A77BE8',IN);P('M0 -8.4Q0 -14 3 -16.4',null,2.6);leaf(7.6,-14.6,1.2,.55,'#8ED47C');E(-8,-6.4,1.7,2.2,'#fff',0)});
+  hand(30,22);
+ }else if(k==='briar'){ // 잠든 장미 정원의 주인 · 예쁘고 도도하게
+  const h='#5B4580',h2='#8C74B8',d='#8E57B4',dk='#5E3A82',v='#6C9A66',rs='#E8588F',r2='#B02E68';
+  // 한쪽으로만 감아 오르는 가시 장미
+  P('M17 41Q39 42 39 25Q39 12 46 2',null,6.4);P('M17 41Q39 42 39 25Q39 12 46 2',null,3,v);P('M39 27L44.6 29.6M39.6 17L34 13.6',null,2.6);
+  // 길고 곧은 뒷머리
+  P('M-18 -34Q-33 -20 -31 4Q-29 22 -33 36Q-25 37 -20 31Q-18 36 -13 38L13 38Q18 36 20 31Q25 37 33 36Q29 22 31 4Q33 -20 18 -34Z',h);
+  both(()=>P('M26.4 2Q24.8 18 26.6 29',null,IN,h2));
+  both(()=>P('M4 36H14.6Q18 43.6 10.6 43.8Q4 43.6 4 36Z',dk));
+  // 허리가 들어간 장미 드레스
+  P('M-13 1Q0 -3 13 1Q14 9 10 15Q15 26 28 36Q21 41.6 14 38.4Q7.6 44.4 0 39.6Q-7.6 44.4 -14 38.4Q-21 41.6 -28 36Q-15 26 -10 15Q-14 9 -13 1Z',d);
+  P('M-10 15Q0 19 10 15Q13.6 25 13.4 37.4Q7 42.6 0 38.4Q-7 42.6 -13.4 37.4Q-13.6 25 -10 15Z',dk,0);P('M0 21V35M-6.6 21Q-8.4 28 -8 34.6M6.6 21Q8.4 28 8 34.6',null,IN*.8,'#A97FD0');
+  P('M-10.4 14.6Q0 18.8 10.4 14.6',null,3.6,'#F0A8C6');
+  both(()=>P('M8 1.4Q18 -2 21 5Q16 10.4 9.4 8Z','#C79BE2'));
+  // 얼굴과 옆으로 넘긴 앞머리
+  head();
+  P('M-30.5 -8C-39 -55 39 -55 30.5 -8Q29 -3 26 -7Q27 -20 21 -30Q12 -26 -3 -37Q-10 -25 -25.6 -19Q-26.6 -13 -26 -7Q-29 -3 -30.5 -8Z',h);
+  P('M-20 -32Q-14 -38 -7 -39',null,2.4,h2);
+  // 얇은 가시 왕관 + 큰 장미 하나
+  if(!hat){P('M-15 -43.6Q0 -50.4 14 -44.4L15.6 -53L8.6 -50.4L3 -60L-3 -51.6L-10.4 -57.6Z','#F3B6D2');E(1.4,-50.8,2.4,2.4,rs,1.3);
+  leaf(29,-31,1.9,.72,'#7DB56F');leaf(16,-45.4,.1,.6,'#7DB56F');rose(22.6,-37.6,9.2,rs,r2)}
+  face(-15.5,{chic:1});
+  // 손에 든 장미 한 송이
+  P('M-24 25L-30.4 3',null,5.8);P('M-24 25L-30.4 3',null,2.6,v);rose(-32,-1+wave*.5,7.6,rs,r2);hand(-25.4,18);
+  hand(18.4,16.6);rose(46.6,-1+wave,5.8,'#C97BD8','#8A459C');
+ }
+ wear(['neck','face','head']);
+ if(!dim&&!o.still){g.fillStyle='rgba(255,255,255,.9)';for(let i=0;i<2;i++){g.beginPath();g.arc(Math.sin(t*1.5+i*2.4)*43,Math.cos(t*1.1+i*2.9)*34,2.3,0,7);g.fill()}}
+ g.restore()}
 
 // v9.21 동료 의상 그림: look.outfit = { head, face, neck, back }
 // 모자를 쓰면 원래 머리 장식(불꽃·잎 등)은 숨긴다. 등(back)은 몸 뒤, 나머지는 몸 앞에 그린다.
@@ -7134,7 +7190,7 @@ const OUTFIT_RG = {
   moonkk: { face: [0.02, 0.72], ex: 0.11, neck: [0.02, 0.6], back: [0.03, 0.82], pin: [-0.27, -0.3, 0.85], veil: [-0.5, 0.27] },
   moon06: { face: [-0.2, 0.7], ex: 0.11, neck: [-0.13, 0.66], back: [0.0, 0.82], pin: [-0.25, -0.4, 0.85], veil: [-0.52, 0.27] },
   night86: { face: [-0.05, 0.72], ex: 0.12, neck: [-0.06, 0.6], back: [0.03, 0.82], pin: [-0.25, -0.33, 0.85], veil: [-0.47, 0.27] },
-  royal:     { face: [-0.23, 0.68], ex: 0.103, neck: [-0.14, 0.7], back: [-0.01, 0.82], pin: [-0.25, -0.45, 0.85], veil: [-0.6, 0.27] },
+  royal:     { face: [-0.165, 0.7], ex: 0.11, neck: [-0.115, 0.66], back: [0.0, 0.82], pin: [-0.25, -0.4, 0.85], veil: [-0.52, 0.27] },
   snowfairy: { face: [-0.2, 0.68], ex: 0.102, neck: [-0.133, 0.6], back: [-0.01, 0.82], pin: [-0.25, -0.43, 0.85], veil: [-0.57, 0.27] },
   friend: { face: [-0.2, 0.68], ex: 0.102, neck: [-0.133, 0.6], back: [-0.01, 0.82], pin: [-0.25, -0.43, 0.85], veil: [-0.57, 0.27] },
 };
@@ -7858,7 +7914,7 @@ function drawCreature(ctx, look, x, y, size, t = 0, o = {}) {
   const L = look;
   if(L.body==='snowfairy') {drawSnowFairy(ctx,L,x,y,size,t,o);return;}
   if(L.body==='friend') {drawFriend(ctx,L,x,y,size,t,o);return;}
-  if(L.body==='royal') {drawRoyal(ctx,L,x,y,size,t,o);return;}
+  if(L.body==='royal') {drawRoyal08(ctx,L,x,y,size,t,o);return;}
   if (L.art) {
     const img = getArt(L.art);
     if (img) {
@@ -20990,7 +21046,7 @@ const EVENTS = [
   },
   // ── 시즌 이벤트 (cat: 'season') : 한 번 클리어해 보상을 받고 끝나는 이벤트 ──
   {
-    id: 'snow_sneak', cat: 'season', title: '백설왕자의 잠입 대작전', season: '겨울 눈꽃 시즌', theme: 'snow', open: true,
+    id: 'snow_sneak', cat: 'season', title: '백설왕자의 잠입 대작전', season: '동화 왕실 시즌 · 1월 16일 ~ 31일', theme: 'snow', open: true,
     tagline: '거울 병정의 눈을 피해 수빙이를 구하라. 미로 탐험 잠입 퍼즐',
     heroes: ['prince', 'subingi'], banner: ['prince', 'subingi', 'mirabel'], art: 'sneak',
     total: SD.SNEAK_LEVELS.length * 3,
@@ -21007,7 +21063,7 @@ const EVENTS = [
     },
   },
   {
-    id: 'snow_sneak2', cat: 'season', title: '백설왕자의 잠입 대작전 2', season: '시즌 2 · 말랑랜드 크리스마스', theme: 'night', open: true, unlockAfter: { event: 'snow_sneak', stage: '4-3', text: '백설왕자의 잠입 대작전 1을 끝까지 클리어하면 열려요' },
+    id: 'snow_sneak2', cat: 'season', title: '백설왕자의 잠입 대작전 2', season: '동화 왕실 시즌 · 1월 16일 ~ 31일', theme: 'night', open: true, unlockAfter: { event: 'snow_sneak', stage: '4-3', text: '백설왕자의 잠입 대작전 1을 끝까지 클리어하면 열려요' },
     tagline: '크리스마스 축제에서 사라진 오르골 심장! 수빙이와 함께 하는 놀이동산 잠입 퍼즐 5장',
     heroes: ['prince', 'subingi'], banner: ['prince', 'subingi', 'popo'], art: 'sneak2',
     total: SD2.SNEAK_LEVELS.length * 3,
@@ -22463,7 +22519,7 @@ function makeBackupDocument(legacy = false) {
   return {
     format: BACKUP_FORMAT, formatVersion: legacy ? 1 : BACKUP_VERSION,
     game: '말랑던전', createdAt: new Date().toISOString(),
-    exportedFrom: 'v9.98.07', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
+    exportedFrom: 'v9.98.10', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
   };
 }
 function validateBackupDocument(doc) {
@@ -22531,6 +22587,8 @@ function backupDownload(legacy = false) {
   setTimeout(()=>URL.revokeObjectURL(url), 5000);
   return doc;
 }
+const GIM_KEY08 = 'mallang_gim_auto_v1';
+function gimAuto08() { try { return localStorage.getItem(GIM_KEY08) !== 'off'; } catch (_) { return true; } }
 function openBackupSettings() {
   openModal((m) => {
     m.classList.add('settings-modal');
@@ -22549,6 +22607,7 @@ function openBackupSettings() {
         <button type="button" class="sound-toggle" id="set-sfx-toggle"></button>
         <button type="button" class="sound-toggle" id="set-fx-toggle"></button>
         <button type="button" class="sound-toggle wide" id="set-skfx-toggle"></button>
+        <button type="button" class="sound-toggle wide" id="set-gim-toggle"></button>
       </div>
       <div class="bgm-setting" aria-label="배경음 선택">
         <div class="bgm-setting-head"><strong>🎵 기본 BGM 고르기</strong><small>자동 저장 · 16초 미리듣기</small></div>
@@ -22639,6 +22698,8 @@ function openBackupSettings() {
     fxT.onclick = () => { try { localStorage.setItem(FX_KEY, impactFxOn() ? 'off' : 'on'); } catch (_) {} sfx('tap'); renderFx(); }; renderFx();
     const skT = m.querySelector('#set-skfx-toggle'); const renderSk = () => { const on = skillFxOn(); skT.innerHTML = '<span>⚡</span><b>액티브·체인 스킬 이펙트</b><em>' + (on ? '켜짐' : '꺼짐') + '</em>'; skT.classList.toggle('off', !on); skT.title = '끄면 스킬 컷인 연출 없이 바로 발동해요'; };
     skT.onclick = () => { try { localStorage.setItem(SKFX_KEY, skillFxOn() ? 'off' : 'on'); } catch (_) {} sfx('tap'); renderSk(); }; renderSk();
+    const gmT = m.querySelector('#set-gim-toggle'); const renderGm = () => { const on = gimAuto08(); gmT.innerHTML = '<span>❓</span><b>기믹 자동 안내</b><em>' + (on ? '켜짐' : '꺼짐') + '</em>'; gmT.classList.toggle('off', !on); gmT.setAttribute('aria-pressed', String(on)); gmT.title = '꺼도 전투 화면의 ❓기믹 버튼으로 볼 수 있어요'; };
+    gmT.onclick = () => { try { localStorage.setItem(GIM_KEY08, gimAuto08() ? 'off' : 'on'); } catch (_) {} sfx('tap'); renderGm(); eventToast(gimAuto08() ? '새 기믹이 나오면 알려 드릴게요!' : '설명은 ❓기믹 버튼으로 볼 수 있어요.'); }; renderGm();
     renderSound();
     m.querySelector('#settings-close').onclick = closeModal;
     const message=m.querySelector('#settings-message');
@@ -22797,6 +22858,7 @@ function renderHub() {
 function eventsModeOpen() { return !!window.__MALLANG_TEST || save.cleared.has(ACTS[0].last); }
 // 5막 이전에 이미 v9 이벤트를 플레이한 기록이 있다면 진행이 막히지 않게 유지.
 function eventUnlockText(ev) {
+  if (season08(ev) && !active08()) return Date.now() < start08 ? '1월 16일에 열려요 · 1월 31일까지' : '이번 시즌이 끝났어요. 별과 보상 기록은 그대로 보관돼요.';
   if (ev.unlockAfter) return ev.unlockAfter.text;
   const i = ACTS.findIndex((a) => a.last === ev.unlockDungeon), dg = getDungeon(ev.unlockDungeon);
   return i >= 0 ? `${i + 1}막 ${ACTS[i].title}의 마지막 던전 「${dg ? dg.name : ''}」을 클리어하면 열려요` : '스토리 모드를 더 진행하면 열려요';
@@ -22804,6 +22866,7 @@ function eventUnlockText(ev) {
 function isEventUnlocked(ev) {
   if (!ev || !ev.open) return false;
   if (window.__MALLANG_TEST) return true;
+  if (season08(ev) && !active08()) return false;
   if (ev.unlockAfter) { const d = save.events[ev.unlockAfter.event]; if (d && d.stars && (d.stars[ev.unlockAfter.stage] || [])[0]) return true; const own = save.events[ev.id]; return !!(own && Object.values(own.stars || {}).some((st) => Array.isArray(st) && st[0])); }
   if (!ev.unlockDungeon || save.cleared.has(ev.unlockDungeon)) return true;
   const data = save.events[ev.id];
@@ -22827,6 +22890,10 @@ const EVENT_CATS = [
   { id: 'season', name: '시즌 이벤트', desc: '한정 시즌 이벤트 · 시즌 미니게임 무대' },
 ];
 const start94=Date.parse('2026-12-22T00:00:00+09:00'),end94=Date.parse('2027-01-16T00:00:00+09:00');
+// v9.98.08 동화 왕실 시즌: 백설왕자 대작전 + 공주 픽업 (2027년 1월 16일 ~ 1월 31일)
+const start08=Date.parse('2027-01-16T00:00:00+09:00'),end08=Date.parse('2027-02-01T00:00:00+09:00');
+const active08=()=>!!window.__MALLANG_TEST||(Date.now()>=start08&&Date.now()<end08);
+const season08=ev=>ev.id==='snow_sneak'||ev.id==='snow_sneak2';
 const active94=()=>!!window.__MALLANG_TEST||(Date.now()>=start94&&Date.now()<end94);
 const reward94=[100,100,100,100,200,200,200,200,240,360];
 function town94(){
@@ -23064,7 +23131,7 @@ function renderEvents() {
   $('#ev-gems').textContent = `✦ ${save.gems.toLocaleString('ko-KR')}`;
   const list = $('#event-list'); list.innerHTML = '';
   for (const cat of EVENT_CATS) {
-    const rk = (e) => !e.open ? 2 : (e.id === 'jelly_merge' || e.id === 'malang_rhythm') ? 1 : 0;   // v9.62 시즌: 눈꽃 시즌 → 합치기·리듬무대 → 준비 중
+    const rk = (e) => !e.open ? 2 : season08(e) && !active08() ? 1.5 : (e.id === 'jelly_merge' || e.id === 'malang_rhythm') ? 1 : 0;   // v9.62 시즌: 눈꽃 시즌 → 합치기·리듬무대 → 준비 중
     const evs = EVENTS.filter((e) => (e.cat || 'season') === cat.id).map((e, i) => [e, i]).sort((a, b) => rk(a[0]) - rk(b[0]) || a[1] - b[1]).map((q) => q[0]);
     if (!evs.length) continue;
     const head = document.createElement('div'); head.className = 'event-cat ' + cat.id;
@@ -23230,7 +23297,7 @@ function storyStarsAward(dg, res, hard) {
   const merged = old.map((v, i) => !!(v || now[i]));
   const newN = merged.filter(Boolean).length - old.filter(Boolean).length;
   if (newN) tab[dg.id] = merged;
-  return { conds, now, old, merged, newN, gems: newN * 15 };
+  return { conds, now, old, merged, newN, gems: newN * 20 };
 }
 const HARD_CACHE = {};
 const raw82=DUNGEONS.map(d=>({...d}));
@@ -24083,11 +24150,11 @@ function lines84(sk){
  friendJeonghwa:'가장 가까운 적에게 9배 피해|주변 8칸 안에 있으면 대신 18배 피해',
  friendInji:'원빈이 · 모든 적에게 3배 피해|공주딸 · 인지를 뺀 동료의 게이지 +4',
  royalBall:'모든 적에게 3배 피해|다음 연결 1회 기본·체인 공격력 +80%|연결 강화는 가장 높은 효과만 적용',
- royalMermaid:'파티 HP 20% 회복|1턴 동안 받는 피해 85% 감소',
+ royalMermaid:'파티 HP 30% 회복|1턴 동안 받는 피해 85% 감소',
  royalThumb:'내 주변부터 무지개 타일 최대 3개 생성|어떤 색과도 연결 · 타일 1개당 HP 6% 회복|무지개만 이으면 풀 속성',
  royalRapunzel:'모든 적에게 4배 피해 · 일반 적 최대 2칸 당기기|당긴 뒤 나와 같은 가로·세로 줄에 4배 추가 피해',
- royalSnowPrince:'현재 HP가 가장 높은 적에게 6배 피해|3턴간 매턴 적 최대 HP의 3%만큼 독 피해|독 피해는 턴당 공격력의 5배까지',
- royalBriar:'일반 적 2턴 수면 · 보스 1턴 수면|다음 연결 1회 기본·체인 공격력 +40%|연결 강화는 가장 높은 효과만 적용',
+ royalSnowPrince:'현재 HP가 가장 높은 적에게 9배 피해|3턴간 매턴 적 최대 HP의 3%만큼 독 피해|독 피해는 턴당 공격력의 5배까지',
+ royalBriar:'일반 적 2턴 수면 · 보스 1턴 수면|다음 연결 1회 기본·체인 공격력 +60%|연결 강화는 가장 높은 효과만 적용',
  phoenixMiracle:'모든 적에게 3.5배 피해|3턴 안에 전멸하면 HP 30%로 부활 (던전당 1회)',
  lavaInferno:'전체 2.2배 피해 후 매번 현재 HP가 가장 높은 적을 2.8배로 4회 공격|모든 적에게 2턴간 매턴 화상 피해 0.9배 (중첩 불가)',
  oceanGrace:'모든 적에게 1.5배 피해|3턴간 매턴 HP 25% 회복 · 2턴간 받는 피해 35% 감소',
@@ -24357,10 +24424,25 @@ function openCharModal(c, fullHint) {
 // ── 동료 뽑기 ──
 function hasPendingSubingi() { return save.cleared.has('moon_pond') && !save.subingiGiftClaimed; }
 let pick93=false,focus93='nm_wolha',sky93='';
-const ids93=['nm_wolha','nm_yeoubi'], pool93=CHARACTERS.filter(c=>!c.eventOnly);
+const PICK08={
+ moon:{ids:['nm_wolha','nm_yeoubi'],title:'달빛 야시장',period:'12월 22일 ~ 1월 15일',on:active94},
+ royal:{ids:['royal_thumb','royal_snowprince'],title:'동화 왕실',period:'1월 16일 ~ 1월 31일',on:active08}};
+let kind08='moon',skyR08='';
+function royalSky08(){
+ const c=document.createElement('canvas');c.width=800;c.height=536;const g=c.getContext('2d');
+ let q=g.createLinearGradient(0,0,0,536);q.addColorStop(0,'#5a4a9c');q.addColorStop(.5,'#b98ad6');q.addColorStop(.8,'#ffc4dc');q.addColorStop(1,'#ffe6d2');g.fillStyle=q;g.fillRect(0,0,800,536);
+ q=g.createRadialGradient(400,250,20,400,250,270);q.addColorStop(0,'#fff6d8cc');q.addColorStop(1,'#fff6d800');g.fillStyle=q;g.fillRect(0,0,800,536);
+ const tower=(x,w,top,roof,col,rc)=>{g.fillStyle=col;g.fillRect(x-w/2,top,w,536-top);g.fillStyle=rc;g.beginPath();g.moveTo(x-w*.72,top+2);g.lineTo(x,top-roof);g.lineTo(x+w*.72,top+2);g.fill();g.strokeStyle='#ffd46f';g.lineWidth=4;g.beginPath();g.moveTo(x,top-roof);g.lineTo(x,top-roof-20);g.stroke();g.fillStyle='#ffd46f';g.beginPath();g.moveTo(x,top-roof-20);g.lineTo(x+17,top-roof-13);g.lineTo(x,top-roof-6);g.fill();g.fillStyle='#ffe9a8';g.beginPath();g.arc(x,top+38,w*.14,Math.PI,0);g.fillRect(x-w*.14,top+38,w*.28,22);g.fill()};
+ tower(282,58,250,72,'#d9b9ea','#a26fc6');tower(518,58,250,72,'#d9b9ea','#a26fc6');tower(340,62,205,84,'#ead0f3','#e58bb2');tower(460,62,205,84,'#ead0f3','#e58bb2');tower(400,86,165,104,'#f7e4f8','#8f63c4');
+ g.fillStyle='#e6cbf0';g.fillRect(250,335,300,201);
+ g.fillStyle='#a7d49a';g.beginPath();g.moveTo(0,440);g.quadraticCurveTo(200,380,400,425);g.quadraticCurveTo(610,380,800,440);g.lineTo(800,536);g.lineTo(0,536);g.fill();
+ for(let i=0;i<46;i++){const x=(i*173)%800,y=(i*97)%300;g.fillStyle='rgba(255,255,255,'+(.35+(i%4)*.16)+')';g.beginPath();g.arc(x,y,1.5+i%3,0,7);g.fill()}
+ for(let i=0;i<30;i++){const x=(i*211+40)%800,y=(i*131+30)%500;g.save();g.translate(x,y);g.rotate(i);g.fillStyle=i%3?'#ffb9d3cc':'#ffffffcc';g.beginPath();g.ellipse(0,0,9,5,0,0,7);g.fill();g.restore()}
+ return 'url('+c.toDataURL('image/jpeg',.86)+')'}
+const pool93=CHARACTERS.filter(c=>!c.eventOnly);
 function groups93(pool,r){
  const all=pool.filter(c=>c.rarity===r);
- if(r<4)return [all];
+ if(r<4||(kind08==='royal'&&r<5))return [all];
  const featured=c=>r===5?c.id===focus93:c.id.startsWith('nm_');
  return [all.filter(featured),all.filter(c=>!featured(c))];
 }
@@ -24372,10 +24454,10 @@ function details93(skill){
  const c=getChar(focus93);
  openModal(m=>{
  delete m.dataset.lock;
- m.innerHTML=skill?'<h2>'+c.name+'</h2><b>'+c.title+'</b><p class="m-sub">★★★★★ · '+ELEMENTS[c.element].name+' 속성</p>':'<h2>달빛 야시장 소환 확률</h2>';
+ m.innerHTML=skill?'<h2>'+c.name+'</h2><b>'+c.title+'</b><p class="m-sub">★★★★★ · '+ELEMENTS[c.element].name+' 속성</p>':'<h2>'+PICK08[kind08].title+' 소환 확률</h2>';
  if(skill){m.append(charCanvas({...c.look,awake:true},112,{scale:.58}));m.insertAdjacentHTML('beforeend',cards84(c))}
  else{
- let h='<div class="rates93"><strong>'+c.name+' 선택 중 · 5성 중 50%</strong><p>기본 1.5% · 4성 이상 확정 시 10% · 5성 확정 시 50%</p><p>별의 소환과 횟수를 공유해요. 4성 이상이 9번 연속 나오지 않으면 다음은 4성 80%, 5성 20%예요. 5성이 49번 연속 나오지 않으면 다음은 5성 100%가 우선해요. 해당 등급 이상을 얻으면 그 횟수가 초기화돼요.</p><p>4성 중 야시장 동료 5명이 합계 50%예요. 보유 여부와 파티 편성은 픽업 확률에 영향을 주지 않아요. 중복은 조각으로 바뀌어요.</p><b>개별 확률 (%)</b><p>기본 / 4성 이상 확정 / 5성 확정 순서예요.<br>소수점 다섯째 자리에서 반올림해요.</p>';
+ let h='<div class="rates93"><strong>'+c.name+' 선택 중 · 5성 중 50%</strong><p>기본 1.5% · 4성 이상 확정 시 10% · 5성 확정 시 50%</p><p>별의 소환과 횟수를 공유해요. 4성 이상이 9번 연속 나오지 않으면 다음은 4성 80%, 5성 20%예요. 5성이 49번 연속 나오지 않으면 다음은 5성 100%가 우선해요. 해당 등급 이상을 얻으면 그 횟수가 초기화돼요.</p><p>'+(kind08==='moon'?'4성 중 야시장 동료 5명이 합계 50%예요. ':'4성은 모두 같은 확률이에요. ')+'보유 여부와 파티 편성은 픽업 확률에 영향을 주지 않아요. 중복은 조각으로 바뀌어요.</p><b>개별 확률 (%)</b><p>기본 / 4성 이상 확정 / 5성 확정 순서예요.<br>소수점 다섯째 자리에서 반올림해요.</p>';
  for(let r of [5,4,3,2]){
  let groups=groups93(pool93,r);
  for(let group of groups){
@@ -24387,27 +24469,28 @@ function details93(skill){
  let a=document.createElement('button');a.className='btn btn-primary';a.textContent='닫기';a.onclick=closeModal;m.append(a)
  })
 }
-let was94=active94();
+let was94=active94()+'/'+active08();
 function sync94(){
- let on=active94();if(was94===on)return;was94=on;
+ let on=active94()+'/'+active08();if(was94===on)return;was94=on;
  if(current==='hub'){town94();mailCheck();plazaInfo.mail=mailUnread()}
  if(current==='events')renderEvents();
  if(current==='gacha'&&!gachaBusy){resetInlineSummon();renderGacha()}
 }
 setInterval(sync94,15000);document.addEventListener('visibilitychange',sync94);
 function render93(){
- let hero=$('#gacha-hero'),info=$('#info93'),nav=$('#tabs93'),scr=$('#scr-gacha'),c=getChar(focus93);
- if(!gachaBusy)hero.after(info);if(!active94()&&!gachaBusy)pick93=false;nav.hidden=gachaBusy||!active94();info.hidden=gachaBusy||!pick93;
+ let hero=$('#gacha-hero'),info=$('#info93'),nav=$('#tabs93'),scr=$('#scr-gacha'),c=getChar(focus93),pk=PICK08[kind08];
+ if(!gachaBusy)hero.after(info);if(!PICK08[kind08].on()&&!gachaBusy)pick93=false;nav.hidden=gachaBusy||!(active94()||active08());info.hidden=gachaBusy||!pick93;
  scr.classList.toggle('pick93',pick93);
  Array.from(nav.children).forEach((b,j)=>{
- b.setAttribute('aria-pressed',String(!!j===pick93));
- b.onclick=()=>{if(gachaBusy||pick93===!!j||!active94())return;pick93=!!j;resetInlineSummon();renderGacha();scr.scrollTop=0}
+ const k=[null,'moon','royal'][j],sel=k?pick93&&kind08===k:!pick93;b.hidden=!!k&&!PICK08[k].on();
+ b.setAttribute('aria-pressed',String(sel));
+ b.onclick=()=>{if(gachaBusy||sel||(k&&!PICK08[k].on()))return;pick93=!!k;if(k&&kind08!==k||k&&!PICK08[k].ids.includes(focus93)){kind08=k;focus93=PICK08[k].ids[0]}resetInlineSummon();renderGacha();scr.scrollTop=0}
  });
  if(gachaBusy||!pick93)return;
- sky93 ||=moon89.sky(2);
- hero.innerHTML='<div class="art93"><div class="headline93">✦　달빛 야시장　✦</div><div class="duo93"></div><div class="tag93">12월 22일 ~ 1월 15일　·　5성 선택 픽업</div></div>';
- hero.firstChild.style.setProperty('--sky93',sky93);
- for(let id of ids93){
+ if(kind08==='moon')sky93 ||=moon89.sky(2);else skyR08 ||=royalSky08();
+ hero.innerHTML='<div class="art93"><div class="headline93">✦　'+pk.title+'　✦</div><div class="duo93"></div><div class="tag93">'+pk.period+'　·　5성 선택 픽업</div></div>';
+ hero.firstChild.style.setProperty('--sky93',kind08==='moon'?sky93:skyR08);
+ for(let id of pk.ids){
  let x=getChar(id),btn=document.createElement('button');btn.setAttribute('aria-pressed',String(id===focus93));
  btn.append(charCanvas({...x.look,awake:true},182,{scale:.61}));
  btn.insertAdjacentHTML('beforeend','<span>'+(id===focus93?'✓ ':'')+x.name+'</span>');
@@ -24727,25 +24810,48 @@ function showMultiSummonReveal(items, cost, count) {
     stage.removeAttribute('role'); stage.tabIndex = -1;
     next.disabled = true; next.textContent = '전체 결과 확인 완료';
     guide.textContent = `신규 ${items.filter(x=>x.fresh).length}명 · 중복 ${items.filter(x=>!x.fresh).length}명`;
-    gachaShardShown = save.shards;
     $('#scr-gacha').classList.add('summary79');below.replaceChildren();stage.replaceChildren();
     const container = document.createElement('div'); container.className = 'ten-final-grid';
     const heading = document.createElement('div'); heading.className = 'ten-final-heading'; heading.textContent = '10회 소환 전체 결과';
     const countInfo = document.createElement('p'); countInfo.className = 'ten-summary-count';
     const fresh=items.filter(a=>a.fresh).length;
-    countInfo.textContent='신규 '+fresh+'명 · 중복 '+(total-fresh)+'명 · 조각 +'+items.reduce((v,a)=>v+(a.fresh?0:GACHA.duplicateShards[a.char.rarity]),0);
+    const gain08=items.reduce((v,a)=>v+(a.fresh?0:GACHA.duplicateShards[a.char.rarity]),0);
+    countInfo.textContent='신규 '+fresh+'명 · 중복 '+(total-fresh)+'명';
     const grid=vel('div','cards79');
     items.forEach((item,j)=>{
       const c=item.char,b=vel('button','card79 s'+c.rarity);
       b.style.animationDelay=(j*.045)+'s';
-      b.append(charCanvas(c.look,55),vel('span',null,'<small>'+'★'.repeat(c.rarity)+'</small><b>'+c.name+'</b><em>'+(item.fresh?'신규 동료':'중복 · 조각 +'+GACHA.duplicateShards[c.rarity])+'</em>'));
+      b.append(charCanvas(c.look,55),vel('span',null,'<small>'+'★'.repeat(c.rarity)+'</small><b>'+c.name+'</b><em>'+(item.fresh?'신규 동료':'중복')+'</em>'));
       if(item.fresh)b.classList.add('fresh79');
       b.onclick=()=>openCharModal(c);grid.append(b);
     });
     container.append(heading,countInfo,grid);
     const done=document.createElement('button');done.className='btn inline-summon-close';done.textContent='결과 닫기';
     done.onclick=()=>{resetInlineSummon();renderGacha();};
-    controls.replaceChildren(done);
+    if(!gain08)controls.replaceChildren(done);
+    else{
+      const turn=document.createElement('button');turn.className='btn btn-primary turn08';turn.textContent='다음 ›';
+      turn.onclick=()=>{
+        if(turn.disabled)return;turn.disabled=true;sfx('sparkle');
+        const quiet=matchMedia('(prefers-reduced-motion:reduce)').matches,cards=[...grid.children];let k=0;
+        items.forEach((item,j)=>{
+          if(item.fresh)return;
+          const b=cards[j],n=GACHA.duplicateShards[item.char.rarity];
+          setTimeout(()=>{
+            if(!b.isConnected)return;
+            b.classList.add('flip08');
+            setTimeout(()=>{if(!b.isConnected)return;clearLive(b);const cs08=getComputedStyle(b),w08=cs08.width,h08=cs08.height;Object.assign(b.style,{boxSizing:'border-box',width:w08,minWidth:w08,height:h08,minHeight:h08});b.replaceChildren(makeShardImage(n));b.setAttribute('aria-label',item.char.name+' 중복 · 조각 '+n+'개');b.classList.add('shard08')},quiet?0:170);
+          },quiet?0:k*70);k++;
+        });
+        setTimeout(()=>{
+          if(!grid.isConnected)return;
+          heading.textContent='조각으로 바뀌었어요!';countInfo.innerHTML=(fresh?'신규 동료 '+fresh+'명 · ':'')+'<b class="sum08">조각 +'+gain08.toLocaleString('ko-KR')+'</b>';
+          gachaShardShown=save.shards;$('#shard-count').textContent='중복 조각 '+save.shards;
+          controls.replaceChildren(done);sfx('clear');
+        },quiet?60:k*70+330);
+      };
+      controls.replaceChildren(turn);
+    }
     below.append(container,controls); $('#scr-gacha').scrollTop=0;
     renderGacha();
   }
@@ -24872,7 +24978,7 @@ function showSummonReveal(results, cost, count) {
 }
 function summon(count) {
     if(!owner99||!current99())return;
-  if(pick93&&!active94()){if(!gachaBusy){resetInlineSummon();renderGacha();eventToast('픽업 기간이 끝났어요.')}return}
+  if(pick93&&!PICK08[kind08].on()){if(!gachaBusy){resetInlineSummon();renderGacha();eventToast('픽업 기간이 끝났어요.')}return}
   const poolBySummon = CHARACTERS.filter((c) => !c.eventOnly);
   const cost = count === 10 ? GACHA.tenCost : GACHA.singleCost;
   if (gachaBusy || save.gems < cost) return;
@@ -25080,7 +25186,7 @@ function startBattle(dungeonId, custom) {
   const dg = custom || getDungeon(dungeonId);
   rng = createRng((Date.now() ^ 0x5f3759df) >>> 0);
   battle = new Battle({ dungeon: dg, partyIds: save.party, levels: save.levels, rng, wait, bonus: startBattleBonus(), mods: krBattleMods(), hooks: {
-      gimIntro: (b) => new Promise((res) => { if (fast.on) return res(); const seen = b._gimSeen || (b._gimSeen = new Set()); const ks = battleGimKeys(b); const fresh = ks.filter((k) => !seen.has(k)); ks.forEach((k) => seen.add(k)); if (!fresh.length) return res(); openGimHelp({ intro: true, keys: fresh, done: res }); }),
+      gimIntro: (b) => new Promise((res) => { if (fast.on) return res(); const seen = b._gimSeen || (b._gimSeen = new Set()); const ks = battleGimKeys(b); const fresh = ks.filter((k) => !seen.has(k)); ks.forEach((k) => seen.add(k)); if (!fresh.length || !gimAuto08()) return res(); openGimHelp({ intro: true, keys: fresh, done: res }); }),
     sfx: (n, a) => sfx(n, a),
     popup: (r, c, text, el, o) => view.popupCell(r, c, text, el, o),
     popupPlayer: (t, col) => view.popupPlayer(t, col),
@@ -25120,7 +25226,7 @@ function startBattle(dungeonId, custom) {
   buildPartyRow();
   updateHud();
   showBanner(dg.moon?dg.moon+'장 · '+dg.name:dg.raid ? `${dg.name} · ${dg.floors[0].turns}턴 동안 최대한 세게!` : `${dg.hard ? '어려움 · ' : ''}${dg.name} 1층`, dg.hard ? 'fire' : 'water', true);
-  if (battle.luna&&!fast.on) { battle._gimSeen = new Set(battleGimKeys(battle)); openGimHelp({intro:true}); }else if (battle.floor && (battle.floor.gim || []).length && !fast.on) { const b0 = battle; b0._gimSeen = new Set(battleGimKeys(b0)); setTimeout(() => { if (battle === b0 && !b0.result && current === 'battle') openGimHelp({ intro: true }); }, 1100); }
+  if (battle.luna&&!fast.on) { battle._gimSeen = new Set(battleGimKeys(battle)); if (gimAuto08()) openGimHelp({intro:true}); }else if (battle.floor && (battle.floor.gim || []).length && !fast.on) { const b0 = battle; b0._gimSeen = new Set(battleGimKeys(b0)); setTimeout(() => { if (gimAuto08() && battle === b0 && !b0.result && current === 'battle') openGimHelp({ intro: true }); }, 1100); }
   if (!dg.moon&&!save.tutorialSeen) showTutorial();
 }
 
