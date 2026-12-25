@@ -11,7 +11,7 @@ try{Object.defineProperty(window,n,{value:f,configurable:true})}catch(e){}if(n==
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#FFF4E4" />
-  <title>말랑던전 v9.98.10</title>
+  <title>말랑던전 v9.98.12</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
@@ -3368,6 +3368,7 @@ img.ghost { opacity: .22; filter: grayscale(1); }
 @media(prefers-reduced-motion:reduce){.card79.flip08{animation:none!important}}
 </style>
 <style id="v9810css">.ten-summary-count{height:28px;line-height:28px;overflow:visible}.ten-result-controls{min-height:54px}</style>
+<style id="v9811css">.gim-card[data-gim="steam"] p b{display:inline;font-size:inherit;margin:0;color:#D9502E}</style>
 </head>
 <body>
   <div id="app">
@@ -3957,11 +3958,11 @@ ACTS.push(...[{"id": "windisle", "title": "구름 바람섬", "subtitle": "순�
 DUNGEONS.push(...[{"id": "lotus_pier", "name": "연잎 나루터", "act": 14, "desc": "복숭아빛 새벽이 비치는 나루터. 짝을 이룬 연잎을 밟으면 폴짝 건너가요.", "theme": {"floorA": "#D6F1EB", "floorB": "#B6E2DB", "bg": "#FFD9CC", "accent": "#4FB3AA"}, "floors": [{"turns": 24, "enemies": [{"type": "lotus_frog", "r": 2, "c": 2}, {"type": "dawn_koi", "r": 2, "c": 4}], "gim": [{"kind": "portal", "lotus": true, "pairs": 1}]}, {"turns": 25, "enemies": [{"type": "mist_heron", "r": 2, "c": 1}, {"type": "lotus_frog", "r": 1, "c": 3}, {"type": "dawn_koi", "r": 2, "c": 5}], "gim": [{"kind": "portal", "lotus": true, "pairs": 1}, {"kind": "lock", "lantern": true, "n": 2}]}, {"turns": 37, "enemies": [{"type": "mirror_spirit", "r": 1, "c": 3}, {"type": "lotus_frog", "r": 3, "c": 1}, {"type": "mist_heron", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "portal", "lotus": true, "pairs": 1}, {"kind": "lock", "lantern": true, "n": 2}, {"kind": "cannon", "side": "left", "line": 3, "every": 4, "offset": 0}]}], "level": 59, "hpScale": 3, "atkScale": 2}, {"id": "reed_mist", "name": "물안개 갈대숲", "act": 14, "desc": "하얀 물안개 사이로 갈대가 사각사각. 꺼진 등불이 길을 기다려요.", "theme": {"floorA": "#DDF0E6", "floorB": "#BFE0CF", "bg": "#FFE0DA", "accent": "#6DB58E"}, "floors": [{"turns": 24, "enemies": [{"type": "reed_sprite", "r": 2, "c": 2}, {"type": "lotus_frog", "r": 2, "c": 4}], "gim": [{"kind": "lock", "lantern": true, "n": 2}]}, {"turns": 25, "enemies": [{"type": "dawn_koi", "r": 2, "c": 1}, {"type": "reed_sprite", "r": 1, "c": 3}, {"type": "lotus_frog", "r": 2, "c": 5}], "gim": [{"kind": "portal", "lotus": true, "pairs": 1}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}]}, {"turns": 38, "enemies": [{"type": "mist_crane", "r": 1, "c": 3}, {"type": "reed_sprite", "r": 3, "c": 1}, {"type": "dawn_koi", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lock", "lantern": true, "n": 3}, {"kind": "portal", "lotus": true, "pairs": 1}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 60, "hpScale": 3, "atkScale": 2}, {"id": "lantern_bridge", "name": "등불 띄우는 다리", "act": 14, "desc": "호수 위 나무다리. 등불을 모두 밝히면 호수가 환하게 빛나요.", "theme": {"floorA": "#F4E7DA", "floorB": "#E3CDB8", "bg": "#FFD6C8", "accent": "#E39A6B"}, "floors": [{"turns": 25, "enemies": [{"type": "dawn_koi", "r": 2, "c": 2}, {"type": "lily_turtle", "r": 2, "c": 4}], "gim": [{"kind": "lock", "lantern": true, "n": 3}]}, {"turns": 26, "enemies": [{"type": "reed_sprite", "r": 2, "c": 1}, {"type": "dawn_koi", "r": 1, "c": 3}, {"type": "lily_turtle", "r": 2, "c": 5}], "gim": [{"kind": "lock", "lantern": true, "n": 2}, {"kind": "cannon", "side": "top", "line": 3, "every": 4, "offset": 0}]}, {"turns": 39, "enemies": [{"type": "lantern_carp", "r": 1, "c": 3}, {"type": "dawn_koi", "r": 3, "c": 1}, {"type": "reed_sprite", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lock", "lantern": true, "n": 3}, {"kind": "portal", "lotus": true, "pairs": 1}, {"kind": "cannon", "side": "right", "line": 4, "every": 4, "offset": 1}]}], "level": 61, "hpScale": 3, "atkScale": 2}, {"id": "mirror_lake", "name": "새벽 거울 호수", "act": 14, "desc": "하늘과 물의 경계가 사라진 거울 호수. 연잎 짝이 두 쌍이에요.", "theme": {"floorA": "#D9EEF4", "floorB": "#B8DCE8", "bg": "#FCD6E0", "accent": "#5FA9C9"}, "floors": [{"turns": 25, "enemies": [{"type": "mist_heron", "r": 2, "c": 2}, {"type": "reed_sprite", "r": 2, "c": 4}], "gim": [{"kind": "portal", "lotus": true, "pairs": 2}]}, {"turns": 26, "enemies": [{"type": "lily_turtle", "r": 2, "c": 1}, {"type": "mist_heron", "r": 1, "c": 3}, {"type": "reed_sprite", "r": 2, "c": 5}], "gim": [{"kind": "portal", "lotus": true, "pairs": 2}, {"kind": "lock", "lantern": true, "n": 2}]}, {"turns": 40, "enemies": [{"type": "twin_mirror", "r": 1, "c": 3}, {"type": "mist_heron", "r": 3, "c": 1}, {"type": "lily_turtle", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "portal", "lotus": true, "pairs": 2}, {"kind": "lock", "lantern": true, "n": 2}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}]}], "level": 62, "hpScale": 3, "atkScale": 2}, {"id": "guardian_isle", "name": "수호룡의 섬", "act": 14, "desc": "호수 한가운데 작은 섬. 새벽 호수의 수호룡이 깨어나요.", "theme": {"floorA": "#D2EEE9", "floorB": "#AEDCD5", "bg": "#FFCFD6", "accent": "#3E9E9A"}, "floors": [{"turns": 26, "enemies": [{"type": "lotus_frog", "r": 2, "c": 2}, {"type": "lily_turtle", "r": 2, "c": 4}], "gim": [{"kind": "portal", "lotus": true, "pairs": 1}, {"kind": "lock", "lantern": true, "n": 2}]}, {"turns": 26, "enemies": [{"type": "dawn_koi", "r": 2, "c": 1}, {"type": "lotus_frog", "r": 1, "c": 3}, {"type": "lily_turtle", "r": 2, "c": 5}], "gim": [{"kind": "portal", "lotus": true, "pairs": 2}, {"kind": "lock", "lantern": true, "n": 2}, {"kind": "cannon", "side": "left", "line": 4, "every": 4, "offset": 0}]}, {"turns": 41, "enemies": [{"type": "dawn_dragon", "r": 1, "c": 3}, {"type": "lotus_frog", "r": 3, "c": 1}, {"type": "dawn_koi", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "portal", "lotus": true, "pairs": 2}, {"kind": "lock", "lantern": true, "n": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}, {"kind": "cannon", "side": "bottom", "line": 3, "every": 5, "offset": 2}]}], "level": 63, "hpScale": 3, "atkScale": 2}, {"id": "aurora_field", "name": "별가루 설원", "act": 15, "desc": "오로라가 일렁이는 얼음 들판. 오로라와 같은 색으로 공격하면 힘이 공명해요.", "theme": {"floorA": "#E4EEFB", "floorB": "#C9DAF2", "bg": "#1B2560", "accent": "#7DF2C0"}, "floors": [{"turns": 25, "enemies": [{"type": "snow_hare", "r": 2, "c": 2}, {"type": "frost_penguin", "r": 2, "c": 4}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 2}]}, {"turns": 26, "enemies": [{"type": "aurora_wisp", "r": 2, "c": 1}, {"type": "snow_hare", "r": 1, "c": 3}, {"type": "frost_penguin", "r": 2, "c": 5}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}]}, {"turns": 38, "enemies": [{"type": "aurora_fox", "r": 1, "c": 3}, {"type": "snow_hare", "r": 3, "c": 1}, {"type": "aurora_wisp", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 64, "hpScale": 3, "atkScale": 2}, {"id": "mirror_ice_lake", "name": "거울 빙판 호수", "act": 15, "desc": "별빛이 비치는 꽁꽁 언 호수. 얼음 껍질 옆을 지나가면 파직 깨져요.", "theme": {"floorA": "#E1EAFA", "floorB": "#C4D3F0", "bg": "#1E2864", "accent": "#FF8FD0"}, "floors": [{"turns": 25, "enemies": [{"type": "frost_penguin", "r": 2, "c": 2}, {"type": "polar_fox", "r": 2, "c": 4}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}]}, {"turns": 26, "enemies": [{"type": "glacier_bear", "r": 2, "c": 1}, {"type": "frost_penguin", "r": 1, "c": 3}, {"type": "polar_fox", "r": 2, "c": 5}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}]}, {"turns": 39, "enemies": [{"type": "frost_reindeer", "r": 1, "c": 3}, {"type": "frost_penguin", "r": 3, "c": 1}, {"type": "glacier_bear", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}, {"kind": "cannon", "side": "left", "line": 3, "every": 4, "offset": 0}]}], "level": 65, "hpScale": 3, "atkScale": 2}, {"id": "glacier_sled", "name": "빙하 썰매길", "act": 15, "desc": "썰매 자국이 남은 빙하길. 얼음 껍질을 깨서 적을 꽁꽁 얼려요.", "theme": {"floorA": "#E6EFFA", "floorB": "#CCDCF2", "bg": "#1A2358", "accent": "#A98CFF"}, "floors": [{"turns": 26, "enemies": [{"type": "polar_fox", "r": 2, "c": 2}, {"type": "snow_hare", "r": 2, "c": 4}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}]}, {"turns": 27, "enemies": [{"type": "frost_penguin", "r": 2, "c": 1}, {"type": "polar_fox", "r": 1, "c": 3}, {"type": "snow_hare", "r": 2, "c": 5}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}]}, {"turns": 40, "enemies": [{"type": "glacier_walrus", "r": 1, "c": 3}, {"type": "polar_fox", "r": 3, "c": 1}, {"type": "frost_penguin", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}]}], "level": 66, "hpScale": 3, "atkScale": 2}, {"id": "crystal_igloo", "name": "수정 이글루 마을", "act": 15, "desc": "수정으로 지은 이글루 마을. 오로라 불꽃이 둥둥 떠다녀요.", "theme": {"floorA": "#E8ECFA", "floorB": "#CFD5F0", "bg": "#1D2260", "accent": "#B79BFF"}, "floors": [{"turns": 26, "enemies": [{"type": "aurora_wisp", "r": 2, "c": 2}, {"type": "glacier_bear", "r": 2, "c": 4}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}]}, {"turns": 27, "enemies": [{"type": "snow_hare", "r": 2, "c": 1}, {"type": "aurora_wisp", "r": 1, "c": 3}, {"type": "glacier_bear", "r": 2, "c": 5}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}, {"kind": "cannon", "side": "top", "line": 3, "every": 4, "offset": 0}]}, {"turns": 41, "enemies": [{"type": "aurora_owl", "r": 1, "c": 3}, {"type": "aurora_wisp", "r": 3, "c": 1}, {"type": "snow_hare", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 4}, {"kind": "spike", "cells": [[2, 1], [2, 5], [4, 3], [5, 1], [5, 5]], "every": 5, "offset": 1}]}], "level": 67, "hpScale": 3, "atkScale": 2}, {"id": "aurora_palace", "name": "오로라 궁전", "act": 15, "desc": "떨어진 별들이 모인 오로라 궁전. 오로라 여왕이 별을 붙잡고 있어요.", "theme": {"floorA": "#E2E8FA", "floorB": "#C3CEF0", "bg": "#141B4E", "accent": "#7DF2C0"}, "floors": [{"turns": 27, "enemies": [{"type": "polar_fox", "r": 2, "c": 2}, {"type": "aurora_wisp", "r": 2, "c": 4}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}]}, {"turns": 27, "enemies": [{"type": "glacier_bear", "r": 2, "c": 1}, {"type": "polar_fox", "r": 1, "c": 3}, {"type": "aurora_wisp", "r": 2, "c": 5}], "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}]}, {"turns": 42, "enemies": [{"type": "aurora_queen", "r": 1, "c": 3}, {"type": "polar_fox", "r": 3, "c": 1}, {"type": "glacier_bear", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "auroraRes", "cycle": 3}, {"kind": "frost", "n": 4}, {"kind": "meteor", "every": 5, "n": 2, "offset": 0}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 68, "hpScale": 3, "atkScale": 2}]);
 ACTS.push(...[{"id": "dawnlake", "title": "새벽빛 호숫가", "subtitle": "연잎을 건너고 등불을 밝혀 새벽 호수를 깨워요", "icon": "🪷", "recommended": "40~44", "color": "#F7C9C4", "last": "guardian_isle", "part": 2}, {"id": "aurora", "title": "오로라 설원", "subtitle": "오로라 색으로 공명하고 얼음 껍질을 깨요", "icon": "🌌", "recommended": "44~48", "color": "#A9B4F0", "last": "aurora_palace", "part": 2}]);
 // v9.57: 3부 16·17막 (🌊 밀물·썰물 · 💧 빗물 웅덩이 전도)
-DUNGEONS.push(...[{"id": "shallow_bar", "name": "썰물 모래톱", "act": 16, "desc": "물이 빠지면 반짝 조개가 드러나는 모래톱. 3턴마다 바닷물이 들어왔다 빠져요.", "theme": {"floorA": "#E3F6F4", "floorB": "#C6EAE6", "bg": "#BFEAF5", "accent": "#3FB6C6"}, "floors": [{"turns": 26, "enemies": [{"type": "coral_crab", "r": 2, "c": 2}, {"type": "sea_urchin", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "jelly_drift", "r": 2, "c": 1}, {"type": "coral_crab", "r": 1, "c": 3}, {"type": "seahorse_kid", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "shell_knight", "r": 1, "c": 3}, {"type": "sea_urchin", "r": 3, "c": 1}, {"type": "jelly_drift", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}]}], "level": 69, "hpScale": 3, "atkScale": 2}, {"id": "shell_lighthouse", "name": "조개 등대길", "act": 16, "desc": "작은 등대로 이어진 조개 길. 밀물 때 아래 두 줄이 잠겨요.", "theme": {"floorA": "#FDEFE6", "floorB": "#F6D9C9", "bg": "#C4ECF4", "accent": "#F09A7E"}, "floors": [{"turns": 26, "enemies": [{"type": "sea_urchin", "r": 2, "c": 2}, {"type": "jelly_drift", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "seahorse_kid", "r": 2, "c": 1}, {"type": "sea_urchin", "r": 1, "c": 3}, {"type": "coral_crab", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "lantern_jelly", "r": 1, "c": 3}, {"type": "jelly_drift", "r": 3, "c": 1}, {"type": "seahorse_kid", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 70, "hpScale": 3, "atkScale": 2}, {"id": "vortex_reef", "name": "소용돌이 암초", "act": 16, "desc": "빙글빙글 소용돌이가 도는 암초. 뿔소라 장군이 길을 막고 있어요.", "theme": {"floorA": "#DDF2F6", "floorB": "#BEE2EA", "bg": "#A9DDEA", "accent": "#2E9FB0"}, "floors": [{"turns": 26, "enemies": [{"type": "jelly_drift", "r": 2, "c": 2}, {"type": "seahorse_kid", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "coral_crab", "r": 2, "c": 1}, {"type": "jelly_drift", "r": 1, "c": 3}, {"type": "sea_urchin", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "conch_general", "r": 1, "c": 3}, {"type": "seahorse_kid", "r": 3, "c": 1}, {"type": "coral_crab", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 71, "hpScale": 3, "atkScale": 2}, {"id": "coral_tunnel", "name": "산호 수중터널", "act": 16, "desc": "알록달록 산호가 천장을 덮은 수중 터널. 파도 타이밍을 노려요.", "theme": {"floorA": "#FFE6EA", "floorB": "#FBCAD3", "bg": "#B5E2EE", "accent": "#FF7F9A"}, "floors": [{"turns": 26, "enemies": [{"type": "seahorse_kid", "r": 2, "c": 2}, {"type": "coral_crab", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "sea_urchin", "r": 2, "c": 1}, {"type": "seahorse_kid", "r": 1, "c": 3}, {"type": "jelly_drift", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "coral_golem", "r": 1, "c": 3}, {"type": "coral_crab", "r": 3, "c": 1}, {"type": "sea_urchin", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 72, "hpScale": 3, "atkScale": 2}, {"id": "tide_palace", "name": "밀물 왕궁", "act": 16, "desc": "바닷물을 다스리는 조수 여제의 궁전. 밀물과 대포가 함께 몰아쳐요.", "theme": {"floorA": "#E2F4F7", "floorB": "#BFE4EC", "bg": "#8FD0E2", "accent": "#2C8FA8"}, "floors": [{"turns": 27, "enemies": [{"type": "coral_crab", "r": 2, "c": 2}, {"type": "sea_urchin", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 28, "enemies": [{"type": "jelly_drift", "r": 2, "c": 1}, {"type": "coral_crab", "r": 1, "c": 3}, {"type": "seahorse_kid", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 43, "enemies": [{"type": "tide_empress", "r": 1, "c": 3}, {"type": "sea_urchin", "r": 3, "c": 1}, {"type": "jelly_drift", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 73, "hpScale": 3, "atkScale": 2}, {"id": "dew_fern", "name": "이슬 고사리길", "act": 17, "desc": "고사리 잎마다 빗방울이 또르르. 웅덩이를 지나면 찌릿 전기가 퍼져요.", "theme": {"floorA": "#E6F5E2", "floorB": "#CBE8C4", "bg": "#CFE9D6", "accent": "#4FA86A"}, "floors": [{"turns": 27, "enemies": [{"type": "rain_frog", "r": 2, "c": 2}, {"type": "umbrella_shroom", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "spark_beetle", "r": 2, "c": 1}, {"type": "rain_frog", "r": 1, "c": 3}, {"type": "vine_monkey", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "drizzle_sloth", "r": 1, "c": 3}, {"type": "umbrella_shroom", "r": 3, "c": 1}, {"type": "spark_beetle", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}], "level": 74, "hpScale": 3, "atkScale": 2}, {"id": "shroom_grove", "name": "우산버섯 군락", "act": 17, "desc": "커다란 우산버섯 아래 빗물이 고였어요. 이어진 웅덩이를 노려요.", "theme": {"floorA": "#FFF2E4", "floorB": "#F4DCC4", "bg": "#D3EBD7", "accent": "#E58A6A"}, "floors": [{"turns": 27, "enemies": [{"type": "umbrella_shroom", "r": 2, "c": 2}, {"type": "spark_beetle", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "vine_monkey", "r": 2, "c": 1}, {"type": "umbrella_shroom", "r": 1, "c": 3}, {"type": "rain_frog", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "thunder_beetle", "r": 1, "c": 3}, {"type": "spark_beetle", "r": 3, "c": 1}, {"type": "vine_monkey", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 75, "hpScale": 3, "atkScale": 2}, {"id": "rain_falls", "name": "빗물 폭포", "act": 17, "desc": "빗물이 모여 쏟아지는 폭포. 우산 두꺼비 장군이 지키고 있어요.", "theme": {"floorA": "#E2F3F8", "floorB": "#C2E3EE", "bg": "#BFE3DA", "accent": "#3E9FC8"}, "floors": [{"turns": 27, "enemies": [{"type": "spark_beetle", "r": 2, "c": 2}, {"type": "vine_monkey", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "rain_frog", "r": 2, "c": 1}, {"type": "spark_beetle", "r": 1, "c": 3}, {"type": "umbrella_shroom", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "umbrella_toad", "r": 1, "c": 3}, {"type": "vine_monkey", "r": 3, "c": 1}, {"type": "rain_frog", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 76, "hpScale": 3, "atkScale": 2}, {"id": "vine_bridge", "name": "덩굴 출렁다리", "act": 17, "desc": "덩굴로 엮은 출렁다리. 비구름이 지날 때마다 웅덩이가 늘어요.", "theme": {"floorA": "#EEF3D9", "floorB": "#D6E3B3", "bg": "#C6E3C2", "accent": "#7FA84A"}, "floors": [{"turns": 27, "enemies": [{"type": "vine_monkey", "r": 2, "c": 2}, {"type": "rain_frog", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "umbrella_shroom", "r": 2, "c": 1}, {"type": "vine_monkey", "r": 1, "c": 3}, {"type": "spark_beetle", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "vine_python", "r": 1, "c": 3}, {"type": "rain_frog", "r": 3, "c": 1}, {"type": "umbrella_shroom", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 77, "hpScale": 3, "atkScale": 2}, {"id": "thunder_throne", "name": "천둥 나무 왕좌", "act": 17, "desc": "천둥이 울리는 거대한 나무 왕좌. 밀물처럼 불어난 빗물이 웅덩이와 이어져요.", "theme": {"floorA": "#E8F1E4", "floorB": "#C9DEC2", "bg": "#A9D4B4", "accent": "#3F8E5A"}, "floors": [{"turns": 28, "enemies": [{"type": "rain_frog", "r": 2, "c": 2}, {"type": "umbrella_shroom", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 29, "enemies": [{"type": "spark_beetle", "r": 2, "c": 1}, {"type": "rain_frog", "r": 1, "c": 3}, {"type": "vine_monkey", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 44, "enemies": [{"type": "storm_jaguar", "r": 1, "c": 3}, {"type": "umbrella_shroom", "r": 3, "c": 1}, {"type": "spark_beetle", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "tide", "cycle": 3}]}], "level": 78, "hpScale": 3, "atkScale": 2}]);
+DUNGEONS.push(...[{"id": "shallow_bar", "name": "썰물 모래톱", "act": 16, "desc": "물이 빠지면 반짝 조개가 드러나는 모래톱. 3턴마다 바닷물이 들어왔다 빠져요.", "theme": {"floorA": "#E3F6F4", "floorB": "#C6EAE6", "bg": "#BFEAF5", "accent": "#3FB6C6"}, "floors": [{"turns": 26, "enemies": [{"type": "coral_crab", "r": 2, "c": 2}, {"type": "sea_urchin", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "jelly_drift", "r": 2, "c": 1}, {"type": "coral_crab", "r": 1, "c": 3}, {"type": "seahorse_kid", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "shell_knight", "r": 1, "c": 3}, {"type": "sea_urchin", "r": 3, "c": 1}, {"type": "jelly_drift", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}]}], "level": 69, "hpScale": 3, "atkScale": 2}, {"id": "shell_lighthouse", "name": "조개 등대길", "act": 16, "desc": "작은 등대로 이어진 조개 길. 밀물 때 아래 두 줄이 잠겨요.", "theme": {"floorA": "#FDEFE6", "floorB": "#F6D9C9", "bg": "#C4ECF4", "accent": "#F09A7E"}, "floors": [{"turns": 26, "enemies": [{"type": "sea_urchin", "r": 2, "c": 2}, {"type": "jelly_drift", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "seahorse_kid", "r": 2, "c": 1}, {"type": "sea_urchin", "r": 1, "c": 3}, {"type": "coral_crab", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "lantern_jelly", "r": 1, "c": 3}, {"type": "jelly_drift", "r": 3, "c": 1}, {"type": "seahorse_kid", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 70, "hpScale": 3, "atkScale": 2}, {"id": "vortex_reef", "name": "소용돌이 암초", "act": 16, "desc": "빙글빙글 소용돌이가 도는 암초. 뿔소라 장군이 길을 막고 있어요.", "theme": {"floorA": "#DDF2F6", "floorB": "#BEE2EA", "bg": "#A9DDEA", "accent": "#2E9FB0"}, "floors": [{"turns": 26, "enemies": [{"type": "jelly_drift", "r": 2, "c": 2}, {"type": "seahorse_kid", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "coral_crab", "r": 2, "c": 1}, {"type": "jelly_drift", "r": 1, "c": 3}, {"type": "sea_urchin", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "conch_general", "r": 1, "c": 3}, {"type": "seahorse_kid", "r": 3, "c": 1}, {"type": "coral_crab", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 71, "hpScale": 3, "atkScale": 2}, {"id": "coral_tunnel", "name": "산호 수중터널", "act": 16, "desc": "알록달록 산호가 천장을 덮은 수중 터널. 파도 타이밍을 노려요.", "theme": {"floorA": "#FFE6EA", "floorB": "#FBCAD3", "bg": "#B5E2EE", "accent": "#FF7F9A"}, "floors": [{"turns": 26, "enemies": [{"type": "seahorse_kid", "r": 2, "c": 2}, {"type": "coral_crab", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 27, "enemies": [{"type": "sea_urchin", "r": 2, "c": 1}, {"type": "seahorse_kid", "r": 1, "c": 3}, {"type": "jelly_drift", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 39, "enemies": [{"type": "coral_golem", "r": 1, "c": 3}, {"type": "coral_crab", "r": 3, "c": 1}, {"type": "sea_urchin", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 72, "hpScale": 3, "atkScale": 2}, {"id": "tide_palace", "name": "밀물 왕궁", "act": 16, "desc": "바닷물을 다스리는 조수 여제의 궁전. 밀물과 대포가 함께 몰아쳐요.", "theme": {"floorA": "#E2F4F7", "floorB": "#BFE4EC", "bg": "#8FD0E2", "accent": "#2C8FA8"}, "floors": [{"turns": 27, "enemies": [{"type": "coral_crab", "r": 2, "c": 2}, {"type": "sea_urchin", "r": 2, "c": 4}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 28, "enemies": [{"type": "jelly_drift", "r": 2, "c": 1}, {"type": "coral_crab", "r": 1, "c": 3}, {"type": "seahorse_kid", "r": 2, "c": 5}], "gim": [{"kind": "tide", "cycle": 3}]}, {"turns": 43, "enemies": [{"type": "tide_empress", "r": 1, "c": 3}, {"type": "sea_urchin", "r": 3, "c": 1}, {"type": "jelly_drift", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "tide", "cycle": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 73, "hpScale": 3, "atkScale": 2}, {"id": "dew_fern", "name": "이슬 고사리길", "act": 17, "desc": "고사리 잎마다 빗방울이 또르르. 웅덩이를 지나면 찌릿, 위에서 멈추면 나도 찌릿!", "theme": {"floorA": "#E6F5E2", "floorB": "#CBE8C4", "bg": "#CFE9D6", "accent": "#4FA86A"}, "floors": [{"turns": 27, "enemies": [{"type": "rain_frog", "r": 2, "c": 2}, {"type": "umbrella_shroom", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "spark_beetle", "r": 2, "c": 1}, {"type": "rain_frog", "r": 1, "c": 3}, {"type": "vine_monkey", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "drizzle_sloth", "r": 1, "c": 3}, {"type": "umbrella_shroom", "r": 3, "c": 1}, {"type": "spark_beetle", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}], "level": 74, "hpScale": 3, "atkScale": 2}, {"id": "shroom_grove", "name": "우산버섯 군락", "act": 17, "desc": "커다란 우산버섯 아래 빗물이 고였어요. 이어진 웅덩이를 노려요.", "theme": {"floorA": "#FFF2E4", "floorB": "#F4DCC4", "bg": "#D3EBD7", "accent": "#E58A6A"}, "floors": [{"turns": 27, "enemies": [{"type": "umbrella_shroom", "r": 2, "c": 2}, {"type": "spark_beetle", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "vine_monkey", "r": 2, "c": 1}, {"type": "umbrella_shroom", "r": 1, "c": 3}, {"type": "rain_frog", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "thunder_beetle", "r": 1, "c": 3}, {"type": "spark_beetle", "r": 3, "c": 1}, {"type": "vine_monkey", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 75, "hpScale": 3, "atkScale": 2}, {"id": "rain_falls", "name": "빗물 폭포", "act": 17, "desc": "빗물이 모여 쏟아지는 폭포. 우산 두꺼비 장군이 지키고 있어요.", "theme": {"floorA": "#E2F3F8", "floorB": "#C2E3EE", "bg": "#BFE3DA", "accent": "#3E9FC8"}, "floors": [{"turns": 27, "enemies": [{"type": "spark_beetle", "r": 2, "c": 2}, {"type": "vine_monkey", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "rain_frog", "r": 2, "c": 1}, {"type": "spark_beetle", "r": 1, "c": 3}, {"type": "umbrella_shroom", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "umbrella_toad", "r": 1, "c": 3}, {"type": "vine_monkey", "r": 3, "c": 1}, {"type": "rain_frog", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 76, "hpScale": 3, "atkScale": 2}, {"id": "vine_bridge", "name": "덩굴 출렁다리", "act": 17, "desc": "덩굴로 엮은 출렁다리. 비구름이 지날 때마다 웅덩이가 늘어요.", "theme": {"floorA": "#EEF3D9", "floorB": "#D6E3B3", "bg": "#C6E3C2", "accent": "#7FA84A"}, "floors": [{"turns": 27, "enemies": [{"type": "vine_monkey", "r": 2, "c": 2}, {"type": "rain_frog", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 28, "enemies": [{"type": "umbrella_shroom", "r": 2, "c": 1}, {"type": "vine_monkey", "r": 1, "c": 3}, {"type": "spark_beetle", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 40, "enemies": [{"type": "vine_python", "r": 1, "c": 3}, {"type": "rain_frog", "r": 3, "c": 1}, {"type": "umbrella_shroom", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 77, "hpScale": 3, "atkScale": 2}, {"id": "thunder_throne", "name": "천둥 나무 왕좌", "act": 17, "desc": "천둥이 울리는 거대한 나무 왕좌. 밀물처럼 불어난 빗물이 웅덩이와 이어져요.", "theme": {"floorA": "#E8F1E4", "floorB": "#C9DEC2", "bg": "#A9D4B4", "accent": "#3F8E5A"}, "floors": [{"turns": 28, "enemies": [{"type": "rain_frog", "r": 2, "c": 2}, {"type": "umbrella_shroom", "r": 2, "c": 4}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 29, "enemies": [{"type": "spark_beetle", "r": 2, "c": 1}, {"type": "rain_frog", "r": 1, "c": 3}, {"type": "vine_monkey", "r": 2, "c": 5}], "gim": [{"kind": "puddle", "n": 4, "rain": 4}]}, {"turns": 44, "enemies": [{"type": "storm_jaguar", "r": 1, "c": 3}, {"type": "umbrella_shroom", "r": 3, "c": 1}, {"type": "spark_beetle", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "puddle", "n": 4, "rain": 4}, {"kind": "tide", "cycle": 3}]}], "level": 78, "hpScale": 3, "atkScale": 2}]);
 ACTS.push(...[{"id": "coralstrait", "title": "밀물 산호 해협", "subtitle": "밀물과 썰물을 타고 바다 건너 산호 해협을 지나요", "icon": "🌊", "recommended": "48~52", "color": "#8FD8E0", "last": "tide_palace", "part": 3}, {"id": "rainjungle", "title": "빗방울 정글", "subtitle": "빗물 웅덩이를 이어 찌릿! 비 내리는 정글을 지나요", "icon": "🌧️", "recommended": "52~56", "color": "#A6DDB0", "last": "thunder_throne", "part": 3}]);
 // v9.58: 3부 18·19막 (♨️ 증기 만능 블록 · ⏳ 모래시계 메아리)
-DUNGEONS.push(...[{"id": "foot_spa", "name": "족욕 돌계단", "act": 18, "desc": "따끈한 족욕 돌계단. 김이 서린 칸은 어떤 색 체인과도 이어져요.", "theme": {"floorA": "#FFF3EA", "floorB": "#F6DFD0", "bg": "#FCE3D6", "accent": "#E88E6A"}, "floors": [{"turns": 27, "enemies": [{"type": "steam_bun", "r": 2, "c": 2}, {"type": "bath_duck", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "bamboo_panda", "r": 2, "c": 1}, {"type": "steam_bun", "r": 1, "c": 3}, {"type": "ember_fox", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "bath_capybara", "r": 1, "c": 3}, {"type": "bath_duck", "r": 3, "c": 1}, {"type": "bamboo_panda", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}]}], "level": 79, "hpScale": 3, "atkScale": 2}, {"id": "kettle_valley", "name": "주전자 골짜기", "act": 18, "desc": "주전자가 보글보글 끓는 골짜기. 증기 칸을 징검다리 삼아요.", "theme": {"floorA": "#FFF6E6", "floorB": "#F4E2C4", "bg": "#F8E2CE", "accent": "#D9824E"}, "floors": [{"turns": 27, "enemies": [{"type": "bath_duck", "r": 2, "c": 2}, {"type": "bamboo_panda", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "ember_fox", "r": 2, "c": 1}, {"type": "bath_duck", "r": 1, "c": 3}, {"type": "steam_bun", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "kettle_tanuki", "r": 1, "c": 3}, {"type": "bamboo_panda", "r": 3, "c": 1}, {"type": "ember_fox", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 80, "hpScale": 3, "atkScale": 2}, {"id": "bamboo_bath", "name": "대나무 노천탕", "act": 18, "desc": "대나무 숲 속 노천탕. 스님 판다가 조용히 기다려요.", "theme": {"floorA": "#EEF6E6", "floorB": "#D6E8C8", "bg": "#E3F0D6", "accent": "#5FA868"}, "floors": [{"turns": 27, "enemies": [{"type": "bamboo_panda", "r": 2, "c": 2}, {"type": "ember_fox", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "steam_bun", "r": 2, "c": 1}, {"type": "bamboo_panda", "r": 1, "c": 3}, {"type": "bath_duck", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "bamboo_monk", "r": 1, "c": 3}, {"type": "ember_fox", "r": 3, "c": 1}, {"type": "steam_bun", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 81, "hpScale": 3, "atkScale": 2}, {"id": "lava_steps", "name": "용암 돌다리", "act": 18, "desc": "붉은 용암 위 돌다리. 증기를 이어 먼 적까지 닿아요.", "theme": {"floorA": "#FFEDE6", "floorB": "#F8D3C6", "bg": "#FAD7C8", "accent": "#E0704E"}, "floors": [{"turns": 27, "enemies": [{"type": "ember_fox", "r": 2, "c": 2}, {"type": "steam_bun", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "bath_duck", "r": 2, "c": 1}, {"type": "ember_fox", "r": 1, "c": 3}, {"type": "bamboo_panda", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "lava_turtle", "r": 1, "c": 3}, {"type": "steam_bun", "r": 3, "c": 1}, {"type": "bath_duck", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 82, "hpScale": 3, "atkScale": 2}, {"id": "cloud_onsen", "name": "구름 온천궁", "act": 18, "desc": "온천 용이 사는 하얀 구름 궁전. 증기와 대포가 함께 몰아쳐요.", "theme": {"floorA": "#F2F8FB", "floorB": "#DCEAF1", "bg": "#E6F1F6", "accent": "#5AA6C2"}, "floors": [{"turns": 28, "enemies": [{"type": "steam_bun", "r": 2, "c": 2}, {"type": "bath_duck", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 29, "enemies": [{"type": "bamboo_panda", "r": 2, "c": 1}, {"type": "steam_bun", "r": 1, "c": 3}, {"type": "ember_fox", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 44, "enemies": [{"type": "steam_dragon", "r": 1, "c": 3}, {"type": "bath_duck", "r": 3, "c": 1}, {"type": "bamboo_panda", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 83, "hpScale": 3, "atkScale": 2}, {"id": "dune_gate", "name": "모래언덕 관문", "act": 19, "desc": "노을 협곡의 첫 관문. 모래시계 칸을 지나 공격하면 다음 턴에 메아리가 울려요.", "theme": {"floorA": "#FFF2E0", "floorB": "#F6DCC0", "bg": "#FCD9C2", "accent": "#E3925A"}, "floors": [{"turns": 28, "enemies": [{"type": "sand_mole", "r": 2, "c": 2}, {"type": "dusk_bat", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "clock_cactus", "r": 2, "c": 1}, {"type": "sand_mole", "r": 1, "c": 3}, {"type": "glow_scarab", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "dune_meerkat", "r": 1, "c": 3}, {"type": "dusk_bat", "r": 3, "c": 1}, {"type": "clock_cactus", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}], "level": 84, "hpScale": 3, "atkScale": 2}, {"id": "vulture_cliff", "name": "노을 독수리 절벽", "act": 19, "desc": "붉게 물든 절벽 길. 모래시계가 공격을 기억해요.", "theme": {"floorA": "#FFEAE0", "floorB": "#F8CDBE", "bg": "#F7C6B8", "accent": "#D9705A"}, "floors": [{"turns": 28, "enemies": [{"type": "dusk_bat", "r": 2, "c": 2}, {"type": "clock_cactus", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "glow_scarab", "r": 2, "c": 1}, {"type": "dusk_bat", "r": 1, "c": 3}, {"type": "sand_mole", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "sunset_vulture", "r": 1, "c": 3}, {"type": "clock_cactus", "r": 3, "c": 1}, {"type": "glow_scarab", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 85, "hpScale": 3, "atkScale": 2}, {"id": "mirage_oasis", "name": "신기루 오아시스", "act": 19, "desc": "반짝이는 신기루 오아시스. 램프 지니가 길을 흐려요.", "theme": {"floorA": "#F3EEFB", "floorB": "#DED3F3", "bg": "#E8D8F2", "accent": "#8E6CC2"}, "floors": [{"turns": 28, "enemies": [{"type": "clock_cactus", "r": 2, "c": 2}, {"type": "glow_scarab", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "sand_mole", "r": 2, "c": 1}, {"type": "clock_cactus", "r": 1, "c": 3}, {"type": "dusk_bat", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "mirage_genie", "r": 1, "c": 3}, {"type": "glow_scarab", "r": 3, "c": 1}, {"type": "sand_mole", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 86, "hpScale": 3, "atkScale": 2}, {"id": "crystal_canyon", "name": "수정 협곡", "act": 19, "desc": "보랏빛 수정이 박힌 협곡. 메아리 공격 타이밍을 노려요.", "theme": {"floorA": "#F1E9FA", "floorB": "#DACBEF", "bg": "#DCC8EC", "accent": "#7F5FB8"}, "floors": [{"turns": 28, "enemies": [{"type": "glow_scarab", "r": 2, "c": 2}, {"type": "sand_mole", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "dusk_bat", "r": 2, "c": 1}, {"type": "glow_scarab", "r": 1, "c": 3}, {"type": "clock_cactus", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "crystal_scorpion", "r": 1, "c": 3}, {"type": "sand_mole", "r": 3, "c": 1}, {"type": "dusk_bat", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 87, "hpScale": 3, "atkScale": 2}, {"id": "sandglass_temple", "name": "모래시계 신전", "act": 19, "desc": "시간을 지키는 스핑크스의 신전. 모래시계와 증기가 함께 흘러요.", "theme": {"floorA": "#FFF3DE", "floorB": "#F4DDB6", "bg": "#F3C9A8", "accent": "#C98A3A"}, "floors": [{"turns": 29, "enemies": [{"type": "sand_mole", "r": 2, "c": 2}, {"type": "dusk_bat", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 30, "enemies": [{"type": "clock_cactus", "r": 2, "c": 1}, {"type": "sand_mole", "r": 1, "c": 3}, {"type": "glow_scarab", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 45, "enemies": [{"type": "hourglass_sphinx", "r": 1, "c": 3}, {"type": "dusk_bat", "r": 3, "c": 1}, {"type": "clock_cactus", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "steam", "n": 5}]}], "level": 88, "hpScale": 3, "atkScale": 2}]);
-ACTS.push(...[{"id": "steamisle", "title": "김서린 온천섬", "subtitle": "따끈한 김이 서린 칸은 어떤 색과도 이어지는 만능 블록", "icon": "♨️", "recommended": "56~60", "color": "#FFC9B0", "last": "cloud_onsen", "part": 3}, {"id": "duskcanyon", "title": "노을 모래시계 협곡", "subtitle": "모래시계를 지나 공격하면 다음 턴에 메아리가 울려요", "icon": "⏳", "recommended": "60~64", "color": "#F7C6A0", "last": "sandglass_temple", "part": 3}]);
+DUNGEONS.push(...[{"id": "foot_spa", "name": "족욕 돌계단", "act": 18, "desc": "따끈한 족욕 돌계단. 김 칸은 어떤 색과도 이어지지만 오래 두면 앗 뜨거!", "theme": {"floorA": "#FFF3EA", "floorB": "#F6DFD0", "bg": "#FCE3D6", "accent": "#E88E6A"}, "floors": [{"turns": 27, "enemies": [{"type": "steam_bun", "r": 2, "c": 2}, {"type": "bath_duck", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "bamboo_panda", "r": 2, "c": 1}, {"type": "steam_bun", "r": 1, "c": 3}, {"type": "ember_fox", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "bath_capybara", "r": 1, "c": 3}, {"type": "bath_duck", "r": 3, "c": 1}, {"type": "bamboo_panda", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}]}], "level": 79, "hpScale": 3, "atkScale": 2}, {"id": "kettle_valley", "name": "주전자 골짜기", "act": 18, "desc": "주전자가 보글보글 끓는 골짜기. 김 칸의 숫자를 잘 보세요.", "theme": {"floorA": "#FFF6E6", "floorB": "#F4E2C4", "bg": "#F8E2CE", "accent": "#D9824E"}, "floors": [{"turns": 27, "enemies": [{"type": "bath_duck", "r": 2, "c": 2}, {"type": "bamboo_panda", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "ember_fox", "r": 2, "c": 1}, {"type": "bath_duck", "r": 1, "c": 3}, {"type": "steam_bun", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "kettle_tanuki", "r": 1, "c": 3}, {"type": "bamboo_panda", "r": 3, "c": 1}, {"type": "ember_fox", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 80, "hpScale": 3, "atkScale": 2}, {"id": "bamboo_bath", "name": "대나무 노천탕", "act": 18, "desc": "대나무 숲 속 노천탕. 스님 판다가 조용히 기다려요.", "theme": {"floorA": "#EEF6E6", "floorB": "#D6E8C8", "bg": "#E3F0D6", "accent": "#5FA868"}, "floors": [{"turns": 27, "enemies": [{"type": "bamboo_panda", "r": 2, "c": 2}, {"type": "ember_fox", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "steam_bun", "r": 2, "c": 1}, {"type": "bamboo_panda", "r": 1, "c": 3}, {"type": "bath_duck", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "bamboo_monk", "r": 1, "c": 3}, {"type": "ember_fox", "r": 3, "c": 1}, {"type": "steam_bun", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 81, "hpScale": 3, "atkScale": 2}, {"id": "lava_steps", "name": "용암 돌다리", "act": 18, "desc": "붉은 용암 위 돌다리. 적 옆의 김은 일부러 남겨 봐요.", "theme": {"floorA": "#FFEDE6", "floorB": "#F8D3C6", "bg": "#FAD7C8", "accent": "#E0704E"}, "floors": [{"turns": 27, "enemies": [{"type": "ember_fox", "r": 2, "c": 2}, {"type": "steam_bun", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 28, "enemies": [{"type": "bath_duck", "r": 2, "c": 1}, {"type": "ember_fox", "r": 1, "c": 3}, {"type": "bamboo_panda", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 40, "enemies": [{"type": "lava_turtle", "r": 1, "c": 3}, {"type": "steam_bun", "r": 3, "c": 1}, {"type": "bath_duck", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 82, "hpScale": 3, "atkScale": 2}, {"id": "cloud_onsen", "name": "구름 온천궁", "act": 18, "desc": "온천 용이 사는 하얀 구름 궁전. 뜨거운 김과 대포가 함께 몰아쳐요.", "theme": {"floorA": "#F2F8FB", "floorB": "#DCEAF1", "bg": "#E6F1F6", "accent": "#5AA6C2"}, "floors": [{"turns": 28, "enemies": [{"type": "steam_bun", "r": 2, "c": 2}, {"type": "bath_duck", "r": 2, "c": 4}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 29, "enemies": [{"type": "bamboo_panda", "r": 2, "c": 1}, {"type": "steam_bun", "r": 1, "c": 3}, {"type": "ember_fox", "r": 2, "c": 5}], "gim": [{"kind": "steam", "n": 5}]}, {"turns": 44, "enemies": [{"type": "steam_dragon", "r": 1, "c": 3}, {"type": "bath_duck", "r": 3, "c": 1}, {"type": "bamboo_panda", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "steam", "n": 5}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 83, "hpScale": 3, "atkScale": 2}, {"id": "dune_gate", "name": "모래언덕 관문", "act": 19, "desc": "노을 협곡의 첫 관문. 모래가 다 떨어지기 전에 모래시계를 뒤집어요.", "theme": {"floorA": "#FFF2E0", "floorB": "#F6DCC0", "bg": "#FCD9C2", "accent": "#E3925A"}, "floors": [{"turns": 28, "enemies": [{"type": "sand_mole", "r": 2, "c": 2}, {"type": "dusk_bat", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "clock_cactus", "r": 2, "c": 1}, {"type": "sand_mole", "r": 1, "c": 3}, {"type": "glow_scarab", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "dune_meerkat", "r": 1, "c": 3}, {"type": "dusk_bat", "r": 3, "c": 1}, {"type": "clock_cactus", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}], "level": 84, "hpScale": 3, "atkScale": 2}, {"id": "vulture_cliff", "name": "노을 독수리 절벽", "act": 19, "desc": "붉게 물든 절벽 길. 폭풍이 오기 직전에 뒤집으면 적에게만 불어요.", "theme": {"floorA": "#FFEAE0", "floorB": "#F8CDBE", "bg": "#F7C6B8", "accent": "#D9705A"}, "floors": [{"turns": 28, "enemies": [{"type": "dusk_bat", "r": 2, "c": 2}, {"type": "clock_cactus", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "glow_scarab", "r": 2, "c": 1}, {"type": "dusk_bat", "r": 1, "c": 3}, {"type": "sand_mole", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "sunset_vulture", "r": 1, "c": 3}, {"type": "clock_cactus", "r": 3, "c": 1}, {"type": "glow_scarab", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "spike", "every": 5, "offset": 1}]}], "level": 85, "hpScale": 3, "atkScale": 2}, {"id": "mirage_oasis", "name": "신기루 오아시스", "act": 19, "desc": "반짝이는 신기루 오아시스. 램프 지니가 길을 흐려요.", "theme": {"floorA": "#F3EEFB", "floorB": "#DED3F3", "bg": "#E8D8F2", "accent": "#8E6CC2"}, "floors": [{"turns": 28, "enemies": [{"type": "clock_cactus", "r": 2, "c": 2}, {"type": "glow_scarab", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "sand_mole", "r": 2, "c": 1}, {"type": "clock_cactus", "r": 1, "c": 3}, {"type": "dusk_bat", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "mirage_genie", "r": 1, "c": 3}, {"type": "glow_scarab", "r": 3, "c": 1}, {"type": "sand_mole", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "cannon", "side": "left", "line": 2, "every": 4, "offset": 1}]}], "level": 86, "hpScale": 3, "atkScale": 2}, {"id": "crystal_canyon", "name": "수정 협곡", "act": 19, "desc": "보랏빛 수정이 박힌 협곡. 모래시계 숫자 1을 노려요.", "theme": {"floorA": "#F1E9FA", "floorB": "#DACBEF", "bg": "#DCC8EC", "accent": "#7F5FB8"}, "floors": [{"turns": 28, "enemies": [{"type": "glow_scarab", "r": 2, "c": 2}, {"type": "sand_mole", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 29, "enemies": [{"type": "dusk_bat", "r": 2, "c": 1}, {"type": "glow_scarab", "r": 1, "c": 3}, {"type": "clock_cactus", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 41, "enemies": [{"type": "crystal_scorpion", "r": 1, "c": 3}, {"type": "sand_mole", "r": 3, "c": 1}, {"type": "dusk_bat", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "meteor", "every": 5, "n": 2, "offset": 1}]}], "level": 87, "hpScale": 3, "atkScale": 2}, {"id": "sandglass_temple", "name": "모래시계 신전", "act": 19, "desc": "시간을 지키는 스핑크스의 신전. 모래시계와 뜨거운 김이 함께 나와요.", "theme": {"floorA": "#FFF3DE", "floorB": "#F4DDB6", "bg": "#F3C9A8", "accent": "#C98A3A"}, "floors": [{"turns": 29, "enemies": [{"type": "sand_mole", "r": 2, "c": 2}, {"type": "dusk_bat", "r": 2, "c": 4}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 30, "enemies": [{"type": "clock_cactus", "r": 2, "c": 1}, {"type": "sand_mole", "r": 1, "c": 3}, {"type": "glow_scarab", "r": 2, "c": 5}], "gim": [{"kind": "hourglass", "n": 2, "cd": 3}]}, {"turns": 45, "enemies": [{"type": "hourglass_sphinx", "r": 1, "c": 3}, {"type": "dusk_bat", "r": 3, "c": 1}, {"type": "clock_cactus", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "hourglass", "n": 2, "cd": 3}, {"kind": "steam", "n": 5}]}], "level": 88, "hpScale": 3, "atkScale": 2}]);
+ACTS.push(...[{"id": "steamisle", "title": "김서린 온천섬", "subtitle": "보글보글 김 칸, 뜨거워지기 전에 지나가요", "icon": "♨️", "recommended": "56~60", "color": "#FFC9B0", "last": "cloud_onsen", "part": 3}, {"id": "duskcanyon", "title": "노을 모래시계 협곡", "subtitle": "모래폭풍이 오기 전에 모래시계를 뒤집어요", "icon": "⏳", "recommended": "60~64", "color": "#F7C6A0", "last": "sandglass_temple", "part": 3}]);
 // v9.59: 3부 최종장 20막 (🗼 등대 빛줄기 · 등대 레이저)
 DUNGEONS.push(...[{"id": "starfall_pier", "name": "별똥 부두", "act": 20, "desc": "별똥별이 내려앉는 부두. 등대 빛줄기를 3칸 이상 따라가면 레이저가 나가요.", "theme": {"floorA": "#EEF1FF", "floorB": "#D8DEF7", "bg": "#C9D3F2", "accent": "#6F7FD0"}, "floors": [{"turns": 29, "enemies": [{"type": "star_jelly", "r": 2, "c": 2}, {"type": "lamp_moth", "r": 2, "c": 4}], "gim": [{"kind": "lighthouse"}]}, {"turns": 30, "enemies": [{"type": "tide_seal", "r": 2, "c": 1}, {"type": "star_jelly", "r": 1, "c": 3}, {"type": "compass_crab", "r": 2, "c": 5}], "gim": [{"kind": "lighthouse"}]}, {"turns": 42, "enemies": [{"type": "foghorn_whale", "r": 1, "c": 3}, {"type": "lamp_moth", "r": 3, "c": 1}, {"type": "tide_seal", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lighthouse"}]}], "level": 89, "hpScale": 3, "atkScale": 2}, {"id": "foghorn_reef", "name": "안개고동 암초", "act": 20, "desc": "뿌우— 안개고동이 울리는 암초. 빛줄기가 매 턴 빙글 돌아요.", "theme": {"floorA": "#EAF3FB", "floorB": "#CFE1F2", "bg": "#BCD3EC", "accent": "#4F8CC8"}, "floors": [{"turns": 29, "enemies": [{"type": "lamp_moth", "r": 2, "c": 2}, {"type": "tide_seal", "r": 2, "c": 4}], "gim": [{"kind": "lighthouse"}]}, {"turns": 30, "enemies": [{"type": "compass_crab", "r": 2, "c": 1}, {"type": "lamp_moth", "r": 1, "c": 3}, {"type": "star_jelly", "r": 2, "c": 5}], "gim": [{"kind": "lighthouse"}]}, {"turns": 42, "enemies": [{"type": "beacon_owl", "r": 1, "c": 3}, {"type": "tide_seal", "r": 3, "c": 1}, {"type": "compass_crab", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lighthouse"}]}], "level": 90, "hpScale": 3, "atkScale": 2}, {"id": "nebula_stairs", "name": "성운 계단", "act": 20, "desc": "별가루가 흩날리는 나선 계단. 불가사리 기사가 지키고 있어요.", "theme": {"floorA": "#F3EEFF", "floorB": "#DED4F7", "bg": "#D2C6F0", "accent": "#8A6CD2"}, "floors": [{"turns": 29, "enemies": [{"type": "tide_seal", "r": 2, "c": 2}, {"type": "compass_crab", "r": 2, "c": 4}], "gim": [{"kind": "lighthouse"}]}, {"turns": 30, "enemies": [{"type": "star_jelly", "r": 2, "c": 1}, {"type": "tide_seal", "r": 1, "c": 3}, {"type": "lamp_moth", "r": 2, "c": 5}], "gim": [{"kind": "lighthouse"}]}, {"turns": 42, "enemies": [{"type": "starfish_knight", "r": 1, "c": 3}, {"type": "compass_crab", "r": 3, "c": 1}, {"type": "star_jelly", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lighthouse"}]}], "level": 91, "hpScale": 3, "atkScale": 2}, {"id": "lens_gallery", "name": "등대 렌즈 회랑", "act": 20, "desc": "커다란 렌즈가 빛을 모으는 회랑. 빛줄기 방향을 읽어요.", "theme": {"floorA": "#FFF8EA", "floorB": "#F4E6C8", "bg": "#E8DDF2", "accent": "#D9A23C"}, "floors": [{"turns": 29, "enemies": [{"type": "compass_crab", "r": 2, "c": 2}, {"type": "star_jelly", "r": 2, "c": 4}], "gim": [{"kind": "lighthouse"}]}, {"turns": 30, "enemies": [{"type": "lamp_moth", "r": 2, "c": 1}, {"type": "compass_crab", "r": 1, "c": 3}, {"type": "tide_seal", "r": 2, "c": 5}], "gim": [{"kind": "lighthouse"}]}, {"turns": 42, "enemies": [{"type": "nebula_ray", "r": 1, "c": 3}, {"type": "star_jelly", "r": 3, "c": 1}, {"type": "lamp_moth", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lighthouse"}]}], "level": 92, "hpScale": 3, "atkScale": 2}, {"id": "beacon_top", "name": "별빛 등대 꼭대기", "act": 20, "desc": "별바다를 비추는 등대 꼭대기. 어둠안개 해룡이 빛을 삼키고 있어요.", "theme": {"floorA": "#F1F0FF", "floorB": "#DCDAF5", "bg": "#B9BDE8", "accent": "#5A5FB8"}, "floors": [{"turns": 30, "enemies": [{"type": "star_jelly", "r": 2, "c": 2}, {"type": "lamp_moth", "r": 2, "c": 4}], "gim": [{"kind": "lighthouse"}]}, {"turns": 31, "enemies": [{"type": "tide_seal", "r": 2, "c": 1}, {"type": "star_jelly", "r": 1, "c": 3}, {"type": "compass_crab", "r": 2, "c": 5}], "gim": [{"kind": "lighthouse"}]}, {"turns": 46, "enemies": [{"type": "fog_leviathan", "r": 1, "c": 3}, {"type": "lamp_moth", "r": 3, "c": 1}, {"type": "tide_seal", "r": 3, "c": 5}], "boss": true, "gim": [{"kind": "lighthouse"}, {"kind": "steam", "n": 4}]}], "level": 93, "hpScale": 3, "atkScale": 2}]);
 ACTS.push(...[{"id": "starsea", "title": "별바다 등대섬", "subtitle": "회전하는 등대 빛줄기를 따라 별빛 레이저를 쏘아요", "icon": "🗼", "recommended": "64~68", "color": "#C3CCF4", "last": "beacon_top", "part": 3}]);
@@ -4985,6 +4986,7 @@ function moonInit(b,d){
 }
 
 
+const G11 = { steamN: 4, hotMe: 0.15, hotMob: 0.18, hotBoss: 0.04, stMe: 0.16, stMob: 0.08, stBoss: 0.03, stMobGood: 0.25, stBossGood: 0.08, zapMe: 0.10 };   // v9.98.11 기믹 힘 (최대 체력 비율)
 class Battle {
   constructor({ dungeon, partyIds, levels = {}, rng, hooks = {}, wait, bonus = {}, mods = null }) {
     this.d = dungeon; this.rng = rng; this.mods = mods || {};
@@ -5333,6 +5335,48 @@ class Battle {
       !this.gims.some(g=>g.armed?.some(q=>q.r===r&&q.c===c)||g.cells?.some(([a,b])=>a===r&&b===c))&&
       !this.aliveEnemies().some(e=>e.zone?.some(q=>q.r===r&&q.c===c)));
   }
+  // ── v9.98.11 숫자가 붙은 김 칸 · 모래시계 뒤집기 ──
+  async hotBurst11() {
+    if (!this.steam || !this.steam.size) return;
+    const cols = this.board.cols, pop = [];
+    for (const k of [...this.steam]) { const t = (this.steamT.get(k) || 3) - 1; this.steamT.set(k, t); if (t <= 0) { pop.push({ r: Math.floor(k / cols), c: k % cols }); this.steam.delete(k); this.steamT.delete(k); } }
+    if (!pop.length) return;
+    this.hotFx = { cells: pop, at: performance.now() };
+    for (const q of pop) this.hooks.popup(q.r < this.board.rows - 2 ? q.r + 1.7 : q.r + 0.4, Math.min(cols - 1.6, Math.max(0.6, q.c)), '앗 뜨거!', '#E8503A', { big: true }); this.hooks.sfx('boom'); this.hooks.shake(9);
+    await this.wait(400);
+    const near = (o) => pop.some((q) => cheb(q, o) <= 1), hit = this.aliveEnemies().filter(near);
+    if (hit.length) {
+      this.beginDamageBatch();
+      for (const e of hit) { this.damageEnemy(e, Math.max(1, Math.round(e.maxHp * (e.boss ? G11.hotBoss : G11.hotMob))), { color: 'fire', big: true }); if (e.hp <= 0) this.stats.gimKills++; }
+      this.endDamageBatch(); this.stats.hotHits = (this.stats.hotHits || 0) + hit.length;
+    }
+    if (near(this.player)) { this.stats.hotMe = (this.stats.hotMe || 0) + 1; this.damagePlayer(Math.round(this.maxHp * G11.hotMe)); }
+    this.hooks.update(); await this.wait(420);
+  }
+  async sandstorm11(good) {   // good: 마지막 1턴에 뒤집음 → 적에게만
+    this.stormFx = { at: performance.now(), good, at11: this.aliveEnemies().map((e) => ({ r: e.r, c: e.c, boss: e.boss })) };
+    this.hooks.popup(this.board.rows - 1.3, (this.board.cols - 1) / 2, good ? '폭풍이 적에게만!' : '모래폭풍이다!', good ? '#C9771A' : '#D8432F', { big: true });
+    this.hooks.sfx(good ? 'skill' : 'rage'); this.hooks.shake(good ? 7 : 11);
+    await this.wait(560);
+    const al = this.aliveEnemies(), k = good ? [G11.stMobGood, G11.stBossGood] : [G11.stMob, G11.stBoss];
+    this.beginDamageBatch();
+    for (const e of al) { this.damageEnemy(e, Math.max(1, Math.round(e.maxHp * k[e.boss ? 1 : 0])), { color: 'light', big: true }); if (e.hp <= 0) this.stats.gimKills++; }
+    this.endDamageBatch();
+    const s = good ? 'stormGood' : 'stormBad'; this.stats[s] = (this.stats[s] || 0) + 1;
+    if (!good) this.damagePlayer(Math.round(this.maxHp * G11.stMe));
+    this.hooks.update(); await this.wait(620);
+  }
+  async gimTurn11() {   // 적 차례 직전: 김 칸 숫자와 모래가 줄어든다
+    await this.hotBurst11();
+    const h = this.hourglasses && this.hourglasses[0];
+    if (h && this.hp > 0) {
+      if (h.flipped) h.left = this.hgMax + 1;
+      if (--h.left <= 0) { h.left = this.hgMax; h.flip = performance.now(); await this.sandstorm11(false); }
+    }
+    if (this.hp <= 0) { this.hooks.sfx('lose'); await this.wait(700); this.result = { win: false, stats: this.stats }; this.hooks.end(this.result); return true; }
+    if (this.enemies.some((e) => e.hp <= 0)) return this.checkFloorClear();
+    return false;
+  }
   steamAt(r, c) { return !!(this.steam && this.board.inside(r, c) && this.steam.has(r * this.board.cols + c)); }
   resolvedColor85(path) {
     return this.pathColorOf(path) || (path.some(q=>this.flowerAt83(q.r,q.c))?'wood':this.board.get(path[0].r,path[0].c).color);
@@ -5346,39 +5390,27 @@ class Battle {
       if (!near) out.push({ r, c });
     }
     if (!out.length) return null;
-    const p = out[this.rng.int(out.length)]; this.steam.add(p.r * cols + p.c); return p;
+    // 나나 적의 두 칸 안에 주로 피어나야 "지울까, 터뜨릴까"를 고르게 된다
+    for (let i = out.length - 1; i >= 0; i--) if (out[i].r < 1) out.splice(i, 1);   // 맨 윗줄은 물줄기가 잘려서 뺀다
+    if (!out.length) return null;
+    const near11 = out.filter((q) => cheb(q, this.player) <= 2 || this.aliveEnemies().some((e) => cheb(q, e) <= 1)), from = near11.length && this.rng.next() < 0.75 ? near11 : out;
+    const p = from[this.rng.int(from.length)]; this.steam.add(p.r * cols + p.c); this.steamT.set(p.r * cols + p.c, 3); return p;
   }
   steamTick() {
     if (!this.steam) return;
-    let n = 0; while (this.steam.size < this.steamN && n < 8) { const p = this.addSteam(); if (!p) break; this.hooks.burst(p.r, p.c, 'water', 4); n++; }
-    if (n) { this.hooks.banner('♨️ 따끈한 김이 다시 피어올랐어요', 'fire', true); this.hooks.sfx('sparkle'); }
+    let n = 0; while (this.steam.size < this.steamN && n < 2) { const p = this.addSteam(); if (!p) break; this.hooks.burst(p.r, p.c, 'water', 4); n++; }
+
   }
   hourglassAt(r, c) { return (this.hourglasses || []).find((h) => h.r === r && h.c === c); }
-  placeHourglasses(n, cd, take) {
-    this.hourglasses = []; this.hgCd = cd || 3;
-    for (let k = 0; k < n; k++) { const p = take(2, (q) => q.r >= 2 && q.r <= this.board.rows - 2 && !(this.hourglasses || []).some((h) => cheb(h, q) < 3)); if (p) this.hourglasses.push({ r: p.r, c: p.c, ready: true, cd: 0 }); }
+  placeHourglass11(take) {
+    this.hourglasses = []; this.hgMax = 5;
+    const p = take(2, (q) => q.r >= 1 && q.r <= this.board.rows - 2); if (p) this.hourglasses.push({ r: p.r, c: p.c, left: this.hgMax });
   }
-  hourglassTick() {
-    for (const h of this.hourglasses || []) if (!h.ready && --h.cd <= 0) { h.ready = true; h.flip = performance.now(); this.hooks.burst(h.r, h.c, 'light', 6); this.hooks.popup(h.r, h.c, '⏳ 다시 채워졌어요', '#C98A3A'); }
-  }
-  async echoFire() {   // 지난 턴 모래시계에 기록된 공격을 50% 위력으로 다시 울린다
-    const E = this.echo; this.echo = null;
-    if (!E || !this.aliveEnemies().length) return;
-    this.hooks.banner('⏳ 모래시계 메아리! 지난 공격이 50% 위력으로 다시 울려요', 'light', true); this.hooks.sfx('skill');
-    const tgt = new Map();
-    for (const h of E.hits) {
-      let e = h.e.hp > 0 && this.enemies.includes(h.e) ? h.e : null;
-      if (!e) { const al = this.aliveEnemies(); if (!al.length) break; e = this.nearest(al); }
-      tgt.set(e, (tgt.get(e) || 0) + h.d);
-    }
-    this.echoFx = { at: performance.now(), cells: [...tgt.keys()].map((e) => ({ r: e.r, c: e.c })), from: E.from };
-    await this.wait(380); this.hooks.shake(7);
-    let sum = 0; this.beginDamageBatch();
-    for (const [e, dmg] of tgt) { const v = Math.max(1, dmg); this.hooks.burst(e.r, e.c, 'light', 12); this.damageEnemy(e, v, { color: E.color, big: true, raw: true, echo: true }); sum += v; if (e.hp <= 0) this.stats.gimKills++; }
-    this.endDamageBatch();
-    for (const e of tgt.keys()) this.hooks.popup(e.r, e.c, '⏳ 메아리!', '#C98A3A', { delay: 180 });
-    this.stats.echoes = (this.stats.echoes || 0) + 1; this.stats.echoDmg = (this.stats.echoDmg || 0) + sum; this.lastEcho = { sum, n: tgt.size };
-    this.hooks.sfx('hit', 4); this.hooks.update(); await this.wait(320);
+  hourglassTick() {   // 뒤집은 모래시계는 조금 떨어진 다른 칸으로 옮겨 간다
+    const h = this.hourglasses[0]; if (!h || !h.flipped) return; h.flipped = false;
+    const f = this.freeCells(3).filter((q) => q.r >= 1 && q.r <= this.board.rows - 2 && cheb(q, this.player) <= 4 && !this.steamAt(q.r, q.c));
+    if (f.length) { const q = f[this.rng.int(f.length)]; h.r = q.r; h.c = q.c; }
+    h.flip = performance.now(); this.hooks.burst(h.r, h.c, 'light', 6);
   }
   // ── v9.59 3부 20막 🗼 등대 빛줄기 · 등대 레이저 ──
   beamDirs() { return [[0, 1], [1, 1], [1, 0], [1, -1]]; }
@@ -5436,7 +5468,7 @@ class Battle {
   placeStatics() {
     this.ice = new Set(); this.locks = []; this.portals = []; this.belt = null; this.chest = null; this.chestSeen = false; this.winds = []; this.starsG = null; this.aurora = null; this.auroraRes = null; this.resMul = 1; this.frost = []; this.frostN = 0; this.frostCd = 0; this.auroraPending = false; this.conveyors = []; this.lotus = false; this.lanternMode = false; this.lanternPending = false; this.lanternDone = false;
     this.tide = null; this.shells = []; this.puddles = null; this.puddleRain = 0; this.rainT = 0; this.zapPending = null; this.zapFx = null;   // v9.57
-    this.steam = null; this.steamN = 0; this.steamPuff = []; this.hourglasses = []; this.echo = null; this.echoRec = null; this.echoFx = null;   // v9.58
+    this.steam = null; this.steamN = 0; this.steamPuff = []; this.hourglasses = []; this.hotFx = null; this.stormFx = null;
     this.beacon = null; this.laserFx = null; this.beamN = 0;   // v9.59
     const take = (minDist, ok) => { const f = this.freeCells(minDist).filter(ok || (() => true)); return f.length ? f[this.rng.int(f.length)] : null; };
     for (const g of (this.floor.gim || [])) {
@@ -5457,9 +5489,9 @@ class Battle {
       else if (g.kind === 'puddle') { this.puddles = new Set(); this.puddleRain = g.rain || 4; this.rainT = this.puddleRain; this.placePuddles(g.n || 4); }
     }
     for (const g of (this.floor.gim || [])) if (g.kind === 'tide') { this.tide = { every: g.cycle || 3, t: g.cycle || 3, high: false, anim: 0 }; this.placeShells(2); }   // v9.57 썰물로 시작
-    for (const g of (this.floor.gim || [])) if (g.kind === 'hourglass') this.placeHourglasses(g.n || 2, g.cd || 3, take);   // v9.58
+    for (const g of (this.floor.gim || [])) if (g.kind === 'hourglass') this.placeHourglass11(take);
     for (const g of (this.floor.gim || [])) if (g.kind === 'lighthouse') this.placeBeacon(take);   // v9.59
-    for (const g of (this.floor.gim || [])) if (g.kind === 'steam') { this.steam = new Set(); this.steamN = g.n || 5; for (let k = 0; k < this.steamN; k++) this.addSteam(); }
+    for (const g of (this.floor.gim || [])) if (g.kind === 'steam') { this.steam = new Set(); this.steamT = new Map(); this.steamN = Math.min(G11.steamN, g.n || G11.steamN); for (let k = 0; k < this.steamN; k++) { const q = this.addSteam(); if (q && k % 2) this.steamT.set(q.r * this.board.cols + q.c, 2); } }
   }
   lootGems(m) { return Math.max(10, Math.round((8 + Math.min(10, this.d.act || 1) * 3) * m / 10) * 10); }
   openLock(l) {
@@ -5512,6 +5544,10 @@ class Battle {
     if (this.lanternPending && this.aliveEnemies().length) { this.lanternPending = false; this.lanternDone = true; await this.lanternBlast(); }
     if (this.auroraPending && this.aliveEnemies().length) { this.auroraPending = false; await this.auroraBurst(); }
     if (this.zapPending && this.aliveEnemies().length) { const k = this.zapPending; this.zapPending = null; await this.puddleZap(k); } else this.zapPending = null;
+    if (this.puddleAt(p.r, p.c)) {   // v9.98.11 웅덩이 위에서 멈추면 나도 찌릿 (이걸로 쓰러지지는 않는다)
+      const d = Math.min(this.hp - 1, Math.round(this.maxHp * G11.zapMe)); this.stats.zapMe = (this.stats.zapMe || 0) + 1;
+      this.hooks.burst(p.r, p.c, 'light', 9); this.hooks.popup(p.r, p.c, '앗, 나도 찌릿!', '#B8901A', { big: true }); if (d > 0) this.damagePlayer(d); await this.wait(200);
+    }
   }
   aliveEnemies() { return this.enemies.filter((e) => e.hp > 0); }
   enemyAt(r, c) { return this.enemies.find((e) => e.hp > 0 && e.r === r && e.c === c); }
@@ -5547,6 +5583,7 @@ class Battle {
     const last = path.length ? path[path.length - 1] : this.player;
     if (cheb(last, { r, c }) !== 1) return false;
     if (path.length) { const w = this.windAt(last.r, last.c); if (w && r === last.r + w.dr && c === last.c + w.dc) return true; }   // v9.42 순풍: 바람 칸 다음(화살표 쪽) 칸은 색이 달라도 이어진다
+    if (this.steam && this.steamAt(r, c) && path.some((q) => this.steamAt(q.r, q.c))) return false;
     if (path.length) { if (this.steamAt(r, c)||this.flowerAt83(r,c)) return true; const pc = this.pathColorOf(path); return !pc || this.board.get(r, c).color === pc; }   // v9.58 ♨️ 김 칸은 어떤 색과도 이어진다
     return true;
   }
@@ -5629,7 +5666,6 @@ class Battle {
     if (e.hp <= 0) return;
     if (!opts.raw) dmg = this.krAdj(e, dmg, opts);
     if (e.vuln997 && !opts.raw) dmg = Math.max(1, Math.round(dmg * (1 + e.vuln997.ratio)));
-    if (this.echoRec && !opts.echo) this.echoRec.set(e, (this.echoRec.get(e) || 0) + dmg);   // v9.58 모래시계 기록
     e.hp = Math.max(0, e.hp - dmg);
     if (e.hp === 0) this.stats.kills++;
     if (e.hp === 0 && (e.boss || e.def.raid)) this.hooks.hitstop(90);
@@ -5699,9 +5735,9 @@ class Battle {
     this.enhN997 = 0;
     if (this.espresso997) { this.espresso997 = false; this.free997 = true; }
     if(this.luna){this.luna.turn++;this.luna.walking=true}
-    if (this.echo) { await this.echoFire(); if (await this.checkFloorClear()) { this.busy = false; this.hooks.update(); return; } }   // v9.58 ⏳ 지난 턴 메아리
+
     const color = this.resolvedColor85(path);
-    this.echoRec = this.hourglasses && this.hourglasses.length ? new Map() : null; this.echoFrom = null; this.beamN = 0;
+    this.beamN = 0; this.flip11 = false;
     const S = CONFIG.speed;
     let combo = 0;
     const basicHitCounts = new Map();
@@ -5738,8 +5774,8 @@ class Battle {
       if (this.puddles && this.puddleAt(p.r, p.c)) this.zapKeys.add(p.r * this.board.cols + p.c);   // v9.57 웅덩이 전도
       { const sh = this.shellAt(p.r, p.c); if (sh) this.takeShell(sh); }
       if(this.flowers83.delete(p.r*this.board.cols+p.c)) this.heal(Math.round(this.maxHp*.06));
-      if (this.steamAt(p.r, p.c)) { this.steam.delete(p.r * this.board.cols + p.c); this.steamPuff.push({ r: p.r, c: p.c, at: performance.now() }); this.hooks.burst(p.r, p.c, 'water', 7); this.hooks.popup(p.r, p.c, '♨️ 만능 연결!', '#D9704E'); this.stats.steamUsed = (this.stats.steamUsed || 0) + 1; }   // v9.58
-      { const hg = this.hourglassAt(p.r, p.c); if (hg && hg.ready && this.echoRec && !this.echoFrom) { hg.ready = false; hg.cd = this.hgCd || 3; hg.flip = performance.now(); this.echoFrom = { r: p.r, c: p.c }; this.hooks.burst(p.r, p.c, 'light', 8); this.hooks.popup(p.r, p.c, '⏳ 공격 기록!', '#C98A3A', { big: true }); this.hooks.sfx('sparkle'); } }
+      if (this.steamAt(p.r, p.c)) { this.steam.delete(p.r * this.board.cols + p.c); this.steamT.delete(p.r * this.board.cols + p.c); this.steamPuff.push({ r: p.r, c: p.c, at: performance.now() }); this.hooks.burst(p.r, p.c, 'water', 7); this.hooks.popup(p.r, p.c, '♨️ 만능 연결!', '#D9704E'); this.stats.steamUsed = (this.stats.steamUsed || 0) + 1; }   // v9.58
+      { const hg = this.hourglassAt(p.r, p.c); if (hg && !hg.flipped) { this.flip11 = hg.left === 1; hg.flipped = true; hg.left = this.hgMax; hg.flip = performance.now(); this.stats.flips = (this.stats.flips || 0) + 1; this.hooks.burst(p.r, p.c, 'light', 8); this.hooks.popup(p.r, p.c, this.flip11 ? '⏳ 딱 맞췄어!' : '⏳ 휙! 뒤집기', '#C98A3A', { big: true }); this.hooks.sfx('sparkle'); } }
       if (this.beacon && this.beamAt(p.r, p.c)) { this.beamN++; this.hooks.popup(p.r, p.c, '🗼 빛 ' + this.beamN + (this.beamN === 3 ? ' 레이저 준비!' : ''), '#B07A12', { big: this.beamN === 3 }); }   // v9.59
       if (this.windAt(p.r, p.c)) { windSoFar++; this.hooks.popup(p.r, p.c, '🌬️ 순풍 +2!', '#2F86C8', { big: true }); this.hooks.sfx('sparkle'); }
       if (this.frost && this.frost.length) for (const q of this.frost.filter((f) => Math.abs(f.r - p.r) + Math.abs(f.c - p.c) === 1)) await this.breakFrost(q);
@@ -5851,8 +5887,8 @@ class Battle {
     if (this.mods.star && len >= 8 && this.aliveEnemies().length) await this.krStarfall();
     await this.endMoveFx(path, start);
     if (this.beacon && this.beamN >= 3 && this.aliveEnemies().length) await this.beaconLaser(this.beamN);   // v9.59 등대 레이저
-    if (this.echoRec && this.echoFrom) { if (this.echoRec.size) { const hits = [...this.echoRec].map(([e, v]) => ({ e, d: Math.round(v * 0.5) })); this.echo = { hits, color, from: this.echoFrom, total: hits.reduce((a, h) => a + h.d, 0) }; this.stats.echoRecorded = (this.stats.echoRecorded || 0) + 1; this.hooks.banner('⏳ 모래시계에 공격을 담았어요! 다음 턴에 50% 메아리', 'light', true); } else this.hooks.popupPlayer('⏳ 담을 공격이 없었어요', '#8E6CC2'); }
-    this.echoRec = null;
+    if (this.flip11 && this.aliveEnemies().length) await this.sandstorm11(true);
+    this.flip11 = false;
     this.board.clearAndDrop(path);
     if (this.dropEffect) {
       if (this.dropEffect.kind === 'all' || --this.dropEffect.turns <= 0) this.dropEffect=null;
@@ -5949,13 +5985,13 @@ class Battle {
     return out;
   }
   gimIntro() {
-    const k = [...new Set((this.floor.gim || []).map((g) => g.kind))], N = { cannon: '벽 대포', spike: '가시 함정', meteor: '별똥별', ice: '얼음 바닥', lock: '자물쇠', portal: '순간이동', belt: '컨베이어 줄', wind: '순풍 화살표', stars: '별자리', auroraRes: '오로라 공명', frost: '얼음 껍질', tide: '밀물·썰물', puddle: '빗물 웅덩이', steam: '증기 만능 블록', hourglass: '모래시계 메아리', lighthouse: '등대 빛줄기' };
+    const k = [...new Set((this.floor.gim || []).map((g) => g.kind))], N = { cannon: '벽 대포', spike: '가시 함정', meteor: '별똥별', ice: '얼음 바닥', lock: '자물쇠', portal: '순간이동', belt: '컨베이어 줄', wind: '순풍 화살표', stars: '별자리', auroraRes: '오로라 공명', frost: '얼음 껍질', tide: '밀물·썰물', puddle: '빗물 웅덩이', steam: '보글보글 김 칸', hourglass: '모래시계 뒤집기', lighthouse: '등대 빛줄기' };
     const ex = [];
     if (this.beacon) ex.push('🗼 빛줄기 칸을 한 번에 3칸 이상 지나면 등대 레이저가 그 줄 전체를 꿰뚫어요! 빛줄기는 3턴마다 방향을 바꿔요 (등대 옆 숫자 = 회전까지 남은 턴).');
-    if (this.steam) ex.push('♨️ 김 서린 칸은 어떤 색 체인과도 이어지는 만능 블록!');
-    if (this.hourglasses && this.hourglasses.length) ex.push('⏳ 모래시계를 지나 공격하면 다음 턴에 50% 메아리 공격!');
+    if (this.steam) ex.push('♨️ 김 칸은 한 줄에 한 칸만! 숫자가 0이 되면 주변이 앗 뜨거!');
+    if (this.hourglasses && this.hourglasses.length) ex.push('⏳ 모래가 다 떨어지기 전에 모래시계를 지나가 뒤집어요!');
     if (this.tide) ex.push('🌊 3턴마다 밀물·썰물! 밀물엔 아래 두 줄이 잠기고 적이 파도에 휩쓸려요');
-    if (this.puddles) ex.push('💧 웅덩이를 지나면 이어진 웅덩이 근처 적 전원 찌릿!');
+    if (this.puddles) ex.push('💧 웅덩이를 지나면 이어진 웅덩이 근처 적 전원 찌릿! 위에서 멈추면 나도 찌릿');
     if (this.lotus) ex.push('🪷 연잎에서 멈추면 짝 연잎으로 폴짝');
     if (this.lanternMode) ex.push('🏮 같은 색으로 등불 옆을 지나 모두 켜면 전체 공격');
     if (this.auroraRes) ex.push('위 안내판의 오로라 색 타일로 공격하면 피해 ×1.5');
@@ -6008,6 +6044,7 @@ class Battle {
   }
   async enemyPhase() {
     if (await this.fireGims()) return true;
+    if (await this.gimTurn11() || this.result) return true;
     const r = await this.enemyPhase0();
     if (r || this.result) return r;
     this.tickGims();
@@ -21153,6 +21190,93 @@ g.restore()
 }
 
 const ENH_COL98={fire:{top:'#FF7A62',main:'#FA4A35',low:'#E23420',glow:'#FF9A6E',rim:'#E0402B',edge:'#B02A18'},water:{top:'#4FB6FA',main:'#1F8FE6',low:'#1676CC',glow:'#6FE0FF',rim:'#1E83D2',edge:'#11599A'},wood:{top:'#6ACB55',main:'#38A62B',low:'#2A8C20',glow:'#A8F07A',rim:'#379A2B',edge:'#226B19'},light:{top:'#FFD02E',main:'#FFB300',low:'#F59A00',glow:'#FFE96B',rim:'#F0A000',edge:'#BC7400'},dark:{top:'#9A72EC',main:'#7A4BDB',low:'#6436C2',glow:'#C99BFF',rim:'#7348CC',edge:'#4B2A96'}};
+const FXI = '#574354', TAU12 = Math.PI * 2, cl12 = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const backOut12 = (t) => { const c = 1.9; t = cl12(t) - 1; return 1 + (c + 1) * t * t * t + c * t * t; };
+function puffs12(ctx, L, fill, shade, lw) {   // 동글동글한 뭉치를 한 덩어리로 (외곽선 → 채움 → 아래쪽 그늘 → 윗빛)
+  ctx.strokeStyle = FXI; ctx.lineWidth = lw * 2;
+  for (const [x, y, r] of L) if (r > 0) { ctx.beginPath(); ctx.arc(x, y, r, 0, TAU12); ctx.stroke(); }
+  ctx.fillStyle = shade; for (const [x, y, r] of L) if (r > 0) { ctx.beginPath(); ctx.arc(x, y, r, 0, TAU12); ctx.fill(); }
+  ctx.fillStyle = fill; for (const [x, y, r] of L) if (r > 0) { ctx.beginPath(); ctx.arc(x - r * 0.08, y - r * 0.16, r * 0.84, 0, TAU12); ctx.fill(); }
+}
+function drop12(ctx, x, y, r, a, lw) {   // 날아가는 물방울 (a: 날아가는 방향)
+  ctx.save(); ctx.translate(x, y); ctx.rotate(a); ctx.beginPath(); ctx.moveTo(-r * 2.1, 0); ctx.quadraticCurveTo(-r * 0.7, -r * 0.95, 0, -r); ctx.arc(0, 0, r, -Math.PI / 2, Math.PI / 2); ctx.quadraticCurveTo(-r * 0.7, r * 0.95, -r * 2.1, 0); ctx.closePath();
+  ctx.fillStyle = '#A6E0F7'; ctx.fill(); ctx.strokeStyle = FXI; ctx.lineWidth = lw; ctx.stroke(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(r * 0.25, -r * 0.3, r * 0.32, 0, TAU12); ctx.fill(); ctx.restore();
+}
+// 간헐천: 바닥이 부글 → 물기둥이 솟고 → 양옆으로 휘어 떨어진다
+function geyser12(ctx, x, y, C, age, time, H) {
+  const lw = Math.max(1.6, C * 0.036), up = age < 0.16 ? 0 : age < 0.38 ? backOut12((age - 0.16) / 0.22) : age < 0.66 ? 1 + Math.sin(time * 26) * 0.02 : Math.max(0, 1 - Math.pow((age - 0.66) / 0.24, 1.7)), fade = cl12((1 - age) / 0.22);
+  ctx.save(); ctx.lineJoin = ctx.lineCap = 'round';
+  // 바닥에 퍼지는 뜨거운 물
+  const sp = cl12((age - 0.18) / 0.3), R = C * (0.42 + 1.05 * (1 - Math.pow(1 - sp, 3)));
+  const blob = (k, w) => { ctx.beginPath(); for (let i = 0; i <= 72; i++) { const a = i / 72 * TAU12, q = R * k * (1 + Math.sin(a * 5 + time * 3) * w); ctx[i ? 'lineTo' : 'moveTo'](x + Math.cos(a) * q, y + Math.sin(a) * q * 0.94); } ctx.closePath(); };
+  ctx.globalAlpha = fade * 0.8; blob(1, 0.03); ctx.fillStyle = '#A9E3F7'; ctx.fill(); ctx.globalAlpha = fade * 0.8; ctx.strokeStyle = '#fff'; ctx.lineWidth = lw * 1.5; ctx.stroke();
+  ctx.globalAlpha = fade * 0.5; blob(0.68, 0.05); ctx.strokeStyle = '#fff'; ctx.lineWidth = lw; ctx.stroke(); ctx.globalAlpha = fade * 0.45; blob(0.45, 0.06); ctx.fillStyle = '#D9F5FF'; ctx.fill();
+  ctx.globalAlpha = 1;
+  // 피어오르는 김
+  for (let i = 0; i < 7; i++) { const t = cl12((age - 0.22 - i * 0.05) / 0.62); if (t <= 0 || t >= 1) continue; const s = i % 2 ? 1 : -1; ctx.globalAlpha = Math.sin(t * Math.PI) * 0.6; ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(x + s * C * (0.3 + i * 0.07 + t * 0.25), y - H * (0.15 + t * 0.95), C * (0.13 + t * 0.2), 0, TAU12); ctx.fill(); }
+  ctx.globalAlpha = 1;
+  const h = H * up, top = y - h, by = y + C * 0.16, wob = (s) => Math.sin(s * 8 - time * 17) * C * 0.02 * s;
+  if (up > 0.03) {
+    // 휘어 떨어지는 물갈래 (기둥 뒤)
+    // 물 전체를 한 덩어리로: 기둥 + 휘어 떨어지는 갈래 + 꼭대기 물보라 (외곽선 먼저, 채움은 나중)
+    const N = 14, hw = (s) => C * (0.45 + 0.55 * Math.min(1, up)) * (0.33 - 0.15 * Math.sin(Math.min(1, s * 1.1) * Math.PI * 0.6) + 0.07 * s * s * s), TX = x + wob(1), L = [], hi = [];
+    const jet = (dir, reach, rise, fall, r0, r1, ph) => { const line = []; for (let i = 0; i <= 28; i++) { const t = i / 28, X = TX + dir * C * up * reach * (1.35 * t - 0.35 * t * t), YY = top + C * 0.08 + C * up * (-4 * rise * t * (1 - t) + fall * t * t); L.push([X, YY, C * (r0 + (r1 - r0) * t + Math.sin(t * 13 - time * 20 + ph) * 0.012) * Math.min(1, up + 0.1)]); if (i > 3 && i < 22) line.push([X - dir * C * 0.01, YY - C * r0 * 0.42]); } hi.push(line); };
+    const w0 = Math.sin(time * 13) * 0.04; jet(-1, 0.78, 0.2, 0.86 + w0, 0.12, 0.15, 0); jet(1, 0.78, 0.2, 0.74 - w0, 0.12, 0.15, 2); jet(-1, 0.44, 0.27, 0.42 - w0, 0.12, 0.12, 4); jet(1, 0.44, 0.27, 0.5 + w0, 0.12, 0.12, 5);
+    for (const [a, l, r] of [[-1.57, 0.42, 0.13], [-2.05, 0.38, 0.11], [-1.1, 0.36, 0.115], [-2.5, 0.33, 0.09], [-0.65, 0.33, 0.09]]) for (let i = 0; i <= 6; i++) { const q = i / 6 * l * up * (1 + Math.sin(time * 17 + a * 5) * 0.12); L.push([TX + Math.cos(a) * q * C, top + C * 0.06 + Math.sin(a) * q * C, C * r * up * (1.15 - 0.35 * Math.sin(i / 6 * Math.PI))]); }
+    const trunk = () => { ctx.beginPath(); for (let i = 0; i <= N; i++) { const s = i / N; ctx[i ? 'lineTo' : 'moveTo'](x - hw(s) + wob(s), by - (by - top) * s); } for (let i = N; i >= 0; i--) { const s = i / N; ctx.lineTo(x + hw(s) + wob(s), by - (by - top) * s); } ctx.closePath(); };
+    const all = (f) => { trunk(); f(); for (const [X, YY, r] of L) { ctx.beginPath(); ctx.arc(X, YY, r, 0, TAU12); f(); } };
+    ctx.strokeStyle = FXI; ctx.lineWidth = lw * 2; all(() => ctx.stroke());
+    const g = ctx.createLinearGradient(0, top - C * 0.5, 0, by); g.addColorStop(0, '#FFFFFF'); g.addColorStop(0.3, '#D3F2FD'); g.addColorStop(0.62, '#97D9F5'); g.addColorStop(1, '#74C6EC'); ctx.fillStyle = g; all(() => ctx.fill());
+    ctx.save(); trunk(); ctx.clip(); ctx.lineWidth = C * 0.05;
+    for (let i = 0; i < 5; i++) { const o = (i - 2) * 0.4; ctx.strokeStyle = i % 2 ? 'rgba(72,160,214,.55)' : 'rgba(255,255,255,.95)'; ctx.setLineDash([C * (0.3 + i * 0.05), C * 0.24]); ctx.lineDashOffset = -time * C * 9 + i * 13; ctx.beginPath(); for (let k = 0; k <= N; k++) { const s = k / N; ctx[k ? 'lineTo' : 'moveTo'](x + hw(s) * o + wob(s), by - (by - top) * s); } ctx.stroke(); }
+    ctx.restore(); ctx.setLineDash([]); ctx.strokeStyle = 'rgba(255,255,255,.95)'; ctx.lineWidth = C * 0.045; for (const l of hi) { ctx.beginPath(); l.forEach((q, i) => ctx[i ? 'lineTo' : 'moveTo'](...q)); ctx.stroke(); }
+  }
+  // 튀는 물방울
+  const dt = (age - 0.2) * 1.25; if (dt > 0) for (let i = 0; i < 12; i++) { const a = -Math.PI / 2 + (i - 5.5) * 0.2, v = 2.0 + (i * 7 % 5) * 0.26, vx = Math.cos(a) * v * 1.5, vy = Math.sin(a) * v * 1.55, q = dt * 1.15, X = x + vx * q * C, Y = y - C * 0.75 + (vy * q + 3.6 * q * q) * C; if (Y > y + C * 0.95 || q < 0.2) continue; ctx.globalAlpha = fade; drop12(ctx, X, Y, C * (0.055 + (i % 3) * 0.018), Math.atan2(vy + 7.2 * q, vx), lw * 0.7); }
+  // 바닥 거품
+  ctx.globalAlpha = fade; const f = age < 0.16 ? age / 0.16 * 0.7 : 0.7 + 0.3 * Math.min(1, up), bb = (i) => 1 + Math.sin(time * 19 + i * 1.9) * 0.12;
+  puffs12(ctx, [[x - C * 0.36, by + C * 0.03, C * 0.12 * f * bb(1)], [x + C * 0.37, by + C * 0.02, C * 0.12 * f * bb(2)], [x - C * 0.2, by + C * 0.07, C * 0.16 * f * bb(3)], [x + C * 0.2, by + C * 0.08, C * 0.155 * f * bb(4)], [x, by + C * 0.1, C * 0.18 * f * bb(5)]], '#FFFFFF', '#BFE8F9', lw);
+  ctx.restore();
+}
+// 회오리: 하나로 이어진 깔때기 + 감아 올라가는 모래 띠 + 앞뒤로 도는 부스러기 + 발밑 먼지
+function tornado12(ctx, x, y, C, H, W, time, a) {
+  if (a <= 0) return; const lw = Math.max(1.6, C * 0.036), N = 40, amp = W * 0.24;
+  const sway = (s) => (Math.sin(s * 4.6 - time * 5.5) - Math.sin(-time * 5.5) * (1 - s)) * amp * (0.35 + 0.65 * s), hw = (s) => W * (0.12 + 0.8 * Math.pow(s, 1.25)), Y = (s) => y - H * s, ry = (s) => hw(s) * 0.26;
+  ctx.save(); ctx.globalAlpha = a; ctx.lineJoin = ctx.lineCap = 'round';
+  ctx.fillStyle = 'rgba(120,70,30,.2)'; ctx.beginPath(); ctx.ellipse(x, y + C * 0.08, W * 0.8, W * 0.2, 0, 0, TAU12); ctx.fill();
+  const bits = (front) => { for (let i = 0; i < 10; i++) { const an = time * (6 - (i % 3)) + i * 2.4, z = Math.sin(an); if ((z > 0) !== front) continue; const s = 0.16 + ((i * 0.37) % 0.72), d = hw(s) * 1.3 + C * 0.14, X = x + sway(s) + Math.cos(an) * d, YY = Y(s) + z * ry(s), k = C * (0.075 + (i % 3) * 0.018) * (1 + z * 0.2);
+    ctx.save(); ctx.translate(X, YY); ctx.rotate(an * 1.6); ctx.strokeStyle = FXI; ctx.lineWidth = lw * 0.75; ctx.beginPath();
+    if (i % 3 === 0) { ctx.moveTo(-k * 1.5, 0); ctx.quadraticCurveTo(0, -k * 1.4, k * 1.5, 0); ctx.quadraticCurveTo(0, k * 1.4, -k * 1.5, 0); ctx.fillStyle = i % 2 ? '#F08A5B' : '#9BCB72'; } else if (i % 3 === 1) { ctx.roundRect(-k, -k * 0.8, k * 2, k * 1.6, k * 0.6); ctx.fillStyle = '#C98E55'; } else { ctx.arc(0, 0, k * 0.7, 0, TAU12); ctx.fillStyle = '#FFE9B8'; }
+    ctx.fill(); ctx.stroke(); ctx.restore(); } };
+  // 몸통 밖으로 휘날리는 바람 꼬리
+const tail = (s, dir, len, ph) => { const X = x + sway(s) + dir * hw(s) * 0.7, L = len * (0.85 + 0.15 * Math.sin(time * 9 + ph)), yy = Y(s); const go = () => { ctx.beginPath(); ctx.moveTo(X, yy + C * 0.04); ctx.bezierCurveTo(X + dir * L * 0.5, yy + C * 0.12, X + dir * L * 1.05, yy + C * 0.06, X + dir * L, yy - C * 0.1); ctx.bezierCurveTo(X + dir * L * 0.96, yy - C * 0.2, X + dir * L * 0.8, yy - C * 0.18, X + dir * L * 0.82, yy - C * 0.08); }; go(); ctx.strokeStyle = FXI; ctx.lineWidth = C * 0.075 + lw * 2; ctx.stroke(); go(); ctx.strokeStyle = '#FFF0CF'; ctx.lineWidth = C * 0.075; ctx.stroke(); };
+  bits(false); tail(0.66, 1, W * 0.75, 0); tail(0.46, -1, W * 0.75, 2); tail(0.24, 1, W * 0.6, 4);
+  const body = () => { ctx.beginPath(); ctx.moveTo(x - hw(0), y); for (let i = 1; i <= N; i++) { const s = i / N; ctx.lineTo(x + sway(s) - hw(s), Y(s)); } ctx.lineTo(x + sway(1) + hw(1), Y(1)); for (let i = N; i >= 0; i--) { const s = i / N; ctx.lineTo(x + sway(s) + hw(s), Y(s)); } ctx.quadraticCurveTo(x, y + C * 0.12, x - hw(0), y); ctx.closePath(); };
+  body(); const g = ctx.createLinearGradient(x - W * 0.95, 0, x + W * 0.95, 0); g.addColorStop(0, '#E2AC63'); g.addColorStop(0.34, '#FFE9B9'); g.addColorStop(0.6, '#F8D08A'); g.addColorStop(1, '#D3944E'); ctx.fillStyle = g; ctx.fill();
+  ctx.save(); body(); ctx.clip();
+  // 한쪽 끝에서 가늘게 시작해 굵어졌다 사라지는 소용돌이 결
+  const swirl = (s, off, len, th, col) => { const w = hw(s) * 1.02, X = x + sway(s), A = [], B = []; for (let i = 0; i <= 16; i++) { const t = i / 16, an = Math.PI * (off + len * t), k = Math.sin(t * Math.PI) * th * H; const px = X - Math.cos(an) * w, py = Y(s) + Math.sin(an) * ry(s) * 1.5 - t * H * 0.035; A.push([px, py - k / 2]); B.push([px, py + k / 2]); } ctx.beginPath(); A.forEach((q, i) => ctx[i ? 'lineTo' : 'moveTo'](...q)); B.reverse().forEach((q) => ctx.lineTo(...q)); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); };
+  for (let i = 0; i < 6; i++) { const s = (i / 6 + time * 0.42) % 1, o = ((i * 0.37) % 0.3); swirl(s, -0.05 + o * 0.5, 0.95, 0.045 + 0.055 * s, 'rgba(196,122,58,.5)'); swirl((s + 0.075) % 1, 0.02 + o, 0.66, 0.022 + 0.03 * s, 'rgba(255,253,240,.95)'); swirl((s + 0.03) % 1, 0.45 - o, 0.5, 0.018 + 0.02 * s, 'rgba(150,86,38,.38)'); }
+  ctx.restore(); body(); ctx.strokeStyle = FXI; ctx.lineWidth = lw; ctx.stroke();
+  // 꼭대기: 돌돌 말리는 먼지 구름
+  const T = x + sway(1), tw = hw(1), P2 = []; for (let i = 0; i < 9; i++) { const an = time * 4 + i / 9 * TAU12; P2.push([T + Math.cos(an) * tw * 0.86, Y(1) + Math.sin(an) * tw * 0.17, tw * (0.27 + 0.05 * Math.sin(i * 2.3))]); } P2.push([T, Y(1) - tw * 0.1, tw * 0.42]); P2.sort((p, q) => p[1] - q[1]); puffs12(ctx, P2, '#FFF1D0', '#EFC588', lw);
+  ctx.strokeStyle = '#D99B55'; ctx.lineWidth = lw * 1.3; ctx.beginPath(); for (let i = 0; i <= 40; i++) { const q = i / 40, an = q * TAU12 * 1.6 + time * 6, rr = tw * 0.62 * (1 - q * 0.85); ctx[i ? 'lineTo' : 'moveTo'](T + Math.cos(an) * rr, Y(1) - tw * 0.04 + Math.sin(an) * rr * 0.3); } ctx.stroke();
+  bits(true);
+  // 발밑 먼지: 이어진 한 덩어리
+  const P = []; for (let i = 0; i < 9; i++) { const u = (i - 4) / 4; P.push([x + u * W * 0.62, y + C * 0.06 - (1 - u * u) * C * 0.05 + Math.sin(time * 12 + i * 1.7) * C * 0.02, C * (0.1 + 0.1 * (1 - u * u)) * (0.7 + W / C * 0.32) * (1 + Math.sin(time * 10 + i * 2.2) * 0.1)]); }
+  puffs12(ctx, P, '#FFF0CD', '#E9BE7F', lw); ctx.restore();
+}
+// 보드를 휩쓰는 모래 물결
+function sandWind12(ctx, x0, y0, W, H, C, age, time, a) {
+  ctx.save(); ctx.beginPath(); ctx.roundRect(x0, y0, W, H, C * 0.2); ctx.clip(); ctx.globalAlpha = a; ctx.fillStyle = 'rgba(236,180,96,.34)'; ctx.fillRect(x0, y0, W, H); ctx.lineCap = 'round';
+  for (let i = 0; i < 5; i++) { const cy = y0 + H * (0.08 + i * 0.22), th = C * (0.34 + (i % 2) * 0.24), ph = i * 1.7 - time * (4 + i % 3); ctx.beginPath(); for (let k = 0; k <= 24; k++) { const X = x0 + W * k / 24; ctx[k ? 'lineTo' : 'moveTo'](X, cy + Math.sin(k * 0.42 + ph) * C * 0.24); } for (let k = 24; k >= 0; k--) { const X = x0 + W * k / 24; ctx.lineTo(X, cy + th * (0.6 + 0.4 * Math.sin(k * 0.3 + i)) + Math.sin(k * 0.42 + ph + 0.5) * C * 0.24); } ctx.closePath(); ctx.fillStyle = i % 2 ? 'rgba(255,236,192,.5)' : 'rgba(222,156,74,.4)'; ctx.fill(); }
+  for (let i = 0; i < 46; i++) { const v = 1.6 + (i % 5) * 0.4, u = ((i * 0.618 + time * v * 0.5) % 1.2) - 0.1, X = x0 + u * W, Y = y0 + ((i * 0.381) % 1) * H + Math.sin(u * 9 + i) * C * 0.16, r = C * (0.022 + (i % 4) * 0.012); ctx.fillStyle = i % 3 ? '#FFF3D2' : '#C27F3C'; ctx.beginPath(); ctx.ellipse(X, Y, r * 2.6, r, 0, 0, TAU12); ctx.fill(); }
+  ctx.restore();
+}
+function bubble12(ctx, x, y, R, time, a) {
+  ctx.save(); ctx.globalAlpha = a; const g = ctx.createRadialGradient(x - R * 0.3, y - R * 0.35, R * 0.1, x, y, R); g.addColorStop(0, 'rgba(255,255,255,.1)'); g.addColorStop(0.75, 'rgba(190,236,255,.28)'); g.addColorStop(1, 'rgba(255,255,255,.85)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, R, 0, TAU12); ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = R * 0.07; ctx.stroke();
+  ctx.lineCap = 'round'; ctx.lineWidth = R * 0.12; ctx.beginPath(); ctx.arc(x, y, R * 0.76, Math.PI * 1.08, Math.PI * 1.36); ctx.stroke(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(x - R * 0.24, y - R * 0.72, R * 0.06, 0, TAU12); ctx.fill(); ctx.restore();
+}
 class BattleView {
   constructor(canvas, { onPath, onInspect, onPathChange }) {
     this.canvas = canvas; this.ctx = canvas.getContext('2d');
@@ -21432,6 +21556,7 @@ class BattleView {
       else if (it.k === 'f') this.drawFollower(ctx, it.f, time);
       else this.drawPlayer(ctx, time);
     }
+    this.drawTop11(ctx, time);
 
     if(b.luna)moonOverlay89(ctx,this,b,time);
     this.drawHazardTop(ctx, time);
@@ -21933,8 +22058,8 @@ class BattleView {
     const b = this.battle, C = this.cell, pad = this.pad, L = [];
     if (b.tide) L.push([b.tide.high ? '🌊 밀물 · 썰물까지 ' + b.tide.t + '턴' : '🏖️ 썰물 · 밀물까지 ' + b.tide.t + '턴', b.tide.high ? '#2E8FB0' : '#C9774E']);
     if (b.puddles && b.puddleRain) L.push(['🌧️ 웅덩이 ' + b.puddles.size + ' · 비구름 ' + b.rainT + '턴', '#3E8A5A']);
-    if (b.steam) L.push(['♨️ 김 칸 ' + b.steam.size + '개 · 어떤 색과도 연결', '#D9704E']);   // v9.58
-    if (b.hourglasses && b.hourglasses.length) L.push([b.echo ? '⏳ 메아리 충전! 다음 턴 50% 발동' : '⏳ 모래시계 ' + b.hourglasses.filter((h) => h.ready).length + '/' + b.hourglasses.length + ' 준비', b.echo ? '#C9771A' : '#8E6CC2']);
+    if (b.steam) L.push(['♨️ 숫자가 0이 되면 주변이 앗 뜨거!', '#D9704E']);   // v9.58
+    if (b.hourglasses && b.hourglasses.length) { const n = b.hourglasses[0].left; L.push([n === 1 ? '⏳ 지금 뒤집으면 폭풍이 적에게만!' : '⏳ 모래폭풍까지 ' + n + '턴', n === 1 ? '#D8432F' : '#A8691C']); }
     if (b.beacon) L.push(['🗼 빛줄기 ' + ['─', '╲', '│', '╱'][b.beacon.k] + ' · 회전까지 ' + (b.beacon.left || 3) + '턴 · 3칸↑ 레이저', '#B07A12']);   // v9.59
     if (!L.length) return;
     const fz = Math.max(10, C * 0.2); let by = pad + 3 + (b.auroraRes ? fz * 1.3 + C * 0.2 : 0);
@@ -21948,14 +22073,43 @@ class BattleView {
     ctx.restore();
   }
   // ── v9.58 ♨️ 증기 구름 · ⏳ 모래시계 그리기 (파스텔 + 잉크 윤곽선) ──
+  num11(ctx, x, y, n, hot) {   // 남은 턴 동그라미
+    const C = this.cell, rr = Math.max(9, C * 0.2);
+    ctx.save(); ctx.beginPath(); ctx.arc(x, y, rr, 0, TAU); ctx.fillStyle = hot ? '#E8503A' : '#FFF8EC'; ctx.fill(); ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = hot ? '#fff' : '#8A4A2E'; ctx.font = '800 ' + Math.round(rr * 1.35) + 'px Jua, Pretendard, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(n), x, y + rr * 0.07); ctx.restore();
+  }
+  drawTop11(ctx, time) {   // 캐릭터보다 위에 그리는 것들
+    const b = this.battle, C = this.cell, cols = CONFIG.board.cols, rows = b.board.rows;
+    if (b.steam) for (const k of b.steam) this.num11(ctx, this.cx(k % cols) + C * 0.3, this.cy(Math.floor(k / cols)) - C * 0.3, b.steamT.get(k) || 3, b.steamT.get(k) === 1);
+    for (const h of b.hourglasses || []) if (!h.flipped) this.num11(ctx, this.cx(h.c) + C * 0.32, this.cy(h.r) - C * 0.32, h.left, h.left === 1);
+    if (b.puddles && this.dragging && this.path.length) { const q = this.path[this.path.length - 1]; if (b.puddleAt(q.r, q.c)) {
+      const x = Math.min(this.cx(cols - 1) - C * 0.75, Math.max(this.cx(0) + C * 0.75, this.cx(q.c))), y = this.cy(q.r) + (q.r > 0 ? -C * 0.78 : C * 0.78), w = C * 2.4, h = C * 0.44;
+      ctx.save(); ctx.beginPath(); ctx.roundRect(x - w / 2, y - h / 2, w, h, h / 2); ctx.fillStyle = '#FFF3B8'; ctx.fill(); ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = '#8A5A00'; ctx.font = '800 ' + Math.round(C * 0.25) + 'px Jua, Pretendard, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('⚡ 멈추면 나도 찌릿', x, y + 1); ctx.restore(); } }
+    if (b.hotFx) { const age = (performance.now() - b.hotFx.at) / 1150; if (age >= 1) b.hotFx = null; else for (const q of [...b.hotFx.cells].sort((m, n) => m.r - n.r)) { const y = this.cy(q.r); geyser12(ctx, this.cx(q.c), y, C, age, time, Math.max(C * 0.6, Math.min(C * 1.75, y - C * 0.6))); } }
+    if (b.stormFx) { const S = b.stormFx, age = (performance.now() - S.at) / 1650; if (age >= 1) b.stormFx = null; else {
+      const W = cols * C, Hh = rows * C, a = Math.min(1, age * 5, (1 - age) * 4);
+      sandWind12(ctx, this.pad, this.pad, W, Hh, C, age, time, a * (S.good ? 0.75 : 1));
+      if (S.good) { const p = b.player;
+        for (const e of [...S.at11].sort((m, n) => m.r - n.r)) { const y = this.cy(e.r) + C * 0.42, k = e.boss ? 1.5 : 1, g = backOut12(Math.min(1, age * 4)); tornado12(ctx, this.cx(e.c), y, C, Math.max(C * 1.1, Math.min(C * 1.9 * k, y - C * 0.3)) * g, C * 0.66 * k * g, time + e.c, a * 0.94); }
+        bubble12(ctx, this.cx(p.dx ?? p.c), this.cy(p.dy ?? p.r) - C * 0.06, C * 0.66 * backOut12(Math.min(1, age * 4)), time, a);
+      } else tornado12(ctx, this.pad + W * (0.08 + 0.84 * age), this.pad + Hh * (0.7 + Math.sin(age * 6) * 0.05), C, C * 4.1, C * 1.4, time, a);
+    } }
+  }
   drawSteam(ctx, time) {
     const b = this.battle, C = this.cell, cols = CONFIG.board.cols;
+    for (const k of b.steam) if (b.steamT.get(k) === 1) {   // 이번 턴이 지나면 뜨거워질 자리
+      const r0 = Math.floor(k / cols), c0 = k % cols; ctx.save(); ctx.globalAlpha = 0.26 + Math.sin(time * 6) * 0.08; ctx.fillStyle = '#FF7A4A';
+      for (let r = r0 - 1; r <= r0 + 1; r++) for (let c = c0 - 1; c <= c0 + 1; c++) if (b.board.inside(r, c)) { ctx.beginPath(); ctx.roundRect(this.pad + c * C + 2, this.pad + r * C + 2, C - 4, C - 4, C * 0.18); ctx.fill(); }
+      ctx.restore();
+    }
     for (const k of b.steam) {
       const r = Math.floor(k / cols), c = k % cols, x = this.cx(c), y = this.cy(r), bob = Math.sin(time * 2 + r + c * 1.3) * C * 0.02;
-      ctx.save(); ctx.translate(x, y + bob);
+      ctx.save(); ctx.translate(x, y + bob); const off11 = this.dragging && this.path.some((q) => b.steamAt(q.r, q.c)) && !this.path.some((q) => q.r === r && q.c === c);
       const puffs = [[-0.2, 0.06, 0.2], [0.02, -0.08, 0.24], [0.22, 0.05, 0.19], [0, 0.14, 0.2]];
-      ctx.fillStyle = 'rgba(255,250,246,.97)'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2.2;
+      ctx.fillStyle = off11 ? '#CFC8CC' : 'rgba(255,250,246,.97)'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2.2;
       ctx.beginPath(); for (const [px, py, pr] of puffs) { ctx.moveTo(px * C + pr * C, py * C); ctx.arc(px * C, py * C, pr * C, 0, TAU); } ctx.stroke(); ctx.fill();
+      const t11 = b.steamT.get(k) || 3; if (t11 === 1) { ctx.fillStyle = 'rgba(255,150,120,.55)'; ctx.beginPath(); ctx.arc(0, 0, C * (0.24 + Math.sin(time * 10) * 0.03), 0, TAU); ctx.fill(); }
       ctx.fillStyle = 'rgba(255,214,226,.55)'; ctx.beginPath(); ctx.ellipse(-C * 0.16, C * 0.13, C * 0.1, C * 0.05, 0, 0, TAU); ctx.ellipse(C * 0.2, C * 0.12, C * 0.09, C * 0.05, 0, 0, TAU); ctx.fill();
       const hue = (time * 60 + r * 40 + c * 25) % 360, sp = (Math.sin(time * 4 + k) + 1) / 2, sr = C * (0.07 + 0.03 * sp);
       ctx.fillStyle = 'hsl(' + hue.toFixed(0) + ',85%,72%)'; ctx.strokeStyle = 'rgba(59,42,38,.85)'; ctx.lineWidth = 1.4;
@@ -21977,45 +22131,25 @@ class BattleView {
     }
   }
   drawHourglasses(ctx, time) {
-    const b = this.battle, C = this.cell, charged = !!b.echo;
+    const b = this.battle, C = this.cell;
     for (const h of b.hourglasses) {
       const x = this.cx(h.c), y = this.cy(h.r), fl = h.flip ? Math.min(1, (performance.now() - h.flip) / 500) : 1;
       ctx.save(); ctx.translate(x, y);
-      if (h.ready) { const g = (Math.sin(time * 3 + h.c) + 1) / 2; ctx.fillStyle = 'rgba(255,214,120,' + (0.25 + 0.25 * g).toFixed(2) + ')'; ctx.beginPath(); ctx.arc(0, 0, C * 0.42, 0, TAU); ctx.fill(); }
+      if (!h.flipped) { const g = (Math.sin(time * 3 + h.c) + 1) / 2; ctx.fillStyle = (h.left === 1 ? 'rgba(255,110,80,' : 'rgba(255,214,120,') + (0.25 + 0.25 * g).toFixed(2) + ')'; ctx.beginPath(); ctx.arc(0, 0, C * 0.42, 0, TAU); ctx.fill(); }
       ctx.rotate((1 - fl) * Math.PI);
       const w = C * 0.22, hh = C * 0.3;
-      ctx.fillStyle = h.ready ? '#FFF6E2' : '#EFE6F6'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2.2; ctx.lineJoin = 'round';
+      ctx.fillStyle = !h.flipped ? '#FFF6E2' : '#EFE6F6'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2.2; ctx.lineJoin = 'round';
       ctx.beginPath(); ctx.moveTo(-w, -hh); ctx.lineTo(w, -hh); ctx.quadraticCurveTo(w, -C * 0.06, C * 0.03, 0); ctx.quadraticCurveTo(w, C * 0.06, w, hh); ctx.lineTo(-w, hh); ctx.quadraticCurveTo(-w, C * 0.06, -C * 0.03, 0); ctx.quadraticCurveTo(-w, -C * 0.06, -w, -hh); ctx.closePath(); ctx.fill(); ctx.stroke();
-      const sand = h.ready ? 1 : Math.max(0.15, 1 - h.cd / (b.hgCd || 3));
+      const sand = Math.max(0.12, h.left / b.hgMax);
       ctx.fillStyle = '#FFC24D';
       ctx.beginPath(); ctx.moveTo(-w * 0.75 * sand, -hh * 0.2 - hh * 0.6 * sand); ctx.lineTo(w * 0.75 * sand, -hh * 0.2 - hh * 0.6 * sand); ctx.lineTo(0, -C * 0.02); ctx.closePath(); ctx.fill();
       ctx.beginPath(); ctx.moveTo(-w * 0.8, hh * 0.85); ctx.lineTo(w * 0.8, hh * 0.85); ctx.lineTo(0, hh * (0.85 - 0.5 * (1 - sand + 0.2))); ctx.closePath(); ctx.fill();
-      if (h.ready) { ctx.strokeStyle = '#FFC24D'; ctx.lineWidth = 1.5; ctx.setLineDash([2, 3]); ctx.lineDashOffset = -time * 20; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, hh * 0.7); ctx.stroke(); ctx.setLineDash([]); }
+      if (!h.flipped) { ctx.strokeStyle = '#FFC24D'; ctx.lineWidth = 1.5; ctx.setLineDash([2, 3]); ctx.lineDashOffset = -time * 20; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, hh * 0.7); ctx.stroke(); ctx.setLineDash([]); }
       ctx.fillStyle = '#C9A7E8'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.roundRect(-w * 1.25, -hh - C * 0.07, w * 2.5, C * 0.08, 3); ctx.fill(); ctx.stroke();
       ctx.beginPath(); ctx.roundRect(-w * 1.25, hh - C * 0.01, w * 2.5, C * 0.08, 3); ctx.fill(); ctx.stroke();
       ctx.restore();
-      if (!h.ready) { ctx.save(); const fz = Math.max(10, C * 0.2); ctx.font = '800 ' + fz + 'px Jua, Pretendard, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 3; ctx.strokeStyle = '#FFFFFF'; ctx.strokeText(String(h.cd), x + C * 0.3, y - C * 0.3); ctx.fillStyle = '#8E6CC2'; ctx.fillText(String(h.cd), x + C * 0.3, y - C * 0.3); ctx.restore(); }
     }
-    if (charged) { const p = b.echo.from; if (p) { ctx.save(); const x = this.cx(p.c), y = this.cy(p.r), rr = C * (0.46 + Math.sin(time * 6) * 0.04); ctx.strokeStyle = '#FFB534'; ctx.lineWidth = 3; ctx.setLineDash([6, 5]); ctx.lineDashOffset = time * 30; ctx.beginPath(); ctx.arc(x, y, rr, 0, TAU); ctx.stroke(); ctx.restore(); } }
-  }
-  drawEcho(ctx, time) {
-    const b = this.battle, E = b.echoFx; if (!E) return;
-    const age = (performance.now() - E.at) / 1100; if (age >= 1) { b.echoFx = null; return; }
-    const C = this.cell, a = 1 - age;
-    ctx.save();
-    for (const q of E.cells) {
-      const x = this.cx(q.c), y = this.cy(q.r);
-      for (let ring = 0; ring < 2; ring++) {
-        const rr = C * (0.62 - age * 0.35 - ring * 0.14), st = -time * 7 - ring;
-        ctx.globalAlpha = a; ctx.lineCap = 'round';
-        ctx.strokeStyle = 'rgba(59,42,38,.55)'; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(x, y, Math.max(2, rr), st, st + Math.PI * 1.4); ctx.stroke();
-        ctx.strokeStyle = ring ? '#FFFFFF' : '#FFC24D'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(x, y, Math.max(2, rr), st, st + Math.PI * 1.4); ctx.stroke();
-      }
-      for (let i = 0; i < 10; i++) { const an = i * 0.63 - time * 5, d = C * (0.75 - age * 0.6) * ((i % 3) * 0.2 + 0.6);
-        ctx.globalAlpha = a; ctx.fillStyle = i % 2 ? '#FFD86B' : '#FFB534'; ctx.beginPath(); ctx.arc(x + Math.cos(an) * d, y + Math.sin(an) * d, C * 0.035, 0, TAU); ctx.fill(); }
-    }
-    ctx.restore();
   }
   // ── v9.59 🗼 등대 · 빛줄기 · 레이저 그리기 (파스텔 + 잉크 윤곽선) ──
   drawBeam(ctx, time) {
@@ -22062,7 +22196,7 @@ class BattleView {
     if (this.battle.auroraRes) this.drawAuroraRes(ctx, time);
     if (this.battle.zapFx) this.drawZap(ctx, time);
     if (this.battle.steamPuff && this.battle.steamPuff.length) this.drawSteamPuff(ctx, time);   // v9.58
-    if (this.battle.echoFx) this.drawEcho(ctx, time);
+
     if (this.battle.laserFx) this.drawLaser(ctx, time);   // v9.59
     this.drawGimBadges(ctx, time);
     this.drawChill(ctx, time);
@@ -22519,7 +22653,7 @@ function makeBackupDocument(legacy = false) {
   return {
     format: BACKUP_FORMAT, formatVersion: legacy ? 1 : BACKUP_VERSION,
     game: '말랑던전', createdAt: new Date().toISOString(),
-    exportedFrom: 'v9.98.10', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
+    exportedFrom: 'v9.98.12', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
   };
 }
 function validateBackupDocument(doc) {
@@ -23252,7 +23386,7 @@ for(const [id,pattern] of Object.entries({coral_tunnel:2,vine_bridge:1,lava_step
     if(g.kind==='spike'&&!g.cells?.length)g.cells=STORY_SP[pattern].map(p=>p.slice());
 }
 
-const GIM_NAME = { lighthouse: '등대 빛줄기', steam: '증기 만능 블록', hourglass: '모래시계 메아리', tide: '밀물·썰물', puddle: '빗물 웅덩이', cannon: '벽 대포', spike: '가시 함정', meteor: '별똥별', ice: '얼음 바닥', lock: '자물쇠', portal: '순간이동', belt: '컨베이어 줄', wind: '순풍 화살표', stars: '별자리', auroraRes: '오로라 공명', frost: '얼음 껍질' };
+const GIM_NAME = { lighthouse: '등대 빛줄기', steam: '보글보글 김 칸', hourglass: '모래시계 뒤집기', tide: '밀물·썰물', puddle: '빗물 웅덩이', cannon: '벽 대포', spike: '가시 함정', meteor: '별똥별', ice: '얼음 바닥', lock: '자물쇠', portal: '순간이동', belt: '컨베이어 줄', wind: '순풍 화살표', stars: '별자리', auroraRes: '오로라 공명', frost: '얼음 껍질' };
 function gimTagName(g) { if (g.kind === 'belt' && g.n) return '충돌 벨트'; if (g.kind === 'portal' && g.lotus) return '순간이동 연잎'; if (g.kind === 'lock' && g.lantern) return '자물쇠 등불'; return GIM_NAME[g.kind] || g.kind; }
 function storyState() {
   const s = save.events.story || (save.events.story = {});
@@ -23320,8 +23454,8 @@ const hints82={
 15:'얼음 껍질을 깨고 오로라 색에 맞춰 반격하세요.',
 16:'밀물이 오기 전에 포격을 피할 길을 남겨 두세요.',
 17:'빗물 웅덩이에 전기를 흘려 적을 한꺼번에 맞히세요.',
-18:'가시 사이에 피어나는 김으로 체인을 이으세요.',
-19:'모래시계에 강한 공격을 남기고 포격을 피하세요.',
+18:'적 옆의 김은 남기고, 내 옆의 김은 지우세요.',
+19:'숫자가 1일 때 모래시계를 뒤집고 포격을 피하세요.',
 20:'등대 빛줄기와 지난 섬의 힘을 함께 사용하세요.'};
 function hardTip82(d){
    const final=d.floors[d.floors.length-1];
@@ -23400,7 +23534,7 @@ const A15_OUTRO = [['subingi', '오로라 여왕님이 웃었어요! 붙잡고 �
 const A16_INTRO = [['ring', '편지 뒷면에 적혀 있던 말… 「다음엔 바다 건너에서 만나.」 드디어 바다야!'], ['horong', '구름배가 바다 위에 살포시 내려앉았어! 산호가 알록달록해~'], ['subingi', '여기는 밀물 산호 해협이에요. 3턴마다 바닷물이 들어왔다 빠졌다 해요.'], ['ring', '밀물이 오면 아래 두 줄이 잠겨서 길을 못 그린대. 대신 그 줄에 있던 적은 파도에 휩쓸린대!'], ['horong', '썰물 때는 조개가 드러나! 밟으면 스킬 게이지가 차오른대. 바다 건너편까지 가 보자!']];
 const A16_MID = [['subingi', '뿔소라 장군이 길을 비켜 줬어요. 소용돌이 너머로 커다란 궁전이 보여요.'], ['ring', '저기서 바닷물을 움직이는 누군가가 있대. 조수 여제…?'], ['horong', '파도 타이밍만 잘 보면 하나도 안 무서워! 계속 가자!']];
 const A16_OUTRO = [['subingi', '조수 여제님이 바닷길을 열어 줬어요! 해협 건너편에 커다란 숲이 보여요.'], ['ring', '여제님이 유리병을 줬어. 안에 편지 조각이 들어 있어!'], ['horong', '「비가 그치지 않는 숲을 지나, 내 발자국을 따라와 줘.」… 또 편지 주인이야!'], ['ring', '바다 건너 다음은 숲이구나. 우산 챙겨서 가자!']];
-const A17_INTRO = [['ring', '해협을 건너자마자 비가 후두둑… 여기가 빗방울 정글이구나!'], ['subingi', '빗물이 고여서 웅덩이가 생겼어요. 웅덩이끼리 이어져 있으면 전기가 쭉 퍼진대요.'], ['horong', '길이 웅덩이를 지나가면 찌릿! 이어진 웅덩이 근처 적이 전부 감전된대!'], ['ring', '비구름이 지나갈 때마다 웅덩이가 늘어난대. 적이 웅덩이 근처에 모였을 때 한 번에!'], ['horong', '편지 주인의 발자국이 웅덩이를 따라 이어져 있어. 가 보자!']];
+const A17_INTRO = [['ring', '해협을 건너자마자 비가 후두둑… 여기가 빗방울 정글이구나!'], ['subingi', '빗물이 고여서 웅덩이가 생겼어요. 웅덩이끼리 이어져 있으면 전기가 쭉 퍼진대요.'], ['horong', '길이 웅덩이를 지나가면 찌릿! 이어진 웅덩이 근처 적이 전부 감전된대!'], ['ring', '그런데 웅덩이 위에서 멈추면 나도 찌릿이래! 지나가기만 하고 멈추지는 말자.'], ['horong', '편지 주인의 발자국이 웅덩이를 따라 이어져 있어. 가 보자!']];
 const A17_MID = [['horong', '우산 두꺼비 장군이 우산을 접었어! 폭포 뒤로 길이 나 있어.'], ['subingi', '저 멀리 천둥 소리가 들려요. 정글의 왕이 비를 붙잡고 있대요.'], ['ring', '발자국이 그쪽으로 이어져. 조금만 더 힘내자!']];
 const A17_OUTRO = [['subingi', '폭우 재규어 왕이 고개를 숙였어요. 비가 그치고 무지개가 떴어요!'], ['ring', '무지개 끝에 김이 모락모락 나는 섬이 보여!'], ['horong', '나뭇잎 사이에 편지가 끼어 있어. 「따뜻한 김이 나는 섬에서 기다릴게.」'], ['ring', '편지 주인을 곧 만날 수 있을 것 같아. 다음 모험도 다 같이 가자!']];
 const P3_STORY = [['vortex_reef', 'a16mid', A16_MID], ['tide_palace', 'a16out', A16_OUTRO], ['rain_falls', 'a17mid', A17_MID], ['thunder_throne', 'a17out', A17_OUTRO]];
@@ -23408,10 +23542,10 @@ function part3Start() { const i = ACTS.findIndex((a) => a.part === 3); return i 
 function part3Open() { return !!window.__MALLANG_TEST || save.cleared.has('aurora_palace'); }
 let storyPartAuto = false;
 // v9.58 3부 「별바다 항해」 18·19막 이야기
-const A18_INTRO = [['ring', '무지개 끝을 따라왔더니… 정말 김이 모락모락 나는 섬이야! 여기가 김서린 온천섬!'], ['horong', '앗 뜨끈해~ 발만 담가도 노곤노곤해져!'], ['subingi', '온천 김이 서린 칸은 블록 색이 안 보여요. 대신 어떤 색 체인과도 이어지는 만능 블록이에요!'], ['ring', '김 칸을 징검다리처럼 쓰면 멀리 있는 같은 색까지 한 번에 이을 수 있겠다!'], ['horong', '편지 주인도 이 섬에서 기다린다고 했지? 김 너머로 찾아보자!']];
+const A18_INTRO = [['ring', '무지개 끝을 따라왔더니… 정말 김이 모락모락 나는 섬이야! 여기가 김서린 온천섬!'], ['horong', '앗 뜨끈해~ 발만 담가도 노곤노곤해져!'], ['subingi', '김이 나는 칸은 어떤 색과도 이어져요. 그런데 숫자가 0이 되면 뜨거운 물이 솟아서 주변이 다 앗 뜨거!'], ['ring', '한 줄에 한 칸만 지울 수 있대. 내 옆의 김을 지우고, 적 옆의 김은 일부러 남겨 두자!'], ['horong', '편지 주인도 이 섬에서 기다린다고 했지? 김 너머로 찾아보자!']];
 const A18_MID = [['subingi', '대나무 스님 판다가 길을 열어 줬어요. 섬 꼭대기 구름 위에 커다란 온천궁이 있대요.'], ['ring', '저기 사는 온천 용이 섬의 김을 전부 다스린대.'], ['horong', '김 칸이 다시 피어오르는 타이밍을 잘 보자. 거의 다 왔어!']];
 const A18_OUTRO = [['subingi', '김서린 온천 용이 꾸벅 인사했어요. 김이 걷히니 바다 끝이 붉게 물들었어요.'], ['ring', '용이 비늘 사이에 끼워 둔 편지를 줬어! 「노을이 지는 협곡의 모래시계 아래에서.」'], ['horong', '편지 주인이 한 걸음 앞에 있는 것 같아! 이번엔 꼭 만나자!'], ['ring', '노을 협곡 너머에 별바다 등대섬이 있대. 출발!']];
-const A19_INTRO = [['ring', '해가 지기 시작했어… 온 협곡이 주황빛이야. 노을 모래시계 협곡이구나!'], ['subingi', '바닥 곳곳에 모래시계가 놓여 있어요. 모래시계를 지나서 공격하면 그 공격이 기록된대요.'], ['horong', '그리고 다음 턴에 그 공격이 50% 위력으로 한 번 더 울린대! 메아리 공격이야!'], ['ring', '한 번 쓴 모래시계는 모래가 다시 찰 때까지 몇 턴 기다려야 해. 아껴서 쓰자.'], ['horong', '저 멀리 반짝이는 등대 불빛이 보여! 협곡을 건너가자!']];
+const A19_INTRO = [['ring', '해가 지기 시작했어… 온 협곡이 주황빛이야. 노을 모래시계 협곡이구나!'], ['subingi', '저 모래시계의 모래가 다 떨어지면 모래폭풍이 분대요. 적도 우리도 다 휩쓸려요!'], ['horong', '그 전에 모래시계를 지나가면 휙 뒤집혀서 시간을 벌 수 있대!'], ['ring', '숫자가 1일 때 딱 맞춰 뒤집으면 폭풍이 적에게만 분대. 조금 떨리지만 해 보자!'], ['horong', '저 멀리 반짝이는 등대 불빛이 보여! 협곡을 건너가자!']];
 const A19_MID = [['horong', '신기루 램프 지니가 사라지면서 진짜 길을 보여 줬어!'], ['subingi', '협곡 끝 신전에 시간을 지키는 스핑크스가 있대요. 모래시계도 그분 것이래요.'], ['ring', '등대 불빛이 점점 가까워져. 조금만 더!']];
 const A19_OUTRO = [['subingi', '모래시계 스핑크스가 미소 지었어요. 「별바다 등대섬으로 가는 길을 열어 주마.」'], ['ring', '협곡 너머 바다 위에… 별처럼 반짝이는 등대섬이 보여!'], ['horong', '모래시계 안에 마지막 편지가 있어! 「등대 꼭대기에서 기다릴게. 이번엔 진짜야.」'], ['ring', '드디어 편지 주인을 만날 수 있어. 3부의 마지막 항해, 다 같이 가자!']];
 P3_STORY.push(['bamboo_bath', 'a18mid', A18_MID], ['cloud_onsen', 'a18out', A18_OUTRO], ['mirage_oasis', 'a19mid', A19_MID], ['sandglass_temple', 'a19out', A19_OUTRO]);
@@ -25112,9 +25246,9 @@ const GIM_HELP = {
   aurora:   ['', '오로라 공명', '① 보드 위 안내판에서 <strong>지금 오로라 색</strong>을 확인해요.<br>② 그 색 타일<span class="a9in-slot"></span>을 이어서 공격하면 피해가 <strong>1.5배</strong>!<br>③ 공명할 때마다 게이지가 차요. <strong>100%</strong>가 되면 모든 적을 공격하고 1턴 꽁꽁 얼려요.<br>④ 오로라 색은 <strong>3턴마다</strong> 바뀌어요.'],
   frost:    ['❄️', '얼음 껍질', '밟을 수 없는 얼음 결정이에요. 바로 위·아래·옆 칸을 지나가면 파직 깨지며 2칸 안의 적에게 냉기 피해 + 행동 1턴 멈춤. 다 깨면 잠시 뒤 다시 얼어요.'],
   tide:     ['🌊', '밀물·썰물', '3턴마다 바닷물이 들어왔다 빠져요. 밀물엔 아래 두 줄이 잠겨 길을 그을 수 없고, 그 줄의 적은 파도에 휩쓸려 피해를 받고 한 번 쉬어요. 썰물엔 조개가 드러나요. 밟으면 스킬 게이지 +10%!'],
-  puddle:   ['💧', '빗물 웅덩이', '길이 웅덩이를 지나가면 찌릿! 맞닿아 이어진 웅덩이 전체에 전기가 퍼져 웅덩이 위·옆 적이 모두 감전돼요(일반 적은 1턴 마비). 비구름이 지날 때마다 웅덩이가 늘어나요.'],
-  steam:    ['♨️', '증기 만능 블록', '온천 김이 서린 칸은 블록 색이 가려지는 대신 어떤 색 체인과도 이어지는 만능 블록이에요. 지나가면 김이 흩어지고, 적 차례가 끝나면 다른 칸에서 다시 피어올라요.'],
-  hourglass: ['⏳', '모래시계 메아리', '길이 모래시계를 지나가면 그 턴의 공격이 통째로 기록돼요. 다음 턴이 시작될 때 기록된 공격이 50% 위력으로 저절로 한 번 더 울려요(메아리). 쓴 모래시계는 3턴 뒤 다시 채워져요.'],
+  puddle:   ['💧', '빗물 웅덩이', '길이 웅덩이를 지나가면 찌릿! 이어진 웅덩이 근처의 적이 모두 감전돼요. 하지만 웅덩이 위에서 멈추면 나도 찌릿! 비구름이 지날 때마다 웅덩이가 늘어나요.'],
+  steam:    ['♨️', '보글보글 김 칸', '어떤 색과도 이어지지만 <b>한 줄에 한 칸만</b> 쓸 수 있어요. 숫자가 0이 되면 뜨거운 물이 솟아 주변 1칸의 적도 나도 다쳐요. 그 전에 지나가면 사라져요. 내 옆은 지우고, 적 옆은 남겨 보세요!'],
+  hourglass: ['⏳', '모래시계 뒤집기', '숫자가 다 되면 모래폭풍이 불어 적도 나도 다쳐요. 나는 더 아파요! 그 전에 모래시계를 지나가면 뒤집혀서 다시 5턴이 돼요. 숫자가 1일 때 뒤집으면 폭풍이 적에게만 불어요.'],
   lighthouse: ['🗼', '등대 빛줄기', '등대 빛줄기가 3턴마다 가로 → 대각선 → 세로 → 대각선으로 방향을 바꾸며 한 줄을 황금빛으로 비춰요. 회전까지 남은 턴은 등대 옆 숫자로 보여요. 한 번의 체인에서 빛줄기 칸을 3칸 이상 지나면 등대 레이저가 그 줄 전체를 꿰뚫어 줄 위의 적 모두에게 큰 피해를 줘요.'],
   chest:    ['🎁', '보물상자', '가끔 적 근처에 나타나요. 4턴 안에 밟으면 보석이나 조각을 얻어요.'],
 };
