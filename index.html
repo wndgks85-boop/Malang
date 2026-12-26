@@ -11,7 +11,7 @@ try{Object.defineProperty(window,n,{value:f,configurable:true})}catch(e){}if(n==
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#FFF4E4" />
-  <title>말랑던전 v9.98.12</title>
+  <title>말랑던전 v9.98.17</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
@@ -3862,6 +3862,47 @@ const CHARACTERS = [
     desc: '보랏빛 타로 라떼를 내리는 밤의 바리스타. 우유 거품을 톡 터뜨리면 주변이 온통 보랏빛이 돼요.',
     chain: { name: '타로 가루 흩뿌리기', need: 4, power: 2.2, target: 'all', cocoa: true, extra: '7체인 이상이면 HP가 가장 높은 적의 다음 공격 1회를 막아요' }, active: 'd_taro_foam',
     look: { body: 'square', color: '#B49AEE', outline: '#443A5A', deco: 'taro', top: 'crownsteam', topColor: '#FFE47B', gem: '#9A6BE0', ears: 'bat', earColor: '#8E74D6', acc: 'star', eyes: 'sleepy', mouth: 'smile', cheeks: true } },
+  // ★ 별빛 음악대
+  { id: 'b_dudung', name: '두둥이', element: 'fire', rarity: 4, hp: 500, atk: 86, band: true, title: '둥둥 큰북 레서판다',
+    desc: '북소리만 들리면 꼬리부터 들썩여요. 밤에는 베개를 두드리며 연습해요.',
+    chain: { name: '북채 콩콩', need: 4, power: 2.1, target: 'nearest' }, active: 'b_dudung',
+    look: { body: 'band13', variant: 'dudung', color: '#F0826A' } },
+  { id: 'b_ppuppu', name: '뿌뿌', element: 'water', rarity: 4, hp: 545, atk: 78, band: true, title: '꼬마 호른 물범',
+    desc: '숨을 크게 들이마시면 볼이 두 배로 빵빵해져요. 첫 소리는 늘 뿌우~!',
+    chain: { name: '물방울 음표', need: 5, power: 1.65, target: 'all' }, active: 'b_ppuppu',
+    look: { body: 'band13', variant: 'ppuppu', color: '#7CC4F0' } },
+  { id: 'b_ttingka', name: '띵까북', element: 'wood', rarity: 4, hp: 560, atk: 76, band: true, title: '느긋한 우쿨렐레 거북이',
+    desc: '급할수록 천천히 띵까띵까. 등딱지 안에는 악보가 가득해요.',
+    chain: { name: '띵까띵까', need: 5, power: 2, target: 'cross' }, active: 'b_ttingka',
+    look: { body: 'band13', variant: 'ttingka', color: '#8CCB78' } },
+  { id: 'b_chaeng', name: '챙챙이', element: 'light', rarity: 4, hp: 515, atk: 90, band: true, title: '심벌즈 병아리',
+    desc: '공연이 끝날 때 딱 한 번 치는 순간을 위해 하루 종일 기다려요.',
+    chain: { name: '챙그랑', need: 4, power: 2.3, target: 'nearest' }, active: 'b_chaeng',
+    look: { body: 'band13', variant: 'chaeng', color: '#FFD65C' } },
+  { id: 'b_dumdum', name: '둠둠이', element: 'dark', rarity: 4, hp: 520, atk: 83, band: true, title: '콘트라베이스 양',
+    desc: '목소리도 악기도 아주 낮아요. 연주를 들으면 다들 스르르 졸려요.',
+    chain: { name: '둠둠 줄 튕기기', need: 5, power: 1.65, target: 'all' }, active: 'b_dumdum',
+    look: { body: 'band13', variant: 'dumdum', color: '#A78BE0' } },
+  { id: 'b_allegro', name: '알레그로', element: 'fire', rarity: 5, hp: 620, atk: 118, band: true, title: '별빛 음악대의 지휘자',
+    desc: '지휘봉을 들면 모두가 한마음이 돼요. 성격이 급해서 박자가 자꾸 빨라져요.',
+    chain: { name: '불꽃 지휘봉', need: 4, power: 2.3, target: 'all' }, active: 'b_allegro',
+    look: { body: 'band13', variant: 'allegro', color: '#F2705C' } },
+  { id: 'b_minyu', name: '미뉴', element: 'water', rarity: 5, hp: 665, atk: 108, band: true, title: '물잔 연주자',
+    desc: '물잔을 톡톡 두드려 맑은 소리를 내요. 한 방울도 흘린 적이 없대요.',
+    chain: { name: '또르르 물방울', need: 4, power: 2.2, target: 'all' }, active: 'b_minyu',
+    look: { body: 'band13', variant: 'minyu', color: '#6DBDF0' } },
+  { id: 'b_canon', name: '카논', element: 'wood', rarity: 5, hp: 625, atk: 115, band: true, title: '숲의 바이올리니스트',
+    desc: '카논이 한 소절을 켜면 숲속 새들이 차례차례 따라 불러요.',
+    chain: { name: '나뭇잎 활 긋기', need: 4, power: 2.5, target: 'col3' }, active: 'b_canon',
+    look: { body: 'band13', variant: 'canon', color: '#7CC26C' } },
+  { id: 'b_oreu', name: '오르', element: 'light', rarity: 5, hp: 630, atk: 117, band: true, title: '오르골 발레리나',
+    desc: '태엽이 다 풀리면 꾸벅꾸벅 졸아요. 누가 감아 주면 다시 빙그르르!',
+    chain: { name: '빙글 피루엣', need: 4, power: 2.2, target: 'all' }, active: 'b_oreu',
+    look: { body: 'band13', variant: 'oreu', color: '#FFD968' } },
+  { id: 'b_rubato', name: '루바토', element: 'dark', rarity: 5, hp: 615, atk: 117, band: true, title: '밤의 피아니스트',
+    desc: '모두 잠든 밤에만 연주해요. 마지막 건반은 늘 살살 눌러요.',
+    chain: { name: '검은 건반 톡톡', need: 4, power: 0.8, target: 'random', hits: 4 }, active: 'b_rubato',
+    look: { body: 'band13', variant: 'rubato', color: '#8E74D6' } },
 ];
 
 // 플레이어(주인공) — 동료는 아니지만 같은 파츠 시스템으로 그림
@@ -4118,7 +4159,7 @@ __mods['src/data/skills.js'] = (() => {
 // 액티브 스킬 — effect 이름은 core/effects.js 의 핸들러와 연결됩니다.
 // 새 스킬 = 여기 한 줄 추가 (새로운 효과 종류라면 effects.js 에 핸들러 1개 추가)
 const ACTIVE_SKILLS = {
-"nm_hwadeok": {"name": "불씨가 활활!", "cost": 18, "effect": "hwadeok", "desc": "3턴간 새로 떨어지는 불 타일 확률 40%", "turns": 3, "probability": 0.4}, "nm_bangul": {"name": "금붕어야, 길을 열어줘!", "cost": 19, "effect": "bangul", "desc": "주변 8칸 중 일반 타일 최대 5개를 물로 변경"}, "nm_ssuk": {"name": "산속의 보약 한 첩", "cost": 18, "effect": "ssuk", "desc": "다음 연결 2회 동안 이동한 칸마다 HP 2% 회복 · 연결당 최대 16%"}, "nm_chorong": {"name": "주인공은 바로 너야!", "cost": 17, "effect": "chorong", "desc": "다른 동료의 다음 액티브 직접 피해 +50% · HP 비례·지속 피해 제외"}, "nm_kkamang": {"name": "깜깜한 밤이 왔어요", "cost": 18, "effect": "kkamang", "desc": "3턴간 새로 떨어지는 어둠 타일 확률 40%", "turns": 3, "probability": 0.4}, "nm_bulgasal": {"name": "아직도 배고파!", "cost": 19, "effect": "bulgasal", "desc": "모든 적에게 3배 → 5배 → 7배 피해 · 사용할 때마다 성장 · 던전 종료 시 초기화"}, "nm_cheongha": {"name": "여의주에 담긴 힘", "cost": 25, "effect": "cheongha", "desc": "직전 동료에게 최대 게이지의 60% 충전 · 자신과 게이지 충전 스킬 제외"}, "nm_sandeul": {"name": "산천초목아, 다시 피어라!", "cost": 24, "effect": "sandeul", "desc": "일반 타일을 새로 섞고 출발점부터 풀길 최대 6칸 생성 · 특수 칸 유지"}, "nm_wolha": {"name": "오늘은 내가 달이 될게", "cost": 25, "effect": "wolha", "desc": "내 주변 8칸의 일반 타일을 빛 타일로 바꿔요 · 대각선 포함, 최대 8칸"}, "nm_yeoubi": {"name": "아홉 번째 꼬리가 피는 밤", "cost": 24, "effect": "yeoubi", "desc": "모든 적에게 3배 피해 · 가장 먼 적에게 거리별 6~16배 추가 피해 · 다음 연결 2회 HP가 가장 높은 적에게 1.2배씩 3발"},
+"nm_hwadeok": {"name": "불씨가 활활!", "cost": 18, "effect": "hwadeok", "desc": "4턴간 새로 떨어지는 불 타일 확률 40%", "turns": 4, "probability": 0.4}, "nm_bangul": {"name": "금붕어야, 길을 열어줘!", "cost": 14, "effect": "bangul", "desc": "주변 8칸 중 일반 타일 최대 5개를 물로 변경"}, "nm_ssuk": {"name": "산속의 보약 한 첩", "cost": 18, "effect": "ssuk", "desc": "다음 연결 2회 동안 이동한 칸마다 HP 2% 회복 · 연결당 최대 16%"}, "nm_chorong": {"name": "주인공은 바로 너야!", "cost": 17, "effect": "chorong", "desc": "다른 동료의 다음 액티브 직접 피해 +50% · HP 비례·지속 피해 제외"}, "nm_kkamang": {"name": "깜깜한 밤이 왔어요", "cost": 18, "effect": "kkamang", "desc": "4턴간 새로 떨어지는 어둠 타일 확률 40%", "turns": 4, "probability": 0.4}, "nm_bulgasal": {"name": "아직도 배고파!", "cost": 19, "effect": "bulgasal", "desc": "모든 적에게 3배 → 5배 → 7배 피해 · 사용할 때마다 성장 · 던전 종료 시 초기화"}, "nm_cheongha": {"name": "여의주에 담긴 힘", "cost": 20, "effect": "cheongha", "desc": "모든 적에게 2배 피해 · 직전 동료에게 최대 게이지의 60% 충전 · 자신과 게이지 충전 스킬 제외", "power": 2}, "nm_sandeul": {"name": "산천초목아, 다시 피어라!", "cost": 24, "effect": "sandeul", "desc": "일반 타일을 새로 섞고 출발점부터 풀길 최대 6칸 생성 · HP 15% 회복 · 특수 칸 유지", "heal": 0.15}, "nm_wolha": {"name": "오늘은 내가 달이 될게", "cost": 20, "effect": "wolha", "desc": "내 주변 8칸의 일반 타일을 빛 타일로 바꿔요 · 대각선 포함, 최대 8칸"}, "nm_yeoubi": {"name": "아홉 번째 꼬리가 피는 밤", "cost": 24, "effect": "yeoubi", "desc": "모든 적에게 3배 피해 · 가장 먼 적에게 거리별 6~16배 추가 피해 · 다음 연결 2회 HP가 가장 높은 적에게 1.2배씩 3발"},
 
   fire_burst:   { name: '화르륵 폭발',   cost: 14, effect: 'damageAll',   power: 3.5, desc: '모든 적에게 공격력 3.5배 피해' },
   fire_meteor:  { name: '별똥불 낙하',   cost: 18, effect: 'damageRandom', power: 3, hits: 5, desc: '무작위 적에게 3배 피해 5회' },
@@ -4198,6 +4239,17 @@ const ACTIVE_SKILLS = {
   d_matcha_bomb:{name:'쌉싸름 말차 폭탄',cost:24,effect:'mincho997',power:2,maxPower:5,fearTurns:1,desc:'모든 적에게 2배 피해 · 체력이 많이 남은 적일수록 최대 5배 · 쌉싸름한 맛에 일반 적은 1턴 동안 겁먹고 도망가요(공격 못 함)'},
   d_brulee_crack:{name:'탁! 설탕 깨기',cost:25,effect:'brulee997',from:['fire','dark'],count:6,power:1.5,desc:'가까운 불·어둠 타일을 최대 6개 빛 강화 타일로 바꾸고 모든 적에게 1.5배 피해 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
   d_taro_foam:{name:'보랏빛 거품 톡',cost:25,effect:'brulee997',from:['water','light'],count:6,power:1.5,desc:'가까운 물·빛 타일을 최대 6개 어둠 강화 타일로 바꾸고 모든 적에게 1.5배 피해 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
+  // ★ 별빛 음악대
+  b_dudung:{name:'둥둥 박자',cost:17,effect:'dudung13',turns:2,desc:'다음 연결 2번 동안 모든 동료가 1체인 더 빨리 공격해요 (최소 3체인)'},
+  b_ppuppu:{name:'뿌우~!',cost:16,effect:'ppuppu13',heal:0.25,turns:2,desc:'HP 25% 회복 · 가시, 대포, 별똥별, 뜨거운 김, 모래폭풍이 2턴 동안 멈춰요'},
+  b_ttingka:{name:'등딱지에 쏙',cost:17,effect:'ttingka13',cap:0.08,turns:2,desc:'2턴 동안 아무리 센 공격도 한 번에 최대 HP의 8%까지만 다쳐요'},
+  b_chaeng:{name:'마무리 챙!',cost:17,effect:'chaeng13',power:0.7,max:10,desc:'다음 연결이 끝나면 챙! 이은 타일 1개마다 0.7배씩 모든 적을 공격해요 (최대 10개)'},
+  b_dumdum:{name:'낮은 울림',cost:18,effect:'dumdum13',power:2.5,ratio:0.2,turns:2,desc:'모든 적에게 2.5배 피해 · 2턴 동안 한 적이 맞으면 다른 적들도 그 피해의 20%를 받아요'},
+  b_allegro:{name:'모두 함께!',cost:25,effect:'allegro13',desc:'다음 연결에서 색에 상관없이 모든 동료가 함께 공격해요'},
+  b_minyu:{name:'찰랑찰랑 물잔',cost:21,effect:'minyu13',ratio:0.4,turns:4,desc:'최대 HP 40%만큼 피해를 대신 받아 주는 물방울이 생겨요 (다 쓰거나 4턴이 지나면 사라져요)'},
+  b_canon:{name:'돌림노래',cost:23,effect:'canon13',power:1.5,heal:0.05,turns:3,desc:'다음 연결 3번 동안, 연결이 끝날 때마다 모든 적에게 1.5배 피해 + HP 5% 회복'},
+  b_oreu:{name:'태엽 감기',cost:22,effect:'oreu13',power:3.5,desc:'모든 적에게 3.5배 피해 · 적이 쉬는 동안 한 번 더 움직여요 (이때는 게이지가 차지 않아요)'},
+  b_rubato:{name:'마지막 건반',cost:18,effect:'rubato13',heal:0.05,desc:'화면의 모든 어둠 타일을 강화 타일로 바꾸고 HP 5% 회복 · 강화 타일을 지나가면 그 연결의 체인 피해가 10%씩 올라요(최대 50%)'},
   royal_briar_thorns:{name:'잠든 장미정원',cost:23,effect:'royalBriar',desc:'일반 적은 2턴, 보스는 1턴 재워요. 다음 연결에서 모든 적이 기본·체인 피해를 60% 더 받아요.'},
 };
 
@@ -4431,17 +4483,40 @@ const EFFECTS = {
     b.hooks.popupPlayer('물길 '+n+'칸','#3288bf');
   },
   async ssuk(b){b.herb86=2;b.hooks.sfx('heal')},
+  // ── 별빛 음악대 ──
+  async dudung13(b,m,s){b.beat13=s.turns;b.hooks.popupPlayer('둥둥! 1체인 더 빨리','#D9553F');b.hooks.sfx('sparkle')},
+  async ppuppu13(b,m,s){b.heal(Math.round(b.maxHp*s.heal));b.hush13=s.turns;b.hooks.popupPlayer('함정 멈춤 '+s.turns+'턴','#2F86C8');b.hooks.sfx('sparkle')},
+  async ttingka13(b,m,s){b.shell13={cap:s.cap,turns:s.turns};b.hooks.popupPlayer('등딱지에 쏙!','#418F53');b.hooks.sfx('sparkle')},
+  async chaeng13(b,m,s){b.crash13={m,power:s.power,max:s.max};b.hooks.popupPlayer('마지막에 챙!','#B8901A');b.hooks.sfx('sparkle')},
+  async dumdum13(b,m,s){
+    for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
+    b.low13={ratio:s.ratio,turns:s.turns};b.hooks.sfx('boom')},
+  async allegro13(b){b.ally13=true;b.hooks.popupPlayer('다음 연결은 모두 함께!','#D9553F');b.hooks.sfx('sparkle')},
+  async minyu13(b,m,s){const n=Math.round(b.maxHp*s.ratio);b.glass13={hp:n,max:n,turns:s.turns};b.hooks.popupPlayer('물방울 보호 '+n,'#2F86C8');b.hooks.sfx('sparkle')},
+  async canon13(b,m,s){b.round13={m,left:s.turns,power:s.power,heal:s.heal};b.hooks.popupPlayer('돌림노래 시작!','#418F53');b.hooks.sfx('sparkle')},
+  async oreu13(b,m,s){
+    for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
+    b.espresso997=true;b.hooks.popupPlayer('한 번 더 움직여요!','#B8901A');b.hooks.sfx('boom')},
+  async rubato13(b,m,s){
+    const list=b.darks13(),n=list.length;b.keyFx13=[];b.keyBar13=[];b.hooks.sfx('skill');
+    for(let c=0,k=0;c<b.board.cols;c++){   // 왼쪽 줄부터 건반을 훑듯이
+      b.keyBar13.push({c,at:performance.now()});
+      for(const q of list.filter(q=>q.c===c)){b.board.get(q.r,q.c).enh997=true;b.keyFx13.push({r:q.r,c:q.c,at:performance.now()});b.hooks.burst(q.r,q.c,m.el,7);b.hooks.sfx('step',5+k++)}
+      await b.wait(85);
+    }
+    b.hooks.popupPlayer('어둠 타일 '+n+'개 강화!','#6B4FB0');b.hooks.sfx('sparkle');b.hooks.shake(8);await b.wait(260);b.heal(Math.round(b.maxHp*s.heal));await b.wait(160)},
   async chorong(b){b.lamp86=true;b.hooks.sfx('sparkle')},
   async bulgasal(b,m){
     b.growth86=Math.min(3,b.growth86+1);
     for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,1+2*b.growth86),{color:m.el,big:true});
     b.hooks.popupPlayer(['','아기','강철','황금'][b.growth86]+' 불가살이!','#ed804e');b.hooks.sfx('boom')
   },
-  async cheongha(b){
+  async cheongha(b,m,s){
+    for(const e of b.aliveEnemies())b.damageEnemy(e,b.skillDamage(m,e,s.power),{color:m.el,big:true});
     const a=b.last86,v=a.gauge;a.gauge=Math.min(a.cost,v+Math.round(a.cost*.6));
     b.hooks.popupPlayer(a.def.name+' +'+(a.gauge-v),'#368ad4');b.hooks.sfx('sparkle')
   },
-  async sandeul(b){
+  async sandeul(b,m,s){
     const spots=b.garden86(),open=new Map(spots.map(q=>[q.r*10+q.c,q])),path=[];
     let best=[];
     function extend(p){
@@ -4454,7 +4529,7 @@ const EFFECTS = {
     }
     extend(b.player);
     for(const q of spots)b.paint86(q,best.includes(q)?'wood':b.rng.pick(b.board.colors));
-    b.hooks.popupPlayer('풀길 '+best.length+'칸','#51955c');b.hooks.sfx('sparkle')
+    b.hooks.popupPlayer('풀길 '+best.length+'칸','#51955c');b.heal(Math.round(b.maxHp*s.heal));b.hooks.sfx('sparkle')
   },
   async wolha(b,m){
     const cells=b.moonCells94();
@@ -5039,6 +5114,7 @@ class Battle {
     this.turnsLeft = this.floor.turns + (this.d.raid ? 0 : Math.min(4, this.mods.turns || 0));
     this.timeUp = false;
     this.enemies = []; this.followers = []; this.pathColor = null;
+    this.beat13=this.hush13=0;this.keyBar13=this.keyFx13=null;this.ally13=false;this.glass13=this.round13=this.crash13=this.low13=this.shell13=null;
     this.moon86=this.fox86=this.herb86=0;this.lamp86=false;this.last86=null;this.castPair86=null;
     this.flowers83=new Set();this.ball83=this.briar83=this.sea83=false;
     // Temporary buffs reset on entering the next floor. Revival usage remains dungeon-wide.
@@ -5282,6 +5358,21 @@ class Battle {
   }
   // ── v9.58 3부 18막 ♨️ 증기 만능 블록 · 19막 ⏳ 모래시계 메아리 ──
   far86(){return this.aliveEnemies().reduce((a,e)=>!a||cheb(e,this.player)>cheb(a,this.player)?e:a,null)}
+  // 별빛 음악대: 연결이 끝난 뒤 이어지는 연주
+  async encore13(n){
+    this.ally13=false;if(this.beat13)this.beat13--;
+    const c=this.crash13,r=this.round13;this.crash13=null;
+    const play=async(m,power,name)=>{
+      const list=this.aliveEnemies();if(!list.length)return;
+      this.hooks.popupPlayer(name,m.el==='light'?'#B8901A':'#418F53');this.hooks.sfx('skill');this.hooks.shake(6);
+      this.beginDamageBatch();
+      for(const e of list){this.hooks.burst(e.r,e.c,m.el,8);this.damageEnemy(e,this.skillDamage(m,e,power),{color:m.el,big:true})}
+      this.endDamageBatch();this.hooks.update();await this.wait(300);
+    };
+    if(c)await play(c.m,c.power*Math.min(c.max,n),'챙! '+Math.min(c.max,n)+'개');
+    if(r){await play(r.m,r.power,'돌림노래 '+(4-r.left)+'절');this.heal(Math.round(this.maxHp*r.heal));if(--r.left<=0)this.round13=null}
+  }
+  darks13(){return this.garden86().filter(q=>{const t=this.board.get(q.r,q.c);return t.color==='dark'&&!t.enh997})}
   garden86(){return this.flowerCells83().filter(q=>!(this.chest?.r===q.r&&this.chest.c===q.c)&&!this.beamAtSafe86(q))}
   beamAtSafe86(q){return this.beacon&&this.beamAt(q.r,q.c)}
   water86(){return this.garden86().filter(q=>cheb(q,this.player)===1&&this.board.get(q.r,q.c).color!=='water')}
@@ -5304,7 +5395,8 @@ class Battle {
     if(!best)return false;e.r=best.r;e.c=best.c;return true;
   }
   paint86(q,color){const tile=this.board.get(q.r,q.c);tile.color=color;tile.pop=.01;if(color==='wood'||color==='water')this.hooks.burst(q.r,q.c,color,3)}
-  need86(m){const n=this.moon86?Math.max(3,m.def.chain.need-1):m.def.chain.need;return this.free997?Math.max(3,n-1):n}
+  need86(m){return this.moon86||this.beat13?Math.max(3,m.def.chain.need-1):m.def.chain.need}
+  ally86(m,color){return m.el===color||this.moon86===2||!!this.ally13}
   moonCells94(){return this.freeCells(1).filter(({r,c})=>cheb({r,c},this.player)===1&&!this.steamAt(r,c)&&!this.floodAt(r,c)&&this.board.get(r,c)?.color!=='light')}
   reason86(m){
     if(m.skill.effect==='wolha'&&!this.moonCells94().length)return '주변에 빛으로 바꿀 일반 타일이 없어요';
@@ -5316,6 +5408,10 @@ class Battle {
     if(k==='bangul'&&!this.water86().length)return '주변에 바꿀 타일이 없어요';
     if(k==='brulee997'&&!this.garden97(m.skill.from).length)return '바꿀 '+[].concat(m.skill.from).map(k=>this.elName97(k)).join('·')+' 타일이 없어요';
     if(k==='espresso997'&&this.espresso997)return '이미 한 잔 마셨어요! 먼저 연결해 주세요';
+    if(k==='oreu13'&&this.espresso997)return '태엽이 이미 감겨 있어요! 먼저 연결해 주세요';
+    if(k==='allegro13'&&this.ally13)return '다들 준비됐어요! 먼저 연결해 주세요';
+    if(k==='chaeng13'&&this.crash13)return '이미 기다리는 중이에요! 먼저 연결해 주세요';
+    if(k==='rubato13'&&!this.darks13().length)return '강화할 어둠 타일이 없어요';
     if(k==='sandeul'&&!this.garden86().length)return '바꿀 일반 타일이 없어요';
     if(k==='chorong'&&this.lamp86)return '이미 등불이 켜져 있어요';
     if(k==='ssuk'&&this.herb86)return '아직 보약 효과가 남아 있어요';
@@ -5367,6 +5463,7 @@ class Battle {
     this.hooks.update(); await this.wait(620);
   }
   async gimTurn11() {   // 적 차례 직전: 김 칸 숫자와 모래가 줄어든다
+    if (this.hush13) return false;
     await this.hotBurst11();
     const h = this.hourglasses && this.hourglasses[0];
     if (h && this.hp > 0) {
@@ -5673,6 +5770,7 @@ class Battle {
     if (e.hp === 0 && e.def.raid) for (const o of this.enemies) if (o !== e && o.hp > 0) { o.hp = 0; o.dying = 0.01; this.stats.kills++; }
     e.hurt = 1;
     this.stats.damage += dmg;
+    if (this.low13 && opts.color && !opts.low13) for (const o of this.aliveEnemies()) if (o !== e) this.damageEnemy(o, Math.max(1, Math.round(dmg * this.low13.ratio)), { color: 'dark', raw: true, low13: true, quiet: !this.damageBatch });
     const aff = opts.color ? affinity(opts.color, e.el) : 1;
     if (this.damageBatch) {
       let entry = this.damageBatch.get(e.uid);
@@ -5682,7 +5780,7 @@ class Battle {
       }
       entry.numbers.push(dmg);
       entry.big ||= !!opts.big;
-    } else {
+    } else if (!opts.quiet) {
       this.hooks.popup(e.r, e.c, String(dmg), opts.color, { big: opts.big, aff });
     }
     this.hooks.burst(e.r, e.c, opts.color, opts.big ? 14 : 6);
@@ -5706,6 +5804,13 @@ class Battle {
     if(this.sea83||this.shield)dmg=Math.round(dmg*Math.min(this.sea83?.15:1,this.shield?.ratio??1));
     if (this.guardCut) dmg = Math.max(1, Math.round(dmg * (1 - this.guardCut)));
     if (this.mods.defCut) dmg = Math.max(1, Math.round(dmg * (1 - Math.min(0.4, this.mods.defCut))));
+    if (this.shell13) { const cap = Math.max(1, Math.round(this.maxHp * this.shell13.cap)); if (dmg > cap) { dmg = cap; this.hooks.popup(this.player.r - 0.6, this.player.c, '등딱지!', '#418F53'); } }
+    if (this.glass13) {
+      const g = this.glass13, a = Math.min(g.hp, dmg); g.hp -= a; dmg -= a;
+      if (g.hp <= 0) this.glass13 = null;
+      this.hooks.popup(this.player.r - 0.6, this.player.c, g.hp > 0 ? '물방울 −' + a : '물방울 톡!', '#2F86C8'); this.hooks.burst(this.player.r, this.player.c, 'water', 8);
+      if (dmg <= 0) { this.hooks.sfx('sparkle'); this.hooks.update(); return; }
+    }
     this.hp = Math.max(0, this.hp - dmg);
     if(this.hp === 0 && this.phoenixWard > 0 && !this.reviveUsed) {
       this.reviveUsed=true;this.phoenixWard=0;
@@ -5756,7 +5861,7 @@ class Battle {
     const acted = new Set();
     this.followers = this.party.map((m, index) => ({ ...m, partyIndex: index,
       r: start.r, c: start.c, dx: start.c, dy: start.r, attack: 0 }))
-      .filter((m) => m.el === color);
+      .filter((m) => m.el === color || this.ally13);
 
     for (let i = 0; i < path.length; i++) {
       const p = path[i];
@@ -5802,7 +5907,7 @@ class Battle {
       // 맥스 체인 보너스는 미리 그려진 전체 경로 길이를 기준으로 계산합니다.
       for (let k = 0; k < this.party.length; k++) {
         const m = this.party[k];
-        if ((m.el !== color && this.moon86!==2) || acted.has(k) || i + 1 + windSoFar * 2 < this.need86(m) || !this.aliveEnemies().length) continue;
+        if (!this.ally86(m, color) || acted.has(k) || i + 1 + windSoFar * 2 < this.need86(m) || !this.aliveEnemies().length) continue;
         acted.add(k);
         if(!this.hooks.skillFx||!this.hooks.skillFx())this.hooks.banner(`${m.def.name} · ${m.def.chain.name}`, m.el);
         this.hooks.cutin(k, m.def.chain.name, 'chain');
@@ -5817,7 +5922,7 @@ class Battle {
         { let dealt997 = 0; const reps997 = this.double997 > 0 ? 2 : 1;
           for (let rr = 0; rr < reps997; rr++) {
             if (rr) { this.endDamageBatch(); this.hooks.popupPlayer('두 번 공격!', '#F06A8A'); this.hooks.sfx('hit', k + 4); await this.wait(150); this.beginDamageBatch(); }
-            for (const e of targets) { if (e.hp <= 0) continue; const hp0 = e.hp; this.damageEnemy(e, Math.max(1,Math.round(this.chainDamage(m, e, len, combo)*(m.el===color?1:.7))), { color: m.el, big: true }); dealt997 += hp0 - e.hp; }
+            for (const e of targets) { if (e.hp <= 0) continue; const hp0 = e.hp; this.damageEnemy(e, Math.max(1,Math.round(this.chainDamage(m, e, len, combo)*(m.el===color||this.ally13?1:.7))), { color: m.el, big: true }); dealt997 += hp0 - e.hp; }
           }
           if (m.def.chain.drain && dealt997 > 0) { const h997 = Math.min(Math.round(this.maxHp * (m.def.chain.drainMax || 0.06)), Math.round(dealt997 * m.def.chain.drain)); if (h997 > 0) this.heal(h997); }
           if (m.def.chain.cocoa && len >= 7) { const list = this.aliveEnemies(); if (list.length) { const t997 = list.reduce((a, x) => x.hp > a.hp ? x : a); t997.cocoa997 = true; this.hooks.popup(t997.r, t997.c, '코코아 가루! 다음 공격 1회 무효', '#7A4A2E', { big: true }); } }
@@ -5875,6 +5980,7 @@ class Battle {
       }
     }
 
+    await this.encore13(path.length);
     if(this.herb86){this.heal(Math.round(this.maxHp*.02*Math.min(8,path.length)));this.herb86--}
     if(this.fox86){
       const fox=this.party.find(m=>m.id==='nm_yeoubi');
@@ -5903,7 +6009,7 @@ class Battle {
     if(this.chainBoost && --this.chainBoost.actionsLeft <= 0) this.chainBoost=null;
     const free997 = this.free997; this.free997 = false;
     if (await this.checkFloorClear()) { this.busy = false; return; }
-    if (free997) { this.hooks.banner('시간이 다시 흘러요', 'dark', true); this.restoreStoryMove(); this.busy = false; this.hooks.update(); return; }
+    if (free997) { this.hooks.banner('태엽이 다 풀렸어요', 'light', false); this.restoreStoryMove(); this.busy = false; this.hooks.update(); return; }
     const effectCleared = await this.enemyPhase();
     if (effectCleared || this.result) { this.busy=false; this.hooks.update(); return; }
     this.endTurn();
@@ -6014,7 +6120,7 @@ class Battle {
     if (this.conveyors && this.conveyors.length) this.conveyorTick();
     if (this.auroraRes && --this.auroraRes.t <= 0) this.auroraShift();
     if (this.frostN && !this.frost.length && ++this.frostCd >= 3) { this.frostCd = 0; this.placeFrost(this.frostN); this.hooks.banner('❄️ 얼음 껍질이 다시 얼었어요! 옆을 지나가 깨 보세요', 'water', true); }
-    for (const g of this.gims) {
+    if (!this.hush13) for (const g of this.gims) {
       if (g.armed) continue;
       if (--g.t > 0) continue;
       g.armed = this.gimCells(g);
@@ -6023,6 +6129,7 @@ class Battle {
     }
   }
   async fireGims() {
+    if (this.hush13) return false;
     let fired = false;
     for (const g of this.gims) {
       if (!g.armed) continue;
@@ -6192,6 +6299,8 @@ class Battle {
       if(--this.regen.turns<=0)this.regen=null;
     }
     this.sea83=false;
+    if(this.hush13)this.hush13--;
+    for(const k of ['shell13','glass13','low13'])if(this[k]&&--this[k].turns<=0)this[k]=null;
     if(this.shield){this.guards992=this.guards992.filter(g=>--g.turns>0);this.shield=this.guards992[0]||null}
     if(this.phoenixWard>0)this.phoenixWard--;
     for(const e of this.aliveEnemies())if(e.delayImmune>0)e.delayImmune--;
@@ -7226,6 +7335,7 @@ function drawRoyal08(g,L,x,y,s,t,o={}){
 const OUTFIT_RG = {
   moonkk: { face: [0.02, 0.72], ex: 0.11, neck: [0.02, 0.6], back: [0.03, 0.82], pin: [-0.27, -0.3, 0.85], veil: [-0.5, 0.27] },
   moon06: { face: [-0.2, 0.7], ex: 0.11, neck: [-0.13, 0.66], back: [0.0, 0.82], pin: [-0.25, -0.4, 0.85], veil: [-0.52, 0.27] },
+  band13: { face: [-0.17, 0.7], ex: 0.13, neck: [-0.02, 0.6], back: [0.03, 0.82], pin: [-0.25, -0.4, 0.85], veil: [-0.5, 0.27] },
   night86: { face: [-0.05, 0.72], ex: 0.12, neck: [-0.06, 0.6], back: [0.03, 0.82], pin: [-0.25, -0.33, 0.85], veil: [-0.47, 0.27] },
   royal:     { face: [-0.165, 0.7], ex: 0.11, neck: [-0.115, 0.66], back: [0.0, 0.82], pin: [-0.25, -0.4, 0.85], veil: [-0.52, 0.27] },
   snowfairy: { face: [-0.2, 0.68], ex: 0.102, neck: [-0.133, 0.6], back: [-0.01, 0.82], pin: [-0.25, -0.43, 0.85], veil: [-0.57, 0.27] },
@@ -7945,7 +8055,204 @@ function drawMarket(g,L,x,y,s,t,o={}){
  g.restore()
 }
 const line06 = (s) => Math.max(0.8, s * 0.027);   // v9.98.06 말랑던전 공통 외곽선
+// 별빛 음악대 시리즈 · 말랑 기준 그림체
+function drawBand13(g,L,x,y,s,t,o={}){
+ const k=L.variant,dim=L.color==='#CDBFAF',mood=L.mood90,ink=dim?'#A99E93':'#574354',eyeC=dim?'#918778':'#3E2F48',OF=(o.noOutfit||dim)?null:L.outfit,hat=!!(OF&&OF.head&&!/pin$/.test(OF.head)),C=c=>dim&&c?(c==='#fff'?'#DDD3C6':'#C9BEB0'):c,skin='#FFEADB',cream='#FFF4E0',gold='#FFD46F',gd='#D99A3A',
+  T=o.still?0:t,wave=Math.sin(T*3.1),blink=!o.still&&(T+(o.seed||0)*.03)%3.7>3.55,LW=line06(s)*100/s,IN=LW*.7;
+ const pc=drawBand13.pc||(drawBand13.pc=new Map()),path=d=>{let p=pc.get(d);if(!p){if(pc.size>900)pc.clear();pc.set(d,p=new Path2D(d))}return p};
+ const S=(p,c,w=LW,e=ink)=>{if(c){g.fillStyle=C(c);g.fill(p)}if(w){g.lineWidth=w;g.strokeStyle=dim?ink:e;g.stroke(p)}},
+  P=(d,...a)=>S(path(d),...a),E=(a,b,r,h,c,w,e,z=0)=>{const p=new Path2D;p.ellipse(a,b,r,h,z,0,7);S(p,c,w,e)},
+  both=f=>{g.save();f(1);g.scale(-1,1);f(-1);g.restore()},at=(a,b,z,q,f)=>{g.save();g.translate(a,b);g.rotate(z);g.scale(q,q);f();g.restore()};
+ const star=(a,b,r,c=gold,w=1.8)=>at(a,b,0,r/10,()=>P('M0 -11Q2 -2.4 10 0Q2 2.4 0 11Q-2 2.4 -10 0Q-2 -2.4 0 -11Z',c,w*10/r)),
+  leaf=(a,b,z,q,c)=>at(a,b,z,q,()=>{P('M0 8Q-10 -1 0 -13Q10 -1 0 8Z',c,2.3/q);P('M0 5V-5',null,1.3/q)}),
+  hand=(a,b,c=skin,r=6.7)=>E(a,b,r,r,c),foot=c=>both(()=>P('M4 34H17Q19 43 11 43.5Q3 43.5 4 34Z',c)),
+  note=(a,b,q,c,z=0,two=0)=>at(a,b,z,q,()=>{const f=()=>{if(two)P('M-6 7V-9L8 -12V4',null,3.4);else P('M3 7V-10Q4 -5 10 -4',null,3.4)};g.save();if(two){P('M-6 7V-9L8 -12V4M-6 -5L8 -8',null,LW*1.7/q+3);P('M-6 7V-9L8 -12V4M-6 -5L8 -8',null,3.2,c);E(-9,7.6,4.6,3.7,c,LW*.85/q,ink,-.3);E(5,4.6,4.6,3.7,c,LW*.85/q,ink,-.3)}else{P('M3 7V-10Q4 -5 10 -4',null,LW*1.7/q+3);P('M3 7V-10Q4 -5 10 -4',null,3.2,c);E(-.4,7.6,4.8,3.9,c,LW*.85/q,ink,-.3)}g.restore()}),
+  crown=(a,b,z,q,gem)=>at(a,b,z,q,()=>{P('M-13 5L-15 -8L-7 -2.6L0 -13L7 -2.6L15 -8L13 5Q0 9 -13 5Z',gold,LW/q);P('M-11.6 1.6Q0 5 11.6 1.6',null,IN*.8/q,gd);E(0,-1.4,2.8,3.2,gem,IN*.9/q);E(0,-13.6,2.4,2.4,gem,IN*.9/q);both(()=>E(15,-9,2,2,'#FFF4D8',IN*.9/q))});
+ const face=(Y=-20,m={})=>{const X=m.x||11;
+  if(!dim)both(()=>E(X+(m.bx??9),Y+9.2,m.bw||5,3.4,m.blush||'rgba(241,112,145,.34)',0));
+  if(mood==='happy')both(()=>P(`M${X-4.2} ${Y+1.5}Q${X} ${Y-5.5} ${X+4.2} ${Y+1.5}`,null,2.5,eyeC));else   if(blink||m.sleep)both(()=>P(m.sleep===2?`M${X-4.4} ${Y+1.6}Q${X} ${Y-4.6} ${X+4.4} ${Y+1.6}`:`M${X-4.4} ${Y-.5}Q${X} ${Y+4.6} ${X+4.4} ${Y-.5}`,null,2.5,eyeC));
+  else{g.save();if(m.lid){g.beginPath();g.rect(-40,Y-2.4,80,20);g.clip()}for(const v of [-1,1]){E(v*X,Y,4,6,eyeC,0);E(v*X-1.1,Y-(m.lid?.2:2.2),1.45,1.6,'#fff',0)}g.restore();
+   if(m.lid)both(()=>{P(`M${X-5} ${Y-2}Q${X} ${Y-4} ${X+5.8} ${Y-1}`,null,2.3,eyeC)})}
+  if(m.lash&&mood!=='happy')both(()=>P(`M${X+2.8} ${Y-4.4}Q${X+5} ${Y-5} ${X+6.4} ${Y-7.4}M${X+3.8} ${Y-1.4}Q${X+6.4} ${Y-1.6} ${X+7.8} ${Y-3.6}`,null,1.7,eyeC));
+  if(m.brow)both(()=>P(m.brow===2?`M${X-4} ${Y-9}L${X+6} ${Y-12.4}`:`M${X-4} ${Y-11}Q${X+1} ${Y-13.4} ${X+5} ${Y-11}`,null,m.brow===2?2.8:1.8,m.bc||ink));
+  if(m.nose)E(0,Y+4.6,m.nose,m.nose*.68,eyeC,0);const my=Y+(m.my??9.6);
+  if(m.mouth===0)return;if(mood==='shock')E(0,my+2,2.3,2.8,eyeC,0);else if(mood==='sad')P(`M-3.6 ${my+3}Q0 ${my-1} 3.6 ${my+3}`,null,2.4);else if(m.cat)P(`M-4.8 ${my}Q-2.4 ${my+3.6} 0 ${my}Q2.4 ${my+3.6} 4.8 ${my}`,null,2.2);
+  else if(m.open)P(`M-4.6 ${my-.8}H4.6Q4 ${my+5.6} 0 ${my+5.6}Q-4 ${my+5.6} -4.6 ${my-.8}Z`,'#E9687C',1.9);
+  else if(m.smirk)P(`M-3.6 ${my+1.4}Q1.4 ${my+4.6} 4.8 ${my-.8}`,null,2.4);else P(`M-4 ${my}Q0 ${my+5.2} 4 ${my}`,null,2.5)};
+ const BODY='M-15 0Q0 -5 15 0Q28 12 28.5 32Q0 47 -28.5 32Q-28 12 -15 0Z',ROBE='M-16 0Q0 -5 16 0L32 34Q0 48 -32 34Z';
+ g.save();g.translate(x,y);if(o.flip)g.scale(-1,1);if(o.alpha!=null)g.globalAlpha*=o.alpha;g.scale(s/100,s/100);
+ if(!o.noShadow){g.fillStyle='rgba(50,40,60,.15)';g.beginPath();g.ellipse(0,44,33,6.6,0,0,7);g.fill()}
+ g.translate(0,-2.2*wave);g.lineJoin=g.lineCap='round';
+ const wear=q=>{if(!OF)return;for(const w of q){const v=w==='neck'&&!OF.neck&&OF.back==='cape'?'cape_front':OF[w];if(!v)continue;g.save();g.scale(100/s,100/s);g.lineWidth=line06(s)*1.18;drawOutfit(g,{...L,body:'band13'},s,t,w,v);g.restore()}};
+ wear(['back']);
+ if(k==='dudung'){ // 불 4성 · 레서판다 · 큰북
+  const c='#EE7A4E',d='#A6473A';
+  // 줄무늬 꼬리
+  P('M18 34Q34 44 45 30Q55 14 46 -2Q40 -10 33 -3Q38 12 30 20Q24 24 18 22Z',c);
+  P('M35 -5Q42 -4 48 2L50.6 9Q43 5 36.4 8ZM36 14Q43 13 50.4 18L46 28Q39 20 32 20Z',d,0);P('M18 34Q34 44 45 30Q55 14 46 -2Q40 -10 33 -3Q38 12 30 20Q24 24 18 22Z',null);
+  foot(d);P(BODY,c);both(()=>{P('M10 -40Q15 -60 30 -57Q38 -50 30 -31Z','#FFF8EE');P('M17 -41Q20 -51 28 -50Q31 -45 27 -36Z',d,0)});
+  E(0,-20,33.5,28.5,c);
+  P('M-31 -14Q-31 6 0 8Q31 6 31 -14Q22 -19 14 -9Q8 -16 0 -16Q-8 -16 -14 -9Q-22 -19 -31 -14Z','#FFF8EE',0);
+  both(()=>{P('M7 -31Q13 -39 21 -34Q22 -28 16 -28Q10 -27.6 7 -31Z','#FFF8EE',0);P('M15 -12Q24 -8 25 3L17.6 5.4Q18 -4 12 -10Z','#EFA27E',0)});E(0,-20,33.5,28.5,null);
+  face(-20,{nose:3.8,cat:1,x:12,bx:10,blush:'rgba(241,112,145,.0)'});
+  // 북
+  if(!hat){P('M-9 -46Q0 -51 9 -46L11 -57Q0 -62 -11 -57Z','#D9443F');P('M-10.6 -48.6Q0 -53.6 10.6 -48.6',null,2.6,gold);star(0,-55,4.2,gold,1.4);E(0,-63,3.4,3.8,'#FFF4E0',IN)}
+  E(0,24,22.5,20,'#D9443F');E(0,24,18.4,16,'#FFF6E4',IN);for(let i=0;i<10;i++){const a=i*Math.PI/5;E(Math.cos(a)*20.5,24+Math.sin(a)*18,1.3,1.3,gold,0)}star(0,24,8.4,'#FF9C54',1.8);
+  both(()=>{P('M29 12L37 -6',null,5.4);P('M29 12L37 -6',null,2.3,'#E3B07A');E(38.6,-10+wave,6.4,6.2,'#FFF1D2');hand(28,14,d)});
+ }else if(k==='ppuppu'){ // 물 4성 · 아기 물범 · 호른
+  const c='#A9D5F2',c2='#4C95DC',sp='#7FB9E2';
+  P('M8 34Q26 42 34 34Q36 24 46 22Q47 29 43 32Q51 33 53 39Q44 45 34 42Q20 49 4 42Z',c);P('M39 33L44 28M40 37L47 38',null,IN,'#5F9FCB');
+  P('M-16 0Q0 -5 16 0Q31 13 30 32Q26 44 0 44Q-26 44 -30 32Q-31 13 -16 0Z',c);P('M-13 5Q0 1 13 5Q22 18 20 35Q0 43 -20 35Q-22 18 -13 5Z','#F5FBFF',0);
+  E(0,-20,35,28.5,c);for(const [a,b,q] of [[-25,-32,3],[-19,-38,2],[26,-31,2.6],[21,-37.6,1.8]])E(a,b,q,q*.8,sp,0);
+  both(()=>E(6.8,-7.4,9.4,7.6,'#F5FBFF',0));both(()=>{P('M15 -8.6L27 -11M15.4 -5.4L27 -4.4',null,1.5,'#6B8FB0');E(7.6,-6.4,.9,.9,'#8FB4CF',0)});
+  face(-19,{x:14,nose:4.3,my:9.2,cat:1,bx:8.4});both(()=>E(12.6,-28.6,3,1.7,'#F5FBFF',0));
+  if(!hat){P('M-23 -41Q-25 -57 0 -58Q26 -57 22 -41Q0 -50 -23 -41Z',c2);P('M-20 -44.6Q0 -52.8 19.6 -44.6',null,2.2,'#CFEBFF');P('M4 -58Q4 -63 9 -64.6',null,3.4);star(-14,-49.4,4.4,'#fff',1.4)}
+  P('M-17 6Q0 12.6 17 6L17.6 11Q0 17.4 -17.6 11Z',c2);
+  // 호른: 큰 나팔 + 동그란 관
+  at(-3,27+wave*.5,-.08,1,()=>{P('M8 -7Q20 -10 21 -27L41 -20Q37 3 12 9Z',gold);E(31,-23.6,11,5.4,'#E39B36',LW,ink,.34);E(31,-23.2,6.4,2.4,'#B9702A',0,ink,.34);
+   E(0,0,11.4,11.4,null,8.4);E(0,0,11.4,11.4,null,4,gold);P('M-8 8.4Q-13 13 -18 8',null,7);P('M-8 8.4Q-13 13 -18 8',null,2.9,gold);P('M-7 -7.4A10.6 10.6 0 0 1 2 -10.8',null,1.6,'#FFF4D0')});
+  P('M-27 12Q-39 22 -26 32Q-16 35 -13 28Q-21 25 -19 16Z',c);P('M27 14Q34 27 22 36Q12 38 11 31Q19 27 19 18Z',c);
+  note(46,-37+wave*2,.8,'#6DBBF2',.1);
+ }else if(k==='ttingka'){ // 풀 4성 · 거북이 · 우쿨렐레
+  const c='#B4DE8B',sh='#5FAE63',sh2='#8ACB7C';
+  P('M-20 38Q-49 34 -46 8Q-42 -14 -18 -14H18Q42 -14 46 8Q49 34 20 38Q0 44 -20 38Z',sh);P('M-41 10Q-38 -6 -22 -8M41 10Q38 -6 22 -8M-42 18Q-38 31 -22 34M42 18Q38 31 22 34',null,4,sh2);P('M-46 12L-36 14M46 12L36 14M-33 -7L-26 2M33 -7L26 2M-34 34L-27 26M34 34L27 26',null,IN,'#3F8450');
+  foot(c);P(BODY,c);P('M-15 6Q0 1 15 6Q21 20 18 34Q0 42 -18 34Q-21 20 -15 6Z','#FFF3CE',0);P('M-17.6 26Q0 32 17.6 26',null,IN,'#E0C98E');
+  E(0,-20,33,28.5,c);both(()=>E(20,-33,3.6,2.8,'#8FC56C',0));E(24,-38,2.2,1.8,'#8FC56C',0);
+  face(-18,{my:8.6,open:1,x:12});
+  // 밀짚모자
+  if(!hat){E(0,-40,32,8,'#FFE09A',LW,ink,-.05);P('M-18 -42Q-19 -61 0 -61.5Q19 -61 18 -42Q0 -36.6 -18 -42Z','#FFE09A');P('M-18.4 -46Q0 -40 18.4 -46L18.2 -41.6Q0 -36 -18.2 -41.6Z','#F2756B',IN);P('M-9 -58Q-13 -53 -13 -49M4 -59Q9 -55 9 -48.4',null,IN*.8,'#D9A94F');leaf(17,-49,.7,.72,'#7FCB70')}
+  // 우쿨렐레
+  at(-3,24+wave*.5,-.56,1,()=>{P('M8 -3.6H37V3.6H8Z','#A9683C');P('M36 -6.4H47V6.4H36Z','#C98A55');for(const v of [-1,1]){E(39.6,v*7.6,1.9,1.9,'#FFF4D8',1.5);E(44.4,v*7.6,1.9,1.9,'#FFF4D8',1.5)}
+   P('M12 -8.6Q6 -11 1 -9Q-4 -14 -12 -12Q-22 -8 -22 0Q-22 8 -12 12Q-4 14 1 9Q6 11 12 8.6Q15 0 12 -8.6Z','#E8A55E');E(-2,0,4.8,4.8,'#7A452B',IN);P('M-14 -5V5',null,2.8,'#7A452B');P('M-14 -1.8H38M-14 1.8H38',null,.9,'#FFF6E0')});
+  hand(-13,33,c,6.4);hand(24,8,c,6.4);
+ }else if(k==='chaeng'){ // 빛 4성 · 병아리 · 심벌즈
+  const c='#FFD95E';
+  both(()=>P('M10 36V42M4 44.6L10 41L16 44.6',null,5.4));both(()=>P('M10 36V42M4 44.6L10 41L16 44.6',null,2.4,'#FF9F45'));
+  P('M-16 0Q0 -5 16 0Q31 13 30 27Q22 42 0 41.5Q-22 42 -30 27Q-31 13 -16 0Z',c);
+  // 악대 조끼
+  P('M-17 1Q0 10 17 1Q26 11 27 24Q15 32 0 32.5Q-15 32 -27 24Q-26 11 -17 1Z','#FF8F5A');P('M-6 4Q0 7 6 4V31.6H-6Z','#FFF8EA',IN);for(const b of [12,19.6,27])E(0,b,1.8,1.8,gold,1.3);P('M-26 21Q-15 28 -6.6 28.6M26 21Q15 28 6.6 28.6',null,2,gold);
+  // 볏 깃털
+  P('M-5 -46Q-17 -51 -14 -61Q-7 -60 -4 -54Q-5 -66 3 -70Q9 -64 6 -55Q11 -61 18 -58Q17 -49 7 -45Z',c);
+  E(0,-20,33.5,29,c);P('M-15 -42Q-6 -46.4 2 -46',null,3.4,'#FFF1B0');
+  face(-20,{mouth:0,x:12.4,bx:8.6});P('M-7.6 -12Q0 -17.4 7.6 -12L0 -8.4Z','#FF9F45',2.2);P('M-6.4 -10.6L0 -8.2L6.4 -10.6Q4 -2.8 0 -2.4Q-4 -2.8 -6.4 -10.6Z','#F07B6A',2.2);
+  // 심벌즈
+both(v=>{at(37,8-wave*1.2,-.3,1,()=>{E(2.4,1,14,19.4,'#E3A233');E(0,0,14,19.4,'#FFE07A');E(0,0,9.6,13.4,null,IN*.75,'#E0A93C');E(0,0,5,6.8,'#FFF3BE',IN);P('M-8.6 -9Q-6.6 -13.6 -2.6 -15.4',null,2.2,'#fff')});P('M23 9Q29 6 34 8.4Q36.6 12 32 15Q27 18 22 17Z',c)});
+  P('M-50 -13L-55 -18M50 -13L55 -18M-42 -17L-43 -24M42 -17L43 -24',null,2.6,'#F2A02E');
+ }else if(k==='dumdum'){ // 어둠 4성 · 양 · 콘트라베이스
+  const w='#CDB6F2',w2='#B196E0',f='#F7EDFF',h='#6E5599';
+  foot(h);
+  P('M-15 1Q0 -5 15 1Q24 1 26 10Q34 15 29 23Q32 32 22 35Q15 43 6 38.6Q-2 44 -10 39Q-21 42 -24 33Q-33 29 -28.6 20Q-33 11 -24 8Q-23 1 -15 1Z',w);P('M-14 17Q-10 23 -5 18M4 27Q9 32 13 26M-17 30Q-13 34 -9 30',null,IN,w2);
+  // 양털 머리
+  P('M-27 -6Q-40 -8 -37 -20Q-45 -29 -35 -36Q-35 -49 -22 -48Q-15 -59 -4 -53Q6 -61 15 -52Q27 -55 30 -43Q42 -39 37 -27Q44 -17 34 -11Q33 -3 25 -5Z',w);
+  E(0,-16.5,26.6,23,f);P('M-26 -21Q-28 -34 -17 -34Q-12 -42 -3 -37Q6 -43 12 -36Q24 -38 26 -21Q19 -23 15 -28Q9 -23 3 -29Q-4 -23 -10 -28Q-17 -22 -26 -21Z',w,2.4);
+  both(()=>{P('M29 -31Q43 -37 45 -24Q45 -13 35 -13Q28 -14 30 -20Q33 -25 37 -21',null,8.6);P('M29 -31Q43 -37 45 -24Q45 -13 35 -13Q28 -14 30 -20Q33 -25 37 -21',null,4.2,'#8D73BD');});
+  face(-14,{lid:1,skin:f,my:9,cat:1,bx:7.6});
+  P('M0 6L-11 .6V12ZM0 6L11 .6V12Z','#FFC95E',2.2);E(0,6.2,3,3,'#FFE7A8',1.7);
+  // 콘트라베이스
+  at(31,14+wave*.4,.1,.96,()=>{P('M0 32V39',null,3.4);P('M-3 -29H3V8H-3Z','#4C3A6B');P('M-4 -29Q-6 -40 2 -41Q9 -40 7 -33.6Q4.6 -31 4 -29Z','#4C3A6B');E(2,-35.6,2,2,gold,0);for(const v of [-1,1])E(v*7.4+.6,-29,2.2,1.9,gold,1.4);
+   P('M-6 -16Q-14 -13 -12.6 -4Q-11.6 2 -9 4Q-17 9 -17 19Q-16 32 0 32.6Q16 32 17 19Q17 9 9 4Q11.6 2 12.6 -4Q14 -13 6 -16Q0 -13 -6 -16Z','#A06BC9');P('M-9.6 -9Q-6 -11.6 -3 -10.6',null,2.2,'#D9B5F0');P('M-9 10Q-6 14 -9 21M9 10Q6 14 9 21',null,2.1,'#4C3A6B');P('M-3 -28H3V11H-3Z','#4C3A6B',0);P('M-6 18.6H6',null,2.8,'#4C3A6B');P('M-1.4 -28V28M1.4 -28V28',null,.9,'#F3E6FF')});
+  P('M-31 25L8 11',null,4.6);P('M-31 25L8 11',null,1.8,'#FFE7A8');hand(-26,22,f,6.6);hand(32,-3,f,6.2);
+ }else if(k==='allegro'){ // 불 5성 · 지휘자
+  const h='#E9503F',h2='#FF9A4A',d='#D83F45';
+  // 연미복 꼬리
+  both(()=>P('M10 14Q36 18 41 41Q30 46 24 40Q17 38 12 30Z',d));both(()=>P('M30 38Q28 30 22 24',null,IN,'#8F2433'));
+  both(()=>{P('M3 30H16L17 38H3Z','#4C3548');P('M2 37H17Q21 44 13 44.4Q2 44.4 2 37Z','#7A3441')});
+  P('M-16 0Q0 -5 16 0Q25 10 25 25Q14 33 0 33Q-14 33 -25 25Q-25 10 -16 0Z',d);P('M-9 0L0 27L9 0Z','#FFF9EF',IN);P('M-9.6 0Q-14 11 -2.4 26M9.6 0Q14 11 2.4 26',null,3.2,gold);
+  both(()=>{P('M14 1Q27 1 29 11Q21 15 14 9Z',gold);P('M19 11V15M23.6 11.6V15.6M27.6 10.6V14',null,2,gd)});
+  P('M0 5L-8 1V11ZM0 5L8 1V11Z','#FFF9EF',2);E(0,5.6,3.4,3.8,'#F0564B',1.8);for(const b of [15,21])E(0,b,1.6,1.6,gold,1.2);
+  // 뒤로 타오르는 머리
+  P('M-27 -5Q-34 -4 -43 -10Q-36 -13 -37 -20Q-45 -23 -50 -33Q-41 -31 -37 -37Q-42 -46 -40 -57Q-34 -49 -27 -51Q-28 -63 -18 -73Q-16 -63 -9 -62Q-7 -74 7 -81Q5 -70 13 -64Q19 -70 29 -71Q24 -63 28 -55Q36 -55 43 -60Q42 -49 36 -42Q42 -37 50 -38Q46 -27 37 -23Q38 -14 44 -10Q35 -4 27 -5Z',h);
+  P('M-36 -48Q-34 -42 -28 -41M-20 -65Q-19 -57 -13 -53M1 -73Q-1 -64 6 -58M34 -51Q33 -46 29 -43M-42 -28Q-38 -26 -34 -27M43 -33Q38 -31 34 -31',null,3.4,h2);
+  E(0,-18,28.6,25.6,skin);
+  P('M-31 -13Q-35 -41 -14 -48Q12 -54 27 -38Q33 -28 31 -13L28.6 -13Q25 -19 24 -28Q16 -26 12 -34Q6 -23 -4 -24Q0 -28 -1 -33Q-9 -22 -22 -21Q-26 -19 -28.6 -13Z',h,0);P('M-28.8 -11.5Q-26.6 -19 -22 -21Q-9 -22 -1 -33Q0 -28 -4 -24Q6 -23 12 -34Q16 -26 24 -28Q25 -19 28.8 -11.5',null);P('M-22 -36Q-15 -44 -6 -45M15 -42Q22 -39 24 -34',null,3,h2);
+  face(-15,{brow:2,smirk:1,bc:'#A32F35',x:11.4,bx:8.6});
+  if(!hat)crown(7,-53,.14,.96,'#F0564B');
+  // 불꽃 지휘봉
+  P('M31 5Q56 -8 41 -31Q33 -44 47 -55',null,0);P('M43 -15Q58 -28 47 -40Q41 -48 50 -58Q48 -48 54 -42Q66 -27 45 -11Z','#FF9A4A',LW*.85);P('M47 -19Q56 -29 48 -39',null,2.4,'#FFE08A');
+  P('M28 12L46 -17',null,5);P('M28 12L46 -17',null,2,'#FFF9EF');E(27.4,13.4,3.2,3.2,gold,1.6);hand(30,9,'#FFF9EF');hand(-31,7+wave,'#FFF9EF');P('M-34 3L-36 -2M-30.6 1.6L-31 -4M-27.4 2.6L-25.6 -2',null,0);
+  note(-45,-8+wave*2,.78,'#FF8A5A',-.12);
+ }else if(k==='minyu'){ // 물 5성 · 물잔 연주자
+  const h='#4F93E6',h2='#8CC6FA',d='#BDE7FB';
+  // 뒷머리 물결 단발
+  P('M-27 -34Q-42 -18 -38 -2Q-44 4 -36 9Q-29 13 -22 5H22Q29 13 36 9Q44 4 38 -2Q42 -18 27 -34Z',h);
+  // 잔을 엎은 듯한 유리 드레스
+  P('M-14 0Q0 -5 14 0Q18 10 30 19Q41 30 36 40Q0 51 -36 40Q-41 30 -30 19Q-18 10 -14 0Z',d);P('M-28 23Q-34 31 -31 37',null,3,'#fff');P('M-35 35Q0 46 35 35L36 40Q0 51 -36 40Z','#7CC3F2',0);P('M-14 0Q0 -5 14 0Q18 10 30 19Q41 30 36 40Q0 51 -36 40Q-41 30 -30 19Q-18 10 -14 0Z',null);
+  P('M-14 0Q0 -5 14 0L13 11Q0 16 -13 11Z','#fff');P('M-13.4 10.6Q0 15.8 13.4 10.6',null,3.2,gold);
+  E(0,-18.5,29.4,26.4,skin);
+  P('M-30.4 -11C-38 -55 38 -55 30.4 -11Q28 -5 24.6 -8Q27 -22 20 -31Q3 -20 -20 -29Q-27 -21 -24.6 -8Q-28 -5 -30.4 -11Z',h);P('M-23 -34Q-10 -45 6 -43.6M24.6 -34Q27.4 -29 28 -23',null,2.8,h2);
+  // 물방울 유리관
+  if(!hat){P('M-21 -43Q0 -52 21 -43',null,5.6);P('M-21 -43Q0 -52 21 -43',null,2.6,gold);for(const [a,b,q] of [[-17,-47,.62],[-9,-51,.8],[0,-54,1.12],[9,-51,.8],[17,-47,.62]])at(a,b,0,q,()=>{P('M0 -14Q8 -3 6.6 2.6Q4 7 0 7Q-4 7 -6.6 2.6Q-8 -3 0 -14Z','#A8E2FF',LW*.85/q);P('M-2.8 1Q-3 -2 -1 -5',null,1.7/q,'#fff')});}
+  face(-15.6,{lash:1,x:11});both(()=>{P('M28 -4V-1',null,1.5);at(28,3,0,.42,()=>P('M0 -11Q8 -2 6.6 3Q4 7 0 7Q-4 7 -6.6 3Q-8 -2 0 -11Z','#A8E2FF',4))});
+  // 물잔
+  const cup=(a,b,q,lv,c)=>at(a,b,0,q,()=>{P('M0 9V16M-6 17.4H6',null,LW*1.5/q);P('M0 9V16M-6 17.4H6',null,1.6,'#E9F8FF');P('M-9.4 -11H9.4Q10 9 0 9.6Q-10 9 -9.4 -11Z','rgba(240,251,255,.94)',0);const y0=-11+(1-lv)*17,ww=9.2-(1-lv)*1.2;P(`M${-ww} ${y0}Q0 ${y0+2.6} ${ww} ${y0}Q9 9 0 9.6Q-9 9 ${-ww} ${y0}Z`,c,0);P('M-9.4 -11H9.4Q10 9 0 9.6Q-10 9 -9.4 -11Z',null,LW*.9/q);P('M-5.4 -6Q-5.6 0 -3.4 3.6',null,1.8,'#fff')});
+  cup(-19,22,.92,.85,'#5FB6F0');cup(19,22,.92,.45,'#8B9BF0');cup(0,25,1.12,.66,'#6CD6D8');
+  hand(-24,9+wave*.8);hand(24,9-wave*.8);
+  P('M-9 9Q0 5 9 9M-6 5Q0 2 6 5',null,1.8,'#fff');star(36,-41+wave,5,'#E9F8FF',1.6);note(-43,-26+wave*2,.8,'#7CC6F5',-.14,1);
+ }else if(k==='canon'){ // 풀 5성 · 바이올리니스트
+  const h='#8DBB5E',h2='#BFDF8C',d='#4FA36B';
+  // 잎사귀 망토
+  P('M-17 0Q0 -6 17 0Q36 14 41 35L31 33L28 42L18 37L10 44L0 38L-10 44L-18 37L-28 42L-31 33L-41 35Q-36 14 -17 0Z',d);P('M-24 14Q-31 23 -33 30M24 14Q31 23 33 30',null,IN,'#2F7350');
+  both(()=>{P('M3 30H15L16 38H3Z','#F8EBD2');P('M2 37H16.6Q20 44 12.6 44.4Q2 44.4 2 37Z','#8A5B3E')});
+  P('M-14 0Q0 -4 14 0Q19 14 18 32Q0 38 -18 32Q-19 14 -14 0Z','#FFFAEE');P('M-18 24Q0 30 18 24L18 32Q0 38 -18 32Z','#77BE74',IN);
+  P('M-9 2Q-5 7 0 4Q5 7 9 2Q10 9 5 11Q0 17 -5 11Q-10 9 -9 2Z','#fff',2);E(0,4.6,3.2,3.2,'#6CCB8A',1.7);
+  // 곱슬머리
+  P('M-26 -4Q-38 -4 -36 -15Q-44 -23 -36 -31Q-39 -43 -27 -45Q-23 -56 -11 -52Q0 -60 11 -52Q23 -56 27 -45Q39 -43 36 -31Q44 -23 36 -15Q38 -4 26 -4Z',h);
+  E(0,-17.5,28.4,25.4,skin);both(()=>{P('M27 -20Q36 -24 38 -17Q34 -9 27.6 -11Z',skin,2.3)});
+  P('M-29 -17Q-34 -31 -23 -35Q-22 -45 -10 -42Q-2 -50 7 -43Q18 -46 21 -36Q33 -33 29 -17Q23 -18 21 -25Q14 -20 9 -27Q2 -20 -5 -27Q-10 -20 -17 -25Q-22 -18 -29 -17Z',h);P('M-19 -33Q-15 -38 -9 -37M3 -40Q8 -41 12 -38M-30 -30Q-32 -26 -31 -22',null,2.8,h2);
+  // 월계관
+  if(!hat){P('M-29 -39Q0 -58 29 -39',null,5);P('M-29 -39Q0 -58 29 -39',null,2.2,gold);both(()=>{leaf(26,-43,.95,.74,'#7FCB70');leaf(18.6,-49,.62,.8,'#A6DE84');leaf(10,-53,.34,.84,'#7FCB70')});at(0,-54,0,.9,()=>{P('M-7 4L-8 -5L-3.4 -1.4L0 -9L3.4 -1.4L8 -5L7 4Q0 6.4 -7 4Z',gold,LW*.95);E(0,.4,2,2.3,'#6CCB8A',1.4)});}
+  face(-14.6,{sleep:2,x:11.4,bx:8});
+  // 바이올린: 턱 밑에서 왼쪽 아래로. 왼손은 목을 감싸 줄을 짚고, 오른손은 활을 긋는다
+  hand(-22,27.6+wave*.4,skin,6.9);
+  at(5,15.5+wave*.4,-.3,.9,()=>{P('M-9 -2.6H-34V2.6H-9Z','#6B3D28');P('M-34 -3.4Q-43 -4 -42 2Q-39 5 -34 3.4Z','#6B3D28');for(const v of [-1,1])E(-36.6,v*5.2,1.9,1.7,gold,1.3);P('M-13 -8Q-6 -11.6 -1.6 -7Q1 -5 4 -8.6Q14 -13.6 19 -5Q21 0 19 5Q14 13.6 4 8.6Q1 5 -1.6 7Q-6 11.6 -13 8Q-17 0 -13 -8Z','#D9803F');P('M3 -5.4Q6 -3.4 9 -5.4M3 5.4Q6 3.4 9 5.4',null,1.9,'#6B3D28');P('M-30 -2H-2V2H-30Z','#6B3D28',0);P('M7 -3.4V3.4',null,2.4,'#6B3D28');P('M-34 -1H16M-34 1H16',null,.8,'#FFF1D8');P('M12 -7.6Q16 -6 16.6 -2.4',null,2,'#F7B878');
+   for(const v of [-25,-29.4,-33.8])E(v,-.8,2.3,3.5,skin,IN*.95)});
+  P('M31 26L-9 7.6',null,4.8);P('M31 26L-9 7.6',null,1.9,'#FFF1D8');hand(30,25);
+  // 노래하는 새
+  at(39,-31+wave*1.6,0,.9,()=>{P('M-9 1Q-9 -9 1 -9Q9 -8.6 9 -1Q15 -1 17 -5Q18 6 8 8Q-6 10 -9 1Z','#FFE27A');E(-2.6,-2.6,1.6,2,eyeC,0);P('M-8.6 -3L-14 -1L-8.8 1.4Z','#FF9F45',1.8);P('M2 0Q8 0 9 4Q4 7 1 4Z','#F5C64A',1.7)});
+ }else if(k==='oreu'){ // 빛 5성 · 오르골 발레리나
+  const h='#9A6248',h2='#C98F68',d='#FFE08A';
+  // 받침 옆 태엽
+  at(33,39,-.1,.9,()=>{P('M-4 0H9',null,7.6);P('M-4 0H9',null,3.4,gd);P('M9 0Q12 -12 20 -11Q27 -7 21 0Q27 7 20 11Q12 12 9 0Z',gold);E(19,-5.4,2.6,2.6,'#FFF9EE',IN);E(19,5.4,2.6,2.6,'#FFF9EE',IN)});
+  // 오르골 받침
+  P('M-31 33V41Q0 52 31 41V33Z','#FF9E86');P('M-31 37Q0 48 31 37',null,2.4,'#FFE9B8');E(0,33,31,8.6,'#FFF4DE');E(0,33,22,5.2,null,IN*.8,'#F2B97E');for(const a of [-20,-7,7,20])star(a,42.6-Math.abs(a)*.1,3,gold,1.1);
+  P('M-3.4 20L-1.6 34M3.4 20L1.6 34',null,7.4);P('M-3.4 20L-1.6 34M3.4 20L1.6 34',null,3.6,skin);P('M-4.4 30Q0 28 4.4 30L2 36.6H-2Z','#FFB7A0',1.8);
+  // 튀튀
+  P('M-10 8Q-34 6 -43 17Q-39 19 -40 23Q-33 22 -30 27Q-23 24 -18 28.6Q-10 25 -5 29.4Q0 26 5 29.4Q10 25 18 28.6Q23 24 30 27Q33 22 40 23Q39 19 43 17Q34 6 10 8Z','#FFF8E2');P('M-10 7Q-29 5 -35 14Q-29 15 -27 19Q-19 17 -14 21.4Q-6 18.4 0 22Q6 18.4 14 21.4Q19 17 27 19Q29 15 35 14Q29 5 10 7Z',d);P('M-7 9L-13 19M0 9.6V20.6M7 9L13 19M-12 8.6L-25 16M12 8.6L25 16',null,IN*.85,'#E2AE45');
+  // 두 팔을 나란히 펼친 발레 자세
+  both(()=>{P('M10 2Q27 7 38 -8',null,9.6);P('M10 2Q27 7 38 -8',null,4.8,skin)});
+  P('M-11 -2Q0 -5 11 -2L9.6 9.6Q0 13 -9.6 9.6Z','#FFC95E');P('M-9 -1Q0 5 9 -1',null,1.9,'#FFF8E2');E(0,5.4,2.2,2.4,'#FF8F7A',1.4);
+  g.save();g.translate(0,-1);if(!hat){E(0,-46,10.4,9.4,h);P('M-5 -49Q0 -53 5 -49',null,2.6,h2)}E(0,-19,27.6,24.6,skin);
+  P('M-28.6 -14C-34 -52 34 -52 28.6 -14Q25 -13 23.6 -19Q15 -23 5 -35Q-7 -22 -23.6 -19Q-25 -13 -28.6 -14Z',h);P('M-20 -33Q-13 -40 -5 -41M12 -40Q19 -37 22 -31',null,2.8,h2);
+  if(!hat){P('M-15 -41Q0 -47.6 15 -41L17 -50L8.6 -46.4L0 -56L-8.6 -46.4L-17 -50Z',gold);E(0,-47.4,2.6,3,'#FF8F7A',IN);both(()=>E(17,-51,2,2,'#FFF4D8',IN*.9))}
+  face(-15.4,{lash:1,x:10.6,bx:7.8});both(()=>E(25,-2,2.4,2.6,gold,1.5));g.restore();
+  both(()=>hand(39,-9.6,skin,5.8));star(41,-27+wave*1.5,8.2,'#FFF0A8',2);
+  star(30,-52-wave*2,4.4,gold,1.5);note(-41,-31-wave*2,.8,'#FFC94D',-.12);
+ }else if(k==='rubato'){ // 어둠 5성 · 피아니스트
+  const h='#5B4A93',h2='#9A82D6',d='#4A3C74';
+  // 별밤 망토
+  P('M-17 -1Q0 -7 17 -1Q41 12 46 38Q34 47 24 41Q0 50 -24 41Q-34 47 -46 38Q-41 12 -17 -1Z','#7C5FC0');for(const [a,b,q] of [[-35,30,3],[35,28,3.4],[-29,17,2.2],[30,16,2.2]])star(a,b,q,'#FFE9A8',0);
+  // 낮게 묶은 머리
+  P('M20 -8Q40 -6 38 12Q42 22 33 33Q31 24 25 20Q20 12 18 4Z',h);P('M27 4Q34 12 32 24',null,2.6,h2);P('M20.6 -1.6L31 .6',null,4,gold);
+  P('M-15 0Q0 -5 15 0Q24 13 24 36Q0 45 -24 36Q-24 13 -15 0Z',d);P('M-8 0L0 22L8 0Z','#F6EEFF',IN);P('M0 6L-7 2V11ZM0 6L7 2V11Z','#C39BEF',2);E(0,6.4,2.8,3,gold,1.5);
+  both(()=>P('M7 -2Q17 -7 23 1Q19 9 11 11Q11 4 7 -2Z','#7C5FC0'));
+  P('M-29 -10Q-40 -34 -24 -47Q-6 -60 17 -51Q38 -42 32 -12Q30 -2 22 -3H-22Q-28 -2 -29 -10Z',h);
+  E(0,-18,28,25,skin);
+  P('M-29.6 -8Q-37 -38 -17 -47Q10 -56 27 -39Q34 -28 29.6 -8Q24 -13 24 -23Q12 -23 3 -36Q2 -20 -13 -12Q-14 -18 -11 -23Q-19 -19 -22 -8Q-26 -3 -29.6 -8Z',h);P('M-23 -32Q-17 -42 -5 -45M9 -46Q19 -43 24 -35M-7 -22Q-3 -27 -2 -33',null,2.8,h2);
+  face(-14.4,{lid:1,x:11.4,bx:7.4,smirk:1});
+  if(!hat)crown(-9,-53,-.16,.88,'#B78BF2');
+  // 몸을 감싸는 피아노 건반
+  {const A=(r,a)=>[Math.cos(a)*(38+r),6+Math.sin(a)*(21+r*.92)],B=.1*Math.PI,Z=.9*Math.PI,p=new Path2D,n=11;for(let i=0;i<=40;i++){const q=A(8,B+(Z-B)*i/40);p[i?'lineTo':'moveTo'](...q)}for(let i=40;i>=0;i--)p.lineTo(...A(-6,B+(Z-B)*i/40));p.closePath();S(p,'#FFFDF8',LW);
+   for(let i=1;i<n;i++){const a=B+(Z-B)*i/n,q=new Path2D;q.moveTo(...A(-6,a));q.lineTo(...A(8,a));S(q,null,1.5)}
+   g.lineCap='butt';for(const i of [1,2,4,5,6,8,9]){const a=B+(Z-B)*i/n,q=new Path2D;q.moveTo(...A(-6,a));q.lineTo(...A(2.4,a));S(q,null,5,'#4A3C74')}g.lineCap='round';
+   const e=new Path2D;for(let i=0;i<=40;i++){const q=A(-6.6,B+(Z-B)*i/40);e[i?'lineTo':'moveTo'](...q)}S(e,null,3,gold)}
+  hand(-20,19+wave*.9,'#FFF6EE',6.4);hand(20,19-wave*.9,'#FFF6EE',6.4);
+  note(-45,-20+wave*2,.8,'#B78BF2',-.14);note(46,-29-wave*2,.76,'#D7B8FF',.1,1);
+ }
+ wear(['neck','face','head']);
+ g.restore();
+}
 function drawCreature(ctx, look, x, y, size, t = 0, o = {}) {
+  if(look.body==='band13')return drawBand13(ctx,look,x,y,size,t,o);
   if(look.body==='night86')return drawMarket(ctx,look,x,y,size,t,o);
   const s = size;
   const L = look;
@@ -20929,7 +21236,8 @@ __mods['src/events/registry.js'] = (() => {
   Object.assign(ACTIVE_SKILLS, MD.MOON_REWARD_SKILL);
   {const roster=__mods['src/data/characters.js'].CHARACTERS;
    const start=roster.findIndex(c=>c.id==='nm_hwadeok');
-   if(start>=0)roster.push(...roster.splice(start,10));}
+   if(start>=0)roster.push(...roster.splice(start,10));
+   const band=roster.findIndex(c=>c.band);if(band>=0)roster.push(...roster.splice(band,10));}   // 별빛 음악대가 맨 뒤
 
 
 // ─────────────────────────────────────────────────────────────
@@ -21477,11 +21785,11 @@ class BattleView {
       this.drawTile(ctx, t, this.cx(c), this.cy(r - t.fall), C, alpha, lifted, time,b.flowerAt83(r,c));
     }
     ctx.restore();
-    if (b.espresso997 || b.free997) {   // 한 잔 더: 시간이 멈춘 커피빛 테두리
-      ctx.save(); ctx.globalAlpha = 0.16; ctx.fillStyle = '#6B4430'; ctx.fillRect(this.pad, this.pad, cols * C, rows * C);
-      ctx.globalAlpha = 0.6 + Math.sin(time * 4) * 0.25; ctx.strokeStyle = '#7A4A2E'; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(this.pad - 2, this.pad - 2, cols * C + 4, rows * C + 4, 14); ctx.stroke();
-      const tx = this.pad + cols * C / 2, ty = this.pad + 16; ctx.globalAlpha = 1; ctx.font = '16px Jua, sans-serif'; const label = '한 잔 더! 적이 멈췄어요'; const tw = ctx.measureText(label).width + 26;
-      ctx.fillStyle = '#6B4430'; ctx.strokeStyle = '#3B2A26'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(tx - tw / 2, ty - 13, tw, 27, 14); ctx.fill(); ctx.stroke();
+    if (b.espresso997 || b.free997) {   // 태엽 감기: 적이 멈춘 동안의 금빛 테두리
+      ctx.save(); ctx.globalAlpha = 0.10; ctx.fillStyle = '#C98A17'; ctx.fillRect(this.pad, this.pad, cols * C, rows * C);
+      ctx.globalAlpha = 0.6 + Math.sin(time * 4) * 0.25; ctx.strokeStyle = '#E0A82A'; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(this.pad - 2, this.pad - 2, cols * C + 4, rows * C + 4, 14); ctx.stroke();
+      const tx = this.pad + cols * C - 104, ty = this.pad + 16; ctx.globalAlpha = 1; ctx.font = '16px Jua, sans-serif'; const label = '한 번 더! 적이 쉬고 있어요'; const tw = ctx.measureText(label).width + 26;
+      ctx.fillStyle = '#C98A17'; ctx.strokeStyle = '#574354'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(tx - tw / 2, ty - 13, tw, 27, 14); ctx.fill(); ctx.stroke();
       ctx.fillStyle = '#FFF1D6'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, tx, ty + 1); ctx.restore();
     }
 
@@ -22080,6 +22388,26 @@ class BattleView {
   }
   drawTop11(ctx, time) {   // 캐릭터보다 위에 그리는 것들
     const b = this.battle, C = this.cell, cols = CONFIG.board.cols, rows = b.board.rows;
+    if (b.glass13 || b.shell13) {   // 미뉴의 물방울 · 띵까북의 등딱지
+      const x = this.pad + C * (b.player.dx + 0.5), y = this.pad + C * (b.player.dy + 0.5) - C * 0.06, w = 1 + Math.sin(time * 3) * 0.03;
+      ctx.save(); ctx.lineJoin = 'round';
+      if (b.glass13) { const R = C * 0.52; ctx.beginPath(); ctx.ellipse(x, y, R * w, R / w, 0, 0, Math.PI * 2); ctx.fillStyle = 'rgba(130,212,255,.30)'; ctx.fill(); ctx.strokeStyle = '#3F9FE0'; ctx.lineWidth = Math.max(1.6, C * 0.05); ctx.stroke(); ctx.beginPath(); ctx.arc(x, y, R * 0.78, Math.PI * 1.1, Math.PI * 1.42); ctx.strokeStyle = 'rgba(255,255,255,.95)'; ctx.lineWidth = C * 0.07; ctx.lineCap = 'round'; ctx.stroke(); }
+      if (b.shell13) { ctx.translate(x, y + C * 0.27); ctx.beginPath(); ctx.arc(0, 0, C * 0.29, Math.PI, 0); ctx.closePath(); ctx.fillStyle = '#6FB45F'; ctx.fill(); ctx.strokeStyle = '#574354'; ctx.lineWidth = Math.max(1.6, C * 0.045); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-C * 0.1, 0); ctx.lineTo(-C * 0.07, -C * 0.17); ctx.lineTo(C * 0.07, -C * 0.17); ctx.lineTo(C * 0.1, 0); ctx.strokeStyle = '#CDEBAF'; ctx.lineWidth = C * 0.04; ctx.stroke(); }
+      ctx.restore();
+    }
+    if (b.keyBar13) {   // 루바토: 왼쪽에서 오른쪽으로 건반이 눌리며 어둠 타일이 켜진다
+      const now = performance.now(), H = rows * C, P = this.pad; ctx.save();
+      for (const q of b.keyBar13) { const a = (now - q.at) / 420; if (a >= 1) continue; const x = P + q.c * C, g = ctx.createLinearGradient(0, P, 0, P + H); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(255,250,255,.75)'); ctx.globalAlpha = 1 - a; ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(x + C * 0.04, P, C * 0.92, H, C * 0.16); ctx.fill(); ctx.strokeStyle = '#B99BFF'; ctx.lineWidth = C * 0.05; ctx.stroke(); }
+      for (const q of b.keyFx13) {
+        const a = (now - q.at) / 900; if (a >= 1) continue; const x = P + (q.c + 0.5) * C, y = P + (q.r + 0.5) * C, o = 1 - Math.pow(1 - a, 3);
+        if (a < 0.45) { ctx.globalAlpha = 1 - a / 0.45; ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.roundRect(x - C * 0.47, y - C * 0.47, C * 0.94, C * 0.94, C * 0.26); ctx.fill(); }
+        ctx.globalAlpha = 1 - a; ctx.strokeStyle = '#8E5CF0'; ctx.lineWidth = C * 0.11 * (1 - a) + 1; ctx.beginPath(); ctx.arc(x, y, C * (0.4 + 0.55 * o), 0, 7); ctx.stroke(); ctx.strokeStyle = '#FFE38A'; ctx.lineWidth = C * 0.05 * (1 - a) + 0.6; ctx.beginPath(); ctx.arc(x, y, C * (0.32 + 0.45 * o), 0, 7); ctx.stroke();
+        const nx = x + Math.sin(a * 7 + q.r) * C * 0.12, ny = y - C * (0.1 + 0.95 * o), z = C * 0.12; ctx.globalAlpha = Math.min(1, (1 - a) * 2.2); ctx.lineCap = ctx.lineJoin = 'round';
+        const note = (w, col) => { ctx.strokeStyle = ctx.fillStyle = col; ctx.lineWidth = w + C * 0.05; ctx.beginPath(); ctx.moveTo(nx + z * 0.85, ny); ctx.lineTo(nx + z * 0.85, ny - z * 2.6); ctx.quadraticCurveTo(nx + z * 1.5, ny - z * 1.7, nx + z * 2.1, ny - z * 1.5); ctx.stroke(); ctx.beginPath(); ctx.ellipse(nx, ny, z + w / 2, z * 0.78 + w / 2, -0.35, 0, 7); ctx.fill(); };
+        note(C * 0.075, '#4A3570'); note(0, (q.r + q.c) % 2 ? '#FFE38A' : '#F3EAFF');
+      }
+      ctx.restore(); if (b.keyBar13.every((q) => now - q.at > 950)) b.keyBar13 = b.keyFx13 = null;
+    }
     if (b.steam) for (const k of b.steam) this.num11(ctx, this.cx(k % cols) + C * 0.3, this.cy(Math.floor(k / cols)) - C * 0.3, b.steamT.get(k) || 3, b.steamT.get(k) === 1);
     for (const h of b.hourglasses || []) if (!h.flipped) this.num11(ctx, this.cx(h.c) + C * 0.32, this.cy(h.r) - C * 0.32, h.left, h.left === 1);
     if (b.puddles && this.dragging && this.path.length) { const q = this.path[this.path.length - 1]; if (b.puddleAt(q.r, q.c)) {
@@ -22653,7 +22981,7 @@ function makeBackupDocument(legacy = false) {
   return {
     format: BACKUP_FORMAT, formatVersion: legacy ? 1 : BACKUP_VERSION,
     game: '말랑던전', createdAt: new Date().toISOString(),
-    exportedFrom: 'v9.98.12', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
+    exportedFrom: 'v9.98.17', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
   };
 }
 function validateBackupDocument(doc) {
@@ -25454,6 +25782,15 @@ function updateHud(info = {}) {
   if(b.moon86)effects.push('월광 '+b.moon86+'회'+(b.moon86===2?' · 전 속성':''));
   if(b.fox86)effects.push('여우불 '+b.fox86+'회');
   if(b.herb86)effects.push('보약 '+b.herb86+'회');
+  if(b.ally13)effects.push('다음 연결 모두 함께');
+  if(b.espresso997)effects.push('한 번 더 이동');
+  if(b.beat13)effects.push('1체인 빨리 '+b.beat13+'회');
+  if(b.crash13)effects.push('마무리 챙');
+  if(b.round13)effects.push('돌림노래 '+b.round13.left+'회');
+  if(b.glass13)effects.push('물방울 '+b.glass13.hp+' · '+b.glass13.turns+'턴');
+  if(b.shell13)effects.push('피해 한 번에 최대 8% '+b.shell13.turns+'턴');
+  if(b.hush13)effects.push('함정 멈춤 '+b.hush13+'턴');
+  if(b.low13)effects.push('피해 나누기 '+b.low13.turns+'턴');
   if(b.lamp86)effects.push('직접 피해 +50%');
   if(b.ball83||b.briar83)effects.push('다음 연결 +'+pct84(b.boost83()));
   else if(b.atkBuff)effects.push('연결 +'+pct84(b.atkBuff.ratio)+' '+b.atkBuff.actionsLeft+'회');
@@ -25491,7 +25828,7 @@ function onPathChange(path) {
   const max = eff >= CONFIG.maxChain;
   if (wb) showBadge((max ? eff + ' 체인 · 맥스!' : ELEMENTS[color].name + ' ' + eff + ' 체인') + ' (🌬️+' + wb + ')', max); else showBadge(max ? `${path.length} 체인 · 맥스!` : `${ELEMENTS[color].name} ${path.length} 체인`, max);
   $('#chain-badge').style.background = max ? '' : ELEMENTS[color].deep;
-  cards.forEach((c, i) => { const m = battle.party[i]; c.classList.toggle('active-color', (m.el === color||battle.moon86===2) && eff >= battle.need86(m)); });
+  cards.forEach((c, i) => { const m = battle.party[i]; c.classList.toggle('active-color', battle.ally86(m, color) && eff >= battle.need86(m)); });
 }
 
 let bannerTimer = null;
@@ -25612,7 +25949,8 @@ function cast84(m,lite){
     bulgasal:['#761535','#ff8e42'],cheongha:['#183870','#6ce7f9'],sandeul:['#225744','#a8e699'],wolha:['#352865','#949cf6'],yeoubi:['#370f38','#e73c63'],
     friendHyemin:['#14635b','#8ce794'],friendJeonghwa:['#a22e36','#ff9849'],friendInji:['#aa477e','#ffbe87'],
     royalBall:['#40295c','#f89679'],royalMermaid:['#125484','#6ffaea'],royalThumb:['#27685c','#ccf48c'],
-    royalRapunzel:['#83453e','#ffd469'],royalSnowPrince:['#562772','#e16782'],royalBriar:['#38255d','#c175af']
+    royalRapunzel:['#83453e','#ffd469'],royalSnowPrince:['#562772','#e16782'],royalBriar:['#38255d','#c175af'],
+    allegro13:['#8a2b3a','#ff9a62'],minyu13:['#1b5590','#8fe0ff'],canon13:['#23623f','#b4e88a'],oreu13:['#8a5a2c','#ffe07a'],rubato13:['#33235f','#a98bf0']
   }[kind];
   if(!palette)return false;
   const board=$('#board'),cv=document.createElement('canvas'),g=cv.getContext('2d'),b=battle;
@@ -25645,7 +25983,24 @@ function cast84(m,lite){
     for(let j=0;j<32;j++){
       const a=j*2.4+t*.5,r=68+(j*31+85*t)%135;star(r*Math.cos(a),r*Math.sin(a),4+3*Math.sin(12*t+j));
     }
+    const note13=(x,y,r,col)=>{g.beginPath();g.moveTo(x+r*.8,y);g.lineTo(x+r*.8,y-r*3);g.quadraticCurveTo(x+r*1.4,y-r*1.7,x+r*2.2,y-r*1.6);g.strokeStyle=night;g.lineWidth=r*.62+3;g.stroke();g.strokeStyle=col;g.lineWidth=r*.62;g.stroke();g.beginPath();g.ellipse(x,y,r*1.05,r*.8,-.35,0,tau);g.fillStyle=col;g.fill();g.lineWidth=1.8;g.strokeStyle=night;g.stroke()};
+    if(/^(allegro|minyu|canon|oreu|rubato)13$/.test(kind)){
+      for(let i=0;i<5;i++){g.beginPath();for(let x=-180;x<=180;x+=12){const y=-92+i*11+13*Math.sin(x*.022+t*5);x===-180?g.moveTo(x,y):g.lineTo(x,y)}g.strokeStyle='#ffffff66';g.lineWidth=1.8;g.stroke()}
+      for(let i=0;i<7;i++){const x=(i*61+t*150)%390-195,y=-70+13*Math.sin(x*.022+t*5)+(i%3)*15-10;note13(x,y,6.5,i%2?cream:gold)}
+    }
     switch(kind){
+      case 'allegro13':
+        for(let i=0;i<5;i++){const a=-Math.PI/2+(i-2)*.52,r=60+82*q;g.beginPath();g.moveTo(0,26);g.lineTo(r*1.25*Math.cos(a-.13),26+r*1.25*Math.sin(a-.13));g.lineTo(r*1.25*Math.cos(a+.13),26+r*1.25*Math.sin(a+.13));g.closePath();g.fillStyle=colors[i]+'88';g.fill();star(r*1.2*Math.cos(a),26+r*1.2*Math.sin(a),17+4*Math.sin(t*14+i),5,colors[i])}break;
+      case 'minyu13':
+        for(let i=0;i<6;i++){const x=(i-2.5)*56,hh=[24,40,32,36,44,28][i]*q,hop=Math.max(0,Math.sin(t*16-i*1.1))*7;g.beginPath();g.moveTo(x-19,38-hop);g.lineTo(x-14,92-hop);g.quadraticCurveTo(x,97-hop,x+14,92-hop);g.lineTo(x+19,38-hop);g.fillStyle='#ffffff55';g.fill();
+          g.save();g.clip();g.fillStyle=i%2?'#6cc8f7':'#a4ecff';g.fillRect(x-22,96-hop-hh,44,60);g.restore();g.lineWidth=2.6;g.strokeStyle=cream;g.stroke();if(hop>3)dot(x,24-hop*2,4,'#d8f7ff',night,1.4)}break;
+      case 'canon13':
+        for(let i=0;i<3;i++){const z=Math.max(0,Math.min(1,t*2.4-i*.45));if(!z)continue;g.globalAlpha=1-z*.55;dot(0,-4,54+z*92,'transparent',i===1?gold:cream,6-z*3);g.globalAlpha=1;for(let j=0;j<8;j++){const a=j*tau/8+i*.4+t;at((54+z*92)*Math.cos(a),-4+(54+z*92)*.86*Math.sin(a),a,()=>{g.beginPath();g.moveTo(0,-11);g.quadraticCurveTo(10,0,0,11);g.quadraticCurveTo(-10,0,0,-11);g.fillStyle=j%2?'#7ccf6e':'#c9ef9a';g.fill();g.lineWidth=1.6;g.strokeStyle=night;g.stroke()})}}break;
+      case 'oreu13':
+        for(const [x,y,r,d] of [[0,-8,112,1],[-126,64,42,-2.4],[128,56,36,-2.8]])at(x,y,t*4.2*d,()=>{for(let i=0;i<12;i++){g.save();g.rotate(i*tau/12);g.beginPath();g.roundRect(-r*.1,-r*1.12,r*.2,r*.24,3);g.fillStyle='#ffce58';g.fill();g.lineWidth=2;g.strokeStyle=night;g.stroke();g.restore()}dot(0,0,r,'#ffdf86',night,2.4);dot(0,0,r*.78,'#fff3c9','#e0a83a',2)});break;
+      case 'rubato13':
+        for(let i=0;i<9;i++){const x=(i-4)*38,on=Math.floor(t*18)%9===i?6:0;g.beginPath();g.roundRect(x-18,44+on,36,66,5);g.fillStyle=on?'#e9dcff':cream;g.fill();g.lineWidth=2.2;g.strokeStyle=night;g.stroke()}
+        for(const i of [0,1,3,4,5,7]){const x=(i-3.5)*38,on=Math.floor(t*18)%8===i?5:0;g.beginPath();g.roundRect(x-11,40+on,22,42,4);g.fillStyle=on?'#8e6ff0':'#4b3a78';g.fill();g.lineWidth=2.2;g.strokeStyle=night;g.stroke();if(on)star(x,28,13,4,gold)}break;
       case 'wolha':case 'yeoubi':{
         const moon=kind==='wolha';
         dot(0,-18,100,moon?'#fff4c9':'#fe6a69',gold,3);
