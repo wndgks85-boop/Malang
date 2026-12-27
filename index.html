@@ -753,7 +753,7 @@ try{Object.defineProperty(window,n,{value:f,configurable:true})}catch(e){}if(n==
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#FFF4E4" />
-  <title>말랑던전 v9.98.34</title>
+  <title>말랑던전 v9.98.35</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
@@ -24097,7 +24097,7 @@ function makeBackupDocument(legacy = false) {
   return {
     format: BACKUP_FORMAT, formatVersion: legacy ? 1 : BACKUP_VERSION,
     game: '말랑던전', createdAt: new Date().toISOString(),
-    exportedFrom: 'v9.98.34', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
+    exportedFrom: 'v9.98.35', testBuild: !!window.__MALLANG_TEST, data, checksum: backupDigest(data),
   };
 }
 function validateBackupDocument(doc) {
@@ -24497,7 +24497,7 @@ function town94(){
  if(surfDate().on)signs.push(seasonSign23('surfTown','진주를 잃어버린 등대',surfDate().range,surfIcon(9,31),surf26.visit94));
 if(fallDate().on)signs.push(seasonSign23('fallTown','달님 몫의 송편',fallDate().range,fallIcon(9,31),fall27.visit94));
 if(booDate().on)signs.push(seasonSign23('booTown','자정의 유령 초대장',booDate().range,booIcon(9,31),boo29.visit94));
-if(yuleDate().on)signs.push(seasonSign23('yuleTown','첫눈역의 마지막 선물',yuleDate().range,yuleIcon(9,31),yule30.visit94));
+if(yuleDate().on)signs.push(seasonSign23('yuleTown','크리스마스의 마지막 선물',yuleDate().range,yuleIcon(9,31),yule30.visit94));
 if(toyDate().on)signs.push(seasonSign23('toyTown','꿈꾸는 장난감 나라',toyDate().range,toyIcon(1,31),toy24.visit94));
  if(mo.on)signs.push(seasonSign23('night94','달빛 야시장 개장!',mo.range,document.createElement('i'),moon89.visit94));
  $('#hub-plaza').after(...signs);
@@ -25200,7 +25200,7 @@ function makeSeolDungeon(i,ids=[]){
 
 let i=1,gift='',ending=false,choice='';
 const root=$('#scr-luna'),test=!!window.__MALLANG_TEST,db=()=>save.events["yule"+season]||(save.events["yule"+season]={stars:[],seen:[]}),sum=()=>db().stars.reduce((a,b)=>a+(b||0),0),cast=k=>k==='h'?HERO:k==='gob'?{name:'기관사 곰돌',look:{festival:'yule',no:5}}:getChar(k==='horong'?k:'yule30'),face=(k,n)=>charCanvas(cast(k).look,n,{scale:.72}),track=()=>ending?4:i<=2?0:i<=5?1:i<=8?2:3;
-function card(){season=yuleDate().y;let e=document.createElement('button');e.className='event-card ev-theme-night bokEV yuleEV';e.innerHTML='<div class="event-art"></div><div class="event-body"><span class="event-season">크리스마스 · '+yuleDate().range+'</span><strong>첫눈역의 마지막 선물</strong><small>5장 · 한정 ★4 기관사 곰돌 · 별가루 900개</small><div class="event-prog"><i style="width:'+sum()/15*100+'%"></i></div><em>★ '+sum()+'/15</em></div>';e.firstChild.append(face('bird',62),face('gob',62));e.firstChild.style.setProperty('background',sky(1)+' center 8% / cover','important');e.onclick=visit94;return e}
+function card(){season=yuleDate().y;let e=document.createElement('button');e.className='event-card ev-theme-night bokEV yuleEV';e.innerHTML='<div class="event-art"></div><div class="event-body"><span class="event-season">크리스마스 · '+yuleDate().range+'</span><strong>크리스마스의 마지막 선물</strong><small>5장 · 한정 ★4 기관사 곰돌 · 별가루 900개</small><div class="event-prog"><i style="width:'+sum()/15*100+'%"></i></div><em>★ '+sum()+'/15</em></div>';e.firstChild.append(face('bird',62),face('gob',62));e.firstChild.style.setProperty('background',sky(1)+' center 8% / cover','important');e.onclick=visit94;return e}
 function visit94(){season=yuleDate().y;bokMode=7;if(!active94()||season!==yuleDate().y)return go('events');i=next();map()}
 function next(){return md89.findIndex((v,j)=>!db().stars[j])+1||5}
 function screen(h,back){bokMode=7;root.classList.add('bokStyle');root.classList.remove('book91','luna98');go('luna');root.innerHTML='<div class="mlTop"><button>‹</button><strong>'+h+'</strong><span>★ '+sum()+'/15</span></div><div class="mlBody"></div>';root.style.setProperty('--sky',sky(i-1));root.querySelector('button').onclick=back;root.scrollTop=0;return root.lastChild}
@@ -25211,11 +25211,11 @@ function page91(title,back){
 }
 function map(){
  if(!active94()||season!==yuleDate().y)return go('events');
- ending=false;let e=page91('첫눈역의 마지막 선물',()=>go('events'));
+ ending=false;let e=page91('크리스마스의 마지막 선물',()=>go('events'));
  e.innerHTML='<h2 class="section-title">장 선택</h2><p class="act-summary">크리스마스　·　'+db().stars.filter(Boolean).length+'/5장 완료</p><div class="dungeon-list"></div>';
  let list=e.lastChild;
  root.classList.add('luna98');
- root.firstChild.innerHTML='<button class="icon-btn" aria-label="이벤트 목록으로">‹</button><div class="brand">첫눈역의 마지막 선물</div><div class="currency-pill">✦ '+save.gems.toLocaleString('ko-KR')+'</div>';root.firstChild.firstChild.onclick=()=>{go('events');moonBanner98('yuleEV')};
+ root.firstChild.innerHTML='<button class="icon-btn" aria-label="이벤트 목록으로">‹</button><div class="brand">크리스마스의 마지막 선물</div><div class="currency-pill">✦ '+save.gems.toLocaleString('ko-KR')+'</div>';root.firstChild.firstChild.onclick=()=>{go('events');moonBanner98('yuleEV')};
  e.querySelector('.act-summary').remove();
  const title98=e.querySelector('.section-title'),edit98=()=>{sfx('tap');choice='party';go('party')};
  let group=document.createElement('button');group.className='home-party';group.setAttribute('aria-label','파티 편성');group.onclick=edit98;
@@ -25717,8 +25717,8 @@ function renderEvents() {
   $('#ev-gems').textContent = `✦ ${save.gems.toLocaleString('ko-KR')}`;
   const list = $('#event-list'); list.innerHTML = '';
   for (const cat of EVENT_CATS) {
-    const rk = (e) => !e.open ? 2 : season08(e) && !active08() ? 1.5 : (e.id === 'jelly_merge' || e.id === 'malang_rhythm') ? 1 : 0;   // v9.62 시즌: 눈꽃 시즌 → 합치기·리듬무대 → 준비 중
-    const evs = EVENTS.filter((e) => (e.cat || 'season') === cat.id).map((e, i) => [e, i]).sort((a, b) => rk(a[0]) - rk(b[0]) || a[1] - b[1]).map((q) => q[0]);
+    const rk = (e) => !e.open ? 2 : (e.id === 'jelly_merge' || e.id === 'malang_rhythm') ? 1 : 0;   // v9.62 시즌: 눈꽃 시즌 → 합치기·리듬무대 → 준비 중
+    const evs = EVENTS.filter((e) => (e.cat || 'season') === cat.id && (!season08(e) || active08())).map((e, i) => [e, i]).sort((a, b) => rk(a[0]) - rk(b[0]) || a[1] - b[1]).map((q) => q[0]);
     if (!evs.length) continue;
     const head = document.createElement('div'); head.className = 'event-cat ' + cat.id;
     head.innerHTML = `<b>${cat.name}</b><small>${cat.desc}</small>`;
@@ -27789,8 +27789,8 @@ function setupBattleView() {
 function layoutBoard() {
   const wrap = $('#board-wrap');
   const sc=$('#scr-battle'),isBok=sc.classList.contains('bokStyle');
- const gap=isBok?Math.max(0,Math.min(84,wrap.clientHeight*.17,wrap.clientHeight-270)):0;
- view.resize(wrap.clientWidth, wrap.clientHeight-gap);
+ // Seasonal dungeons and story use the same available board area.
+ view.resize(wrap.clientWidth, wrap.clientHeight);
  if(isBok){let top=$('#board').getBoundingClientRect().top-sc.getBoundingClientRect().top;sc.style.setProperty('--snowHeight',(top+15)+'px')}
 }
 
@@ -30982,7 +30982,7 @@ function mailCheck(){
   {let ty=surfDate();if(ty.on&&!d['surf'+ty.y]){d['surf'+ty.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'surf26',text:'링, 오늘 밤 등대 앞에서 병 편지 한 통만 같이 찾아 줘!<br>'+ty.range+' · 진주를 잃어버린 등대',gift:{gems:30},read:false,t:Date.now()});dirty=true}}
 {let ty=fallDate();if(ty.on&&!d['fall'+ty.y]){d['fall'+ty.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'fall27',text:'링, 우리 집 마당에서 같이 송편 빚자. 깨도 듬뿍 넣어 줄게!<br>'+ty.range+' · 달님 몫의 송편',gift:{gems:30},read:false,t:Date.now()});dirty=true}}
 {let ty=booDate();if(ty.on&&!d['boo'+ty.y]){d['boo'+ty.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'boo29',text:'링, 이상한 초대장이 왔어. 손님 이름이 한 글자도 안 보여! 호박 골목에서 만나자.<br>'+ty.range+' · 자정의 유령 초대장',gift:{gems:30},read:false,t:Date.now()});dirty=true}}
-{let ty=yuleDate();if(ty.on&&!d['yule'+ty.y]){d['yule'+ty.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'yule30',text:'링, 썰매에 선물이 하나 남았어. 첫눈역 막차가 떠나기 전에 같이 전해 줄래?<br>'+ty.range+' · 첫눈역의 마지막 선물',gift:{gems:30},read:false,t:Date.now()});dirty=true}}
+{let ty=yuleDate();if(ty.on&&!d['yule'+ty.y]){d['yule'+ty.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'yule30',text:'링, 썰매에 선물이 하나 남았어. 첫눈역 막차가 떠나기 전에 같이 전해 줄래?<br>'+ty.range+' · 크리스마스의 마지막 선물',gift:{gems:30},read:false,t:Date.now()});dirty=true}}
 let ty=toyDate();if(ty.on&&!d['toy'+ty.y]){d['toy'+ty.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'soldier24',text:'링, 어린이날 행진이 멈췄어! 같이 태엽을 감아 줄래?<br>04.25 ~ 05.08 · 꿈꾸는 장난감 나라',gift:{gems:30},read:false,t:Date.now()});dirty=true}
  let va=valDate();if(va.on&&!d['val'+va.y]){d['val'+va.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'cupid22',text:'링, 초콜릿들이 달아났어! 하트 편지를 같이 배달해 줄래?<br>02.11 ~ 02.17 · 사랑에 빠진 초콜릿',gift:{gems:30},read:false,t:Date.now()});dirty=true}
  let ny=bokDate();if(ny.on&&!d['bok'+ny.y]){d['bok'+ny.y]=true;d.letters.unshift({id:++d.seq,kind:'moon95',from:'magpie20',text:'새해 복 많이 받아! 산길에 흩어진 복주머니를 같이 찾아줄래?<br>'+ny.range+' · 복주머니 대소동',gift:{gems:30},read:false,t:Date.now()});dirty=true}
